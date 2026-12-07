@@ -1,6 +1,156 @@
 {
- "stand": "2026-12-07T21:12:17.345958+00:00",
+ "stand": "2026-12-07T21:50:37.541170+00:00",
  "meldungen": [
+  {
+   "id": 159269714367825,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm#mercedes patent simuliert flammen am elektroauto",
+   "titel": "Mercedes-Patent simuliert Flammen am Elektroauto",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "zeit": "2026-12-07T21:38:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "ElektroQuatsch",
+   "pflicht": false,
+   "firmen": [
+    "Mercedes-Benz"
+   ],
+   "titel_norm": "mercedes patent simuliert flammen am elektroauto",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 20336905358004,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
+   "titel": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:29:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "TechCrunch",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
+   "wort_ok": true,
+   "kat": 35,
+   "typ": "Sanktionen / Geo-Exposure",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 142229111146146,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#prediction this is how nvidia stock will do in 2027",
+   "titel": "Prediction: This Is How Nvidia Stock Will Do in 2027",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:27:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Motley Fool",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "prediction this is how nvidia stock will do in 2027",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 50086936115012,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia nvda expands its ai systems business as margins face a test",
+   "titel": "NVIDIA (NVDA) Expands Its AI Systems Business as Margins Face a Test",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:26:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Insider Monkey",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia nvda expands its ai systems business as margins face a test",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 255438635211841,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla spacex merger collapse exposes the risks of elon musk linked stock etfs",
+   "titel": "Tesla, SpaceX Merger Collapse Exposes the Risks of Elon Musk-Linked Stock ETFs",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T21:18:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Benzinga.com",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla spacex merger collapse exposes the risks of elon musk linked stock etfs",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 214633136760914,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm#deutsche bank bitcoins probleme dürften noch lange anhalten",
+   "titel": "Deutsche Bank: Bitcoins Probleme dürften noch lange anhalten",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
+   "zeit": "2026-12-07T21:15:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Newsbit",
+   "pflicht": false,
+   "firmen": [
+    "Deutsche Bank"
+   ],
+   "titel_norm": "deutsche bank bitcoins probleme dürften noch lange anhalten",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
   {
    "id": 251566951486264,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#apple tv continues hot streak with 16 golden globe nominations",
@@ -23,6 +173,56 @@
    "typ_quelle": "ki",
    "kern": true,
    "richtung": "positiv",
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 159422596396980,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#the tesla merger is dead long live spacex why the break up is good news for spcx shareholders",
+   "titel": "The Tesla merger is dead, long live SpaceX: Why the break up is good news for SPCX shareholders",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T21:07:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Stocks Down Under",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "the tesla merger is dead long live spacex why the break up is good news for spcx shareholders",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 158034282729383,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#why is tesla nasdaq tsla stock falling today tsla plunges 11 as spacex merger talks collapse",
+   "titel": "Why Is Tesla (NASDAQ:TSLA) Stock Falling Today? TSLA Plunges 11% as SpaceX Merger Talks Collapse",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T21:07:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Stocks Down Under",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "why is tesla nasdaq tsla stock falling today tsla plunges 11 as spacex merger talks collapse",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
    "typ_stand": 4,
    "urheber_gesucht": true
   },
@@ -5443,6 +5643,31 @@
    "typ_stand": 4
   },
   {
+   "id": 80247618438370,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm#vw id golf r kommt volkswagen plant performance version",
+   "titel": "VW ID Golf R kommt: Volkswagen plant Performance-Version",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm",
+   "zeit": "2026-12-07T10:18:00+00:00",
+   "gesehen": "2026-12-07T21:50:37.541170+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "mobiFlip",
+   "pflicht": false,
+   "firmen": [
+    "Volkswagen"
+   ],
+   "titel_norm": "vw id golf r kommt volkswagen plant performance version",
+   "wort_ok": true,
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
    "id": 199188831621439,
    "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70319200-eqs-cms-beiersdorf-aktiengesellschaft-bekanntmachung-gemaess-art-5-abs-1-lit-b-der-verordnung-eu-nr-596-2014-und-art-2-abs-2-und-3-der-delegi-022.htm",
    "titel": "EQS-CMS: Beiersdorf Aktiengesellschaft: Bekanntmachung gemäß Art. 5 Abs. 1 lit. b) der Verordnung (EU) Nr. 596/2014 und Art. 2 Abs. 2 und 3 der Delegierten Verordnung (EU) Nr. 2016/1052",
@@ -5960,8 +6185,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 266711647867100,
@@ -5982,8 +6208,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 72877907302999,
@@ -6000,13 +6229,14 @@
    ],
    "titel_norm": "nach cyberangriff batteriehersteller stellt produktion ein tesla gm betroffen catl profitiert",
    "wort_ok": true,
-   "typ": "Kunden-Lieferanten-Spillover",
+   "typ": "Lieferkettenstörung",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 39,
+   "kat": 32,
    "familie": "Externe Schocks und Verflechtungen",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 141090613733242,
@@ -6025,10 +6255,13 @@
    "titel_norm": "daimler truck rüstet servicenetz für e lkw auf",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 48300361292414,
@@ -6045,14 +6278,15 @@
    ],
    "titel_norm": "siemens healthineers profitiert von jefferies lob warum die aktie an der hürde hängt",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "positiv"
   },
   {
    "id": 47318549566630,
@@ -6073,8 +6307,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 4938173812468,
@@ -6092,11 +6329,14 @@
    ],
    "titel_norm": "allianz was goldmans 503 euro ziel leicht verdeckt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 152700301048216,
@@ -6114,11 +6354,14 @@
    ],
    "titel_norm": "bayer 70 euro ziel trifft zollhoffnung reicht das",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 24749702788786,
@@ -6136,11 +6379,14 @@
    ],
    "titel_norm": "infineon nvidias lieferprüfung wirft die nächste frage auf",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 39,
+   "typ": "Kunden-Lieferanten-Spillover",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 124468364775858,
@@ -6159,10 +6405,13 @@
    "titel_norm": "siemens energy was beim milliarden deal noch fehlt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 124470097062569,
@@ -6181,10 +6430,13 @@
    "titel_norm": "gehalt siemens chef roland busch verdient 14 7 mio euro ist das richtig",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 81684080623555,
@@ -6202,11 +6454,14 @@
    ],
    "titel_norm": "bayer aktie hoffnung auf zollfreiheit jpmorgan hebt ziel auf 70 euro",
    "wort_ok": true,
-   "kat": 6,
-   "typ": "Analysten-Upgrade / -Downgrade",
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 271967008935877,
@@ -6225,11 +6480,14 @@
    ],
    "titel_norm": "nvidia prüft lieferungen was das für infineon aixtron co bedeutet",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 39,
+   "typ": "Kunden-Lieferanten-Spillover",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 214903771875725,
@@ -6248,10 +6506,13 @@
    "titel_norm": "ga telesis will bis zu zehn weitere airbus a220 zerlegen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 213901174277299,
@@ -6274,8 +6535,9 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "Small- & Micro Cap Investment"
+   "typ_stand": 4,
+   "urheber": "Small- & Micro Cap Investment",
+   "richtung": "neutral"
   },
   {
    "id": 257275135711037,
@@ -6292,14 +6554,15 @@
    ],
    "titel_norm": "wacker chemie lanxess und brenntag welche chemie aktie ist jetzt die stärkste",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "typ": null,
+   "familie": null,
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "neutral"
   },
   {
    "id": 98407178449688,
@@ -6322,9 +6585,10 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "positiv"
   },
   {
    "id": 38983548213536,
@@ -6345,8 +6609,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 104266001240081,
@@ -6367,8 +6634,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 22973363900581,
@@ -6389,8 +6659,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 210967503764127,
@@ -6412,8 +6685,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 249897063578071,
@@ -6431,11 +6707,14 @@
    ],
    "titel_norm": "deutsche bank hängt erste group und bawag ab frische analysten treiben den ausblick",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 211621514152357,
@@ -6456,8 +6735,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 35328503969775,
@@ -6476,11 +6758,14 @@
    ],
    "titel_norm": "fresenius hängt fresenius medical care und gerresheimer ab kursbild und analysten ziehen in unterschiedliche richtungen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 40987424664625,
@@ -6502,8 +6787,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 152059527950898,
@@ -6524,8 +6812,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 125749898937411,
@@ -6543,11 +6834,14 @@
    ],
    "titel_norm": "infineon aixtron und süss microtec chip aktien unter druck aixtron bleibt am ehesten im blick",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 71864450810114,
@@ -6568,8 +6862,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 274248537306691,
@@ -6590,8 +6887,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 452848647093,
@@ -6612,8 +6912,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 63766566656888,
@@ -6634,8 +6937,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 65482235679125,
@@ -6654,10 +6960,13 @@
    "titel_norm": "tag immobilien hängt vonovia und aroundtown ab robustere analystenstimmung schwächeres feld bei den beiden großen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Gewinn und Prognose",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 256788753737365,
@@ -6679,9 +6988,10 @@
    "familie": "Recht, Regulierung, Prozesse",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "FAZ",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "neutral"
   },
   {
    "id": 205864275907225,
@@ -6703,8 +7013,9 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Small- & Micro Cap Investment"
+   "typ_stand": 4,
+   "urheber": "Small- & Micro Cap Investment",
+   "richtung": "positiv"
   },
   {
    "id": 180583169068009,
@@ -6727,8 +7038,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "positiv"
   },
   {
    "id": 92254953569594,
@@ -6746,12 +7058,13 @@
    "titel_norm": "siemens energy aktie 32 milliarden deal ist noch kein auftrag",
    "wort_ok": true,
    "kat": null,
-   "typ": "Kapitalmaßnahmen und M&A",
-   "familie": "Kapitalmaßnahmen und M&A",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "negativ"
   },
   {
    "id": 36923482270882,
@@ -6769,11 +7082,14 @@
    ],
    "titel_norm": "autobahnassistent bmw fügt 4 000 km hinzu und bringt neue 3d karte",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 14098209502832,
@@ -6790,13 +7106,14 @@
    ],
    "titel_norm": "euro schwach wie lange nicht nvidia sorgen erreichen den dax",
    "wort_ok": true,
-   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "typ": "Makro und externe Schocks",
    "kern": false,
    "typ_quelle": "ki",
    "kat": null,
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "familie": "Makro und externe Schocks",
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 98040905379458,
@@ -6818,8 +7135,9 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 162454391725161,
@@ -6841,8 +7159,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "Dow Jones News"
+   "typ_stand": 4,
+   "urheber": "Dow Jones News",
+   "richtung": "neutral"
   },
   {
    "id": 165717813456724,
@@ -6861,10 +7180,13 @@
    "titel_norm": "bericht commerzbank aufsichtsrat lehnt rücktritt auf unicredit druck ab",
    "wort_ok": true,
    "kat": null,
-   "typ": "Personalie",
+   "typ": "Personal und Governance",
    "familie": "Personal und Governance",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 127969752432267,
@@ -6881,13 +7203,14 @@
    ],
    "titel_norm": "die drei aktien kaufen pva tepla bayer almonty industries",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "ESG-Aktien.de"
+   "typ_stand": 4,
+   "urheber": "ESG-Aktien.de",
+   "richtung": "neutral"
   },
   {
    "id": 105682377764093,
@@ -6904,13 +7227,14 @@
    ],
    "titel_norm": "marmor stein und eisen imerys heidelberg materials und strategic resources im härtetest",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "zukunftsbilanzen.de"
+   "typ_stand": 4,
+   "urheber": "zukunftsbilanzen.de",
+   "richtung": "neutral"
   },
   {
    "id": 197018902136355,
@@ -6928,11 +7252,14 @@
    ],
    "titel_norm": "air mauritius will ersten bestellten airbus a350 900 weiterverkaufen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 39,
+   "typ": "Kunden-Lieferanten-Spillover",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 152207722146287,
@@ -6949,13 +7276,14 @@
    ],
    "titel_norm": "bitcoin crash und stromhunger ki sorgt für höchste unruhe bei siemens energy oklo standard uranium und anthropic geht s rund",
    "wort_ok": true,
-   "kat": 42,
-   "typ": "News- vs. No-News-Bewegung",
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "Kapitalerhöhungen.de"
+   "typ_stand": 4,
+   "urheber": "Kapitalerhöhungen.de",
+   "richtung": "neutral"
   },
   {
    "id": 95653227904688,
@@ -6974,10 +7302,13 @@
    "titel_norm": "nordex evonik und rwe wollen windradflügel vollständig recycelbar machen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "ESG und Soziales",
+   "familie": "ESG und Soziales",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 196370851002857,
@@ -6995,13 +7326,14 @@
    ],
    "titel_norm": "kanada als antimon hoffnungsträger was chinas exportpause für rheinmetall basf und nsj antimony bedeutet",
    "wort_ok": true,
-   "kat": 36,
-   "typ": "Exportkontrollen (Kunde gelistet)",
+   "kat": 35,
+   "typ": "Sanktionen / Geo-Exposure",
    "familie": "Externe Schocks und Verflechtungen",
    "typ_quelle": "ki",
-   "kern": true,
-   "typ_stand": 3,
-   "urheber": "inv3st.de"
+   "kern": false,
+   "typ_stand": 4,
+   "urheber": "inv3st.de",
+   "richtung": "negativ"
   },
   {
    "id": 76577860167448,
@@ -7018,13 +7350,14 @@
    ],
    "titel_norm": "was zählt mehr stimmung oder substanz wo die börse bei power metallic mines infineon und nordex falschliegen könnte",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "Kapitalerhöhungen.de"
+   "typ_stand": 4,
+   "urheber": "Kapitalerhöhungen.de",
+   "richtung": "neutral"
   },
   {
    "id": 116394558533631,
@@ -7042,11 +7375,14 @@
    ],
    "titel_norm": "diess spottet über wasserstoff autos neuer bmw suv nur pr maßnahme",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 136274738030120,
@@ -7064,13 +7400,14 @@
    "titel_norm": "porsche automobil vw schwäche reißt ein loch wie tief geht es noch",
    "wort_ok": true,
    "kat": null,
-   "typ": "Auto & Mobilität",
-   "familie": "Auto & Mobilität",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
-   "kern": false,
-   "typ_stand": 3,
+   "kern": true,
+   "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "negativ"
   },
   {
    "id": 4042384305134,
@@ -7088,11 +7425,14 @@
    ],
    "titel_norm": "airbus nach analysten update diese marke entscheidet jetzt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 26539912472079,
@@ -7110,11 +7450,14 @@
    ],
    "titel_norm": "basf jpmorgan bleibt skeptisch doch indien liefert einen operativen baustein",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 104210606305966,
@@ -7132,11 +7475,14 @@
    ],
    "titel_norm": "e on nach den analystenstimmen viel rückenwind aber noch kein durchbruch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 44071178697305,
@@ -7154,11 +7500,14 @@
    ],
    "titel_norm": "fresenius medical care im check analysten weiter vorsichtig trägt die aktie den aufschwung",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 164138224490128,
@@ -7176,11 +7525,14 @@
    ],
    "titel_norm": "heidelberg materials jpmorgan bleibt klar positiv die aktie hält kurs",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 274721811942020,
@@ -7198,13 +7550,14 @@
    ],
    "titel_norm": "aktien 50 in wenigen monaten nvidia siemens energym infosys gsk",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "kern": false,
    "typ_quelle": "ki",
    "kat": null,
-   "familie": null,
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 215320420091766,
@@ -7226,8 +7579,9 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 36299400848120,
@@ -7247,10 +7601,13 @@
    "titel_norm": "apple music startet als native app in bmw und mini",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 67629659624785,
@@ -7272,8 +7629,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Index Radar"
+   "typ_stand": 4,
+   "urheber": "Index Radar",
+   "richtung": "neutral"
   },
   {
    "id": 105640704077441,
@@ -7295,8 +7653,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Index Radar"
+   "typ_stand": 4,
+   "urheber": "Index Radar",
+   "richtung": "positiv"
   },
   {
    "id": 16819715040016,
@@ -7314,11 +7673,14 @@
    ],
    "titel_norm": "airbus se was hinter uniteds neuer a321xlr route steckt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 39,
+   "typ": "Kunden-Lieferanten-Spillover",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 273159735475874,
@@ -7336,11 +7698,14 @@
    ],
    "titel_norm": "basf indien joint venture worauf es jetzt ankommt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 142370973689492,
@@ -7359,10 +7724,13 @@
    "titel_norm": "bmw ag ix nicht mehr konfigurierbar was dahintersteckt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 173514625355565,
@@ -7380,11 +7748,14 @@
    ],
    "titel_norm": "heidelberg materials was hinter dem analystenlob steckt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 265345466546983,
@@ -7403,10 +7774,13 @@
    "titel_norm": "rwe ag baustart nach vier wochen was jetzt zählt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 223248762177046,
@@ -7426,10 +7800,13 @@
    "titel_norm": "siemens also allianz öffnet tür zu 140 000 händlern",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 10848153474198,
@@ -7447,11 +7824,14 @@
    ],
    "titel_norm": "sap im check stellenabbau und cyberrisiken warum die aktie nicht zur ruhe kommt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 21,
+   "typ": "Stellenabbau / Layoffs",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 63742323079370,
@@ -7469,11 +7849,14 @@
    ],
    "titel_norm": "siemens berenberg bleibt bei kaufen rechenzentren und mobilität tragen weiter",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 156632129800207,
@@ -7495,8 +7878,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "börsennews.de"
+   "typ_stand": 4,
+   "urheber": "börsennews.de",
+   "richtung": "neutral"
   },
   {
    "id": 22164530098855,
@@ -7518,8 +7902,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "4investors"
+   "typ_stand": 4,
+   "urheber": "4investors",
+   "richtung": "negativ"
   },
   {
    "id": 237672603185264,
@@ -7541,8 +7926,9 @@
    "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "neutral"
   },
   {
    "id": 272451094507813,
@@ -7560,11 +7946,14 @@
    ],
    "titel_norm": "allianz neues 503 euro ziel was anleger jetzt wissen müssen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 29259955359187,
@@ -7582,11 +7971,14 @@
    ],
    "titel_norm": "bayer erwartet zollbefreiung was anleger jetzt prüfen müssen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 113,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 71218943912682,
@@ -7604,11 +7996,14 @@
    ],
    "titel_norm": "infineon unter druck was anleger jetzt prüfen sollten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 275327701852394,
@@ -7628,10 +8023,13 @@
    "titel_norm": "siemens also allianz öffnet zugang zu 140 000 händlern",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 220621780241431,
@@ -7649,11 +8047,14 @@
    ],
    "titel_norm": "siemens energy fällt trotz kaufvotum was jetzt zählt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 78560755581952,
@@ -7671,11 +8072,14 @@
    ],
    "titel_norm": "bayer im check zölle fallen weg die aktie bleibt auf der hut",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 113,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 140619388903496,
@@ -7693,11 +8097,14 @@
    ],
    "titel_norm": "commerzbank rutscht weiter ab warum die übernahmefantasie allein nicht trägt",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Übernahme oder Fusion",
-   "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 192777191889278,
@@ -7715,11 +8122,14 @@
    ],
    "titel_norm": "daimler truck citi bleibt bullish wie viel luft bleibt bis zum hoch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 40465513444457,
@@ -7737,11 +8147,14 @@
    ],
    "titel_norm": "hannover rück im check analysten drehen leicht nach oben reicht das noch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 26572575309352,
@@ -7759,11 +8172,14 @@
    ],
    "titel_norm": "infineon hält kurs warum die analystenstimmen weiter tragen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 61153466942501,
@@ -7781,11 +8197,14 @@
    ],
    "titel_norm": "siemens healthineers jpmorgan und dz bank bleiben positiv wie weit trägt das",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 248128748141362,
@@ -7803,11 +8222,14 @@
    ],
    "titel_norm": "zalando analysten bleiben freundlich warum die aktie trotzdem schwächelt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 80992992008008,
@@ -7824,13 +8246,14 @@
    ],
    "titel_norm": "daimler truck verdient 73 prozent mehr doch us aufträge enttäuschen was spricht für den lkw umbau von janus electric",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Gewinn und Prognose",
+   "kat": 1,
+   "typ": "Positive Gewinnüberraschung",
    "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Small- & Micro Cap Investment"
+   "typ_stand": 4,
+   "urheber": "Small- & Micro Cap Investment",
+   "richtung": "positiv"
   },
   {
    "id": 265259297794087,
@@ -7848,11 +8271,14 @@
    ],
    "titel_norm": "adidas puma nike wo analysten das meiste potenzial sehen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 195976967559322,
@@ -7870,11 +8296,14 @@
    ],
    "titel_norm": "allianz axa und zurich insurance analysten heben ziele wer profitiert am meisten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 65948309578665,
@@ -7893,10 +8322,13 @@
    "titel_norm": "deutsche post ups fedex diese logistik aktie hat jetzt die besten karten",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 36666438909874,
@@ -7915,10 +8347,13 @@
    "titel_norm": "windkraft aktien im dreikampf vestas rsted und rwe mit sehr unterschiedlichem rückenwind",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 6817248462062,
@@ -7937,10 +8372,13 @@
    "titel_norm": "bmw i5 edrive40 m sport pro ckd electric sophistication with a few compromises",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 90001748602984,
@@ -7958,11 +8396,14 @@
    ],
    "titel_norm": "e on hält kurs trotz gemischter analystenstimmen warum der spielraum offen bleibt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 78541081486409,
@@ -7980,12 +8421,13 @@
    "titel_norm": "3 liga komplett live bei magentasport nach 25 jahren ausgerechnet rwe torhüter jakob golz stellt rekord von vater richard ein jetzt sind s 583 minuten ohne gegentor papa golz glaubt an aufstieg",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "news aktuell"
+   "typ_stand": 4,
+   "urheber": "news aktuell",
+   "richtung": "neutral"
   },
   {
    "id": 118687577638152,
@@ -8007,8 +8449,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "NTG24.de"
+   "typ_stand": 4,
+   "urheber": "NTG24.de",
+   "richtung": "negativ"
   },
   {
    "id": 159891503057936,
@@ -8026,11 +8469,14 @@
    ],
    "titel_norm": "neuer produktionsstandort in ohio us zölle bayer erwartet befreiung",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 113,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 245294674956029,
@@ -8048,11 +8494,14 @@
    ],
    "titel_norm": "adidas zwei positive urteile was anleger jetzt prüfen",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Recht und Regulierung",
-   "familie": "Recht, Regulierung, Prozesse",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 120700565264072,
@@ -8070,11 +8519,14 @@
    ],
    "titel_norm": "allianz goldman nennt 503 euro was jetzt wichtig wird",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 264606750878817,
@@ -8092,11 +8544,14 @@
    ],
    "titel_norm": "heidelberg materials zwei top voten was jetzt zählt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 75936607991628,
@@ -8115,10 +8570,13 @@
    "titel_norm": "rwe startet kraftwerksbau was anleger jetzt prüfen sollten",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 241659178733319,
@@ -8137,10 +8595,13 @@
    "titel_norm": "siemens aktie 140 000 händler was jetzt wichtig wird",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 238869698174649,
@@ -8157,13 +8618,14 @@
    ],
    "titel_norm": "knallt es noch vor weihnachten siemens energy aktie macht enormen druck",
    "wort_ok": true,
-   "kat": 42,
-   "typ": "News- vs. No-News-Bewegung",
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "börsennews.de"
+   "typ_stand": 4,
+   "urheber": "börsennews.de",
+   "richtung": "negativ"
   },
   {
    "id": 270600164461753,
@@ -8181,11 +8643,14 @@
    ],
    "titel_norm": "bayer erwartet zollbefreiung was anleger jetzt prüfen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 113,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 958176461699,
@@ -8203,11 +8668,14 @@
    ],
    "titel_norm": "infineon welche frage der kursrutsch jetzt aufwirft",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 83335537224211,
@@ -8226,11 +8694,14 @@
    ],
    "titel_norm": "vonovia deutsche bank rät zum kauf was barclays bremst",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 14896336830972,
@@ -8252,8 +8723,9 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": "Kapitalstruktur und Umstrukturierung",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 88493516788357,
@@ -8270,13 +8742,14 @@
    ],
    "titel_norm": "commerzbank marvell salesforce starke zahlen milliarden deals warum fallen die aktien",
    "wort_ok": true,
-   "kat": 42,
-   "typ": "News- vs. No-News-Bewegung",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "typ": "Gewinn und Prognose",
+   "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "WH SelfInvest"
+   "typ_stand": 4,
+   "urheber": "WH SelfInvest",
+   "richtung": "positiv"
   },
   {
    "id": 169099358716399,
@@ -8294,13 +8767,14 @@
    ],
    "titel_norm": "50 3 mio euro free cashflow was siemens energy infineon und facc über gutes wachstum verraten",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "Small- & Micro Cap Investment"
+   "typ_stand": 4,
+   "urheber": "Small- & Micro Cap Investment",
+   "richtung": "positiv"
   },
   {
    "id": 279119748863824,
@@ -8319,10 +8793,13 @@
    "titel_norm": "dhl weihnachtspost bis wann müssen geschenke verschickt werden",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 216317581056224,
@@ -8340,11 +8817,14 @@
    ],
    "titel_norm": "bayer erwartet befreiung von us zöllen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 113,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 32015923840145,
@@ -8363,10 +8843,13 @@
    "titel_norm": "dhl warnt diese pakete dürft ihr nicht über die packstation verschicken",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 111652889119300,
@@ -8388,8 +8871,9 @@
    "familie": "Produkt und operative Störfälle",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Small- & Micro Cap Investment"
+   "typ_stand": 4,
+   "urheber": "Small- & Micro Cap Investment",
+   "richtung": "positiv"
   },
   {
    "id": 201680618386385,
@@ -8407,11 +8891,14 @@
    ],
    "titel_norm": "bayer eli lilly und roche warum pharmakonzerne deutschland zunehmend den rücken kehren",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 43715173463450,
@@ -8429,11 +8916,14 @@
    ],
    "titel_norm": "einigung mit trump bayer geht davon aus künftig keine us zölle zu zahlen die jüngsten zolldrohungen von us präsident",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 113,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 54396370429179,
