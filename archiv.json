@@ -1849,5 +1849,595 @@
   }
  ],
  "kurse_stand": "2026-12-07",
- "stand": "2026-12-07T19:45:33.277374+00:00"
+ "stand": "2026-12-07T19:45:33.277374+00:00",
+ "statistik": {
+  "seit": "2026-06-29",
+  "methode": "Marktmodell, Schätzfenster [-120,-11], CAR[-5,-1] Vorlauf, [0,+1] Aufprall, [+2,+5] Nachlauf",
+  "typen": {
+   "42": {
+    "name": "News- vs. No-News-Bewegung",
+    "familie": "Medien, Sentiment und Aufmerksamkeit",
+    "n": 10,
+    "positiv": 3,
+    "summe": {
+     "vor": -7.97,
+     "ank": -15.77,
+     "nach": -63.89
+    },
+    "qsumme": {
+     "vor": 293.5771,
+     "ank": 169.6473,
+     "nach": 1301.1299
+    }
+   },
+   "41": {
+    "name": "Firmenspezifische Tonalität",
+    "familie": "Medien, Sentiment und Aufmerksamkeit",
+    "n": 45,
+    "positiv": 23,
+    "summe": {
+     "vor": 25.15,
+     "ank": -1.81,
+     "nach": 32.42
+    },
+    "qsumme": {
+     "vor": 1152.2515,
+     "ank": 536.1531,
+     "nach": 2946.9496
+    }
+   },
+   "28": {
+    "name": "Großauftrag / Vertragsgewinn",
+    "familie": "Produkt und operative Störfälle",
+    "n": 11,
+    "positiv": 6,
+    "summe": {
+     "vor": 31.99,
+     "ank": 9.74,
+     "nach": -3.3
+    },
+    "qsumme": {
+     "vor": 426.4423,
+     "ank": 101.3754,
+     "nach": 229.0146
+    }
+   },
+   "8": {
+    "name": "Analysten-EPS-Revision",
+    "familie": "Gewinn und Prognose",
+    "n": 1,
+    "positiv": 1,
+    "summe": {
+     "vor": -2.33,
+     "ank": 1.52,
+     "nach": 3.22
+    },
+    "qsumme": {
+     "vor": 5.4289,
+     "ank": 2.3104,
+     "nach": 10.3684
+    }
+   },
+   "7": {
+    "name": "Analysten-Kurszieländerung",
+    "familie": "Gewinn und Prognose",
+    "n": 10,
+    "positiv": 6,
+    "summe": {
+     "vor": 31.16,
+     "ank": 7.73,
+     "nach": -0.84
+    },
+    "qsumme": {
+     "vor": 229.5496,
+     "ank": 187.0477,
+     "nach": 157.8342
+    }
+   },
+   "6": {
+    "name": "Analysten-Upgrade / -Downgrade",
+    "familie": "Gewinn und Prognose",
+    "n": 112,
+    "positiv": 62,
+    "summe": {
+     "vor": 129.27,
+     "ank": 21.26,
+     "nach": -27.45
+    },
+    "qsumme": {
+     "vor": 1735.2501,
+     "ank": 912.6996,
+     "nach": 2123.3657
+    }
+   },
+   "5": {
+    "name": "Management-Guidance",
+    "familie": "Gewinn und Prognose",
+    "n": 5,
+    "positiv": 3,
+    "summe": {
+     "vor": -5.14,
+     "ank": 12.58,
+     "nach": -29.2
+    },
+    "qsumme": {
+     "vor": 218.2812,
+     "ank": 115.2196,
+     "nach": 359.903
+    }
+   },
+   "1": {
+    "name": "Positive Gewinnüberraschung",
+    "familie": "Gewinn und Prognose",
+    "n": 2,
+    "positiv": 2,
+    "summe": {
+     "vor": 2.78,
+     "ank": 9.92,
+     "nach": -0.54
+    },
+    "qsumme": {
+     "vor": 3.9154,
+     "ank": 60.061,
+     "nach": 12.1508
+    }
+   },
+   "11": {
+    "name": "Aktienrückkauf",
+    "familie": "Kapitalmaßnahmen und M&A",
+    "n": 2,
+    "positiv": 2,
+    "summe": {
+     "vor": -1.71,
+     "ank": 11.54,
+     "nach": -10.2
+    },
+    "qsumme": {
+     "vor": 2.8901,
+     "ank": 66.973,
+     "nach": 87.6368
+    }
+   },
+   "92": {
+    "name": "Höchstgericht-Entscheidung",
+    "familie": "Recht, Regulierung, Prozesse",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": -5.05,
+     "ank": -2.04,
+     "nach": -1.42
+    },
+    "qsumme": {
+     "vor": 25.5025,
+     "ank": 4.1616,
+     "nach": 2.0164
+    }
+   },
+   "36": {
+    "name": "Exportkontrollen (Kunde gelistet)",
+    "familie": "Externe Schocks und Verflechtungen",
+    "n": 1,
+    "positiv": 1,
+    "summe": {
+     "vor": 2.17,
+     "ank": 2.98,
+     "nach": -5.2
+    },
+    "qsumme": {
+     "vor": 4.7089,
+     "ank": 8.8804,
+     "nach": 27.04
+    }
+   },
+   "21": {
+    "name": "Stellenabbau / Layoffs",
+    "familie": "Personal und Governance",
+    "n": 2,
+    "positiv": 1,
+    "summe": {
+     "vor": 8.62,
+     "ank": -1.24,
+     "nach": 4.05
+    },
+    "qsumme": {
+     "vor": 37.4884,
+     "ank": 2.809,
+     "nach": 18.5525
+    }
+   },
+   "4": {
+    "name": "Gewinnwarnung",
+    "familie": "Gewinn und Prognose",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": 1.96,
+     "ank": -3.01,
+     "nach": 4.08
+    },
+    "qsumme": {
+     "vor": 3.8416,
+     "ank": 9.0601,
+     "nach": 16.6464
+    }
+   },
+   "31": {
+    "name": "Produktlaunch",
+    "familie": "Produkt und operative Störfälle",
+    "n": 2,
+    "positiv": 0,
+    "summe": {
+     "vor": 7.72,
+     "ank": -2.43,
+     "nach": 1.89
+    },
+    "qsumme": {
+     "vor": 35.5114,
+     "ank": 3.2645,
+     "nach": 26.6373
+    }
+   },
+   "10": {
+    "name": "Übernahme — Käufer",
+    "familie": "Kapitalmaßnahmen und M&A",
+    "n": 2,
+    "positiv": 1,
+    "summe": {
+     "vor": 1.99,
+     "ank": -0.34,
+     "nach": 10.17
+    },
+    "qsumme": {
+     "vor": 7.4581,
+     "ank": 1.7506,
+     "nach": 108.2129
+    }
+   },
+   "144": {
+    "name": "Werksschließungs-Entscheidung",
+    "familie": "Auto & Mobilität",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": 5.32,
+     "ank": -1.42,
+     "nach": 0.79
+    },
+    "qsumme": {
+     "vor": 28.3024,
+     "ank": 2.0164,
+     "nach": 0.6241
+    }
+   },
+   "37": {
+    "name": "Rating-Herabstufung",
+    "familie": "Externe Schocks und Verflechtungen",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": 1.49,
+     "ank": -1.41,
+     "nach": -3.27
+    },
+    "qsumme": {
+     "vor": 2.2201,
+     "ank": 1.9881,
+     "nach": 10.6929
+    }
+   },
+   "140": {
+    "name": "Kosmetisches Rebranding/Hype-Namensänderung",
+    "familie": "Attention / Rebranding",
+    "n": 1,
+    "positiv": 1,
+    "summe": {
+     "vor": -4.04,
+     "ank": 2.85,
+     "nach": -3.27
+    },
+    "qsumme": {
+     "vor": 16.3216,
+     "ank": 8.1225,
+     "nach": 10.6929
+    }
+   },
+   "9": {
+    "name": "Übernahme — Zielunternehmen",
+    "familie": "Kapitalmaßnahmen und M&A",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": 1.22,
+     "ank": -2.7,
+     "nach": -1.98
+    },
+    "qsumme": {
+     "vor": 1.4884,
+     "ank": 7.29,
+     "nach": 3.9204
+    }
+   },
+   "132": {
+    "name": "Analysten-Prognosestreuung",
+    "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": 2.19,
+     "ank": -0.67,
+     "nach": 0.76
+    },
+    "qsumme": {
+     "vor": 4.7961,
+     "ank": 0.4489,
+     "nach": 0.5776
+    }
+   },
+   "146": {
+    "name": "Verzögerung der Produkteinführung",
+    "familie": "Tech & Software",
+    "n": 1,
+    "positiv": 1,
+    "summe": {
+     "vor": -3.49,
+     "ank": 0.63,
+     "nach": 3.16
+    },
+    "qsumme": {
+     "vor": 12.1801,
+     "ank": 0.3969,
+     "nach": 9.9856
+    }
+   },
+   "51": {
+    "name": "Divestiture/Sell-off",
+    "familie": "Kapitalstruktur und Umstrukturierung",
+    "n": 2,
+    "positiv": 0,
+    "summe": {
+     "vor": -2.95,
+     "ank": -4.72,
+     "nach": 2.72
+    },
+    "qsumme": {
+     "vor": 4.6957,
+     "ank": 11.5442,
+     "nach": 3.701
+    }
+   }
+  },
+  "familien": {
+   "Medien, Sentiment und Aufmerksamkeit": {
+    "name": "Medien, Sentiment und Aufmerksamkeit",
+    "familie": "Medien, Sentiment und Aufmerksamkeit",
+    "n": 58,
+    "positiv": 28,
+    "summe": {
+     "vor": 19.61,
+     "ank": -14.25,
+     "nach": -27.36
+    },
+    "qsumme": {
+     "vor": 1468.5515,
+     "ank": 726.0909,
+     "nach": 4285.3548
+    }
+   },
+   "Recht, Regulierung, Prozesse": {
+    "name": "Recht, Regulierung, Prozesse",
+    "familie": "Recht, Regulierung, Prozesse",
+    "n": 3,
+    "positiv": 1,
+    "summe": {
+     "vor": 3.73,
+     "ank": -0.62,
+     "nach": -2.17
+    },
+    "qsumme": {
+     "vor": 66.7379,
+     "ank": 9.8516,
+     "nach": 12.0217
+    }
+   },
+   "Produkt und operative Störfälle": {
+    "name": "Produkt und operative Störfälle",
+    "familie": "Produkt und operative Störfälle",
+    "n": 19,
+    "positiv": 11,
+    "summe": {
+     "vor": 67.17,
+     "ank": 12.64,
+     "nach": -3.45
+    },
+    "qsumme": {
+     "vor": 753.6697,
+     "ank": 119.1498,
+     "nach": 394.3981
+    }
+   },
+   "Gewinn und Prognose": {
+    "name": "Gewinn und Prognose",
+    "familie": "Gewinn und Prognose",
+    "n": 133,
+    "positiv": 75,
+    "summe": {
+     "vor": 165.52,
+     "ank": 49.92,
+     "nach": -55.3
+    },
+    "qsumme": {
+     "vor": 2229.0902,
+     "ank": 1288.9104,
+     "nach": 2727.2622
+    }
+   },
+   "Tech & Software": {
+    "name": "Tech & Software",
+    "familie": "Tech & Software",
+    "n": 3,
+    "positiv": 2,
+    "summe": {
+     "vor": 4.71,
+     "ank": 1.71,
+     "nach": 6.98
+    },
+    "qsumme": {
+     "vor": 47.3139,
+     "ank": 6.7601,
+     "nach": 17.2946
+    }
+   },
+   "Operativ, Produkt, Kennzahlen": {
+    "name": "Operativ, Produkt, Kennzahlen",
+    "familie": "Operativ, Produkt, Kennzahlen",
+    "n": 8,
+    "positiv": 3,
+    "summe": {
+     "vor": -12.59,
+     "ank": 1.96,
+     "nach": -22.51
+    },
+    "qsumme": {
+     "vor": 228.1367,
+     "ank": 57.787,
+     "nach": 313.5567
+    }
+   },
+   "Kapitalmaßnahmen und M&A": {
+    "name": "Kapitalmaßnahmen und M&A",
+    "familie": "Kapitalmaßnahmen und M&A",
+    "n": 9,
+    "positiv": 7,
+    "summe": {
+     "vor": 4.32,
+     "ank": 23.95,
+     "nach": 1.29
+    },
+    "qsumme": {
+     "vor": 51.4714,
+     "ank": 151.2209,
+     "nach": 357.8035
+    }
+   },
+   "Kapitalstruktur und Umstrukturierung": {
+    "name": "Kapitalstruktur und Umstrukturierung",
+    "familie": "Kapitalstruktur und Umstrukturierung",
+    "n": 6,
+    "positiv": 1,
+    "summe": {
+     "vor": -3.31,
+     "ank": -4.47,
+     "nach": -12.85
+    },
+    "qsumme": {
+     "vor": 24.6035,
+     "ank": 71.8625,
+     "nach": 166.5857
+    }
+   },
+   "Externe Schocks und Verflechtungen": {
+    "name": "Externe Schocks und Verflechtungen",
+    "familie": "Externe Schocks und Verflechtungen",
+    "n": 2,
+    "positiv": 1,
+    "summe": {
+     "vor": 3.66,
+     "ank": 1.57,
+     "nach": -8.47
+    },
+    "qsumme": {
+     "vor": 6.929,
+     "ank": 10.8685,
+     "nach": 37.7329
+    }
+   },
+   "Personal und Governance": {
+    "name": "Personal und Governance",
+    "familie": "Personal und Governance",
+    "n": 5,
+    "positiv": 1,
+    "summe": {
+     "vor": 25.95,
+     "ank": -4.9,
+     "nach": 3.95
+    },
+    "qsumme": {
+     "vor": 138.4193,
+     "ank": 10.2054,
+     "nach": 38.0523
+    }
+   },
+   "Governance, Eigentum, Aktivismus": {
+    "name": "Governance, Eigentum, Aktivismus",
+    "familie": "Governance, Eigentum, Aktivismus",
+    "n": 2,
+    "positiv": 1,
+    "summe": {
+     "vor": -2.31,
+     "ank": -1.34,
+     "nach": -4.8
+    },
+    "qsumme": {
+     "vor": 13.9493,
+     "ank": 9.1396,
+     "nach": 11.8728
+    }
+   },
+   "Auto & Mobilität": {
+    "name": "Auto & Mobilität",
+    "familie": "Auto & Mobilität",
+    "n": 2,
+    "positiv": 0,
+    "summe": {
+     "vor": 2.4,
+     "ank": -2.86,
+     "nach": -16.34
+    },
+    "qsumme": {
+     "vor": 36.8288,
+     "ank": 4.09,
+     "nach": 294.061
+    }
+   },
+   "Attention / Rebranding": {
+    "name": "Attention / Rebranding",
+    "familie": "Attention / Rebranding",
+    "n": 1,
+    "positiv": 1,
+    "summe": {
+     "vor": -4.04,
+     "ank": 2.85,
+     "nach": -3.27
+    },
+    "qsumme": {
+     "vor": 16.3216,
+     "ank": 8.1225,
+     "nach": 10.6929
+    }
+   },
+   "Mikrostruktur, Aufmerksamkeit, Verhalten": {
+    "name": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+    "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": 2.19,
+     "ank": -0.67,
+     "nach": 0.76
+    },
+    "qsumme": {
+     "vor": 4.7961,
+     "ank": 0.4489,
+     "nach": 0.5776
+    }
+   }
+  },
+  "rueckwirkend": {
+   "stand": "2026-12-07T20:12:25.126176+00:00",
+   "zeitraum": "29.06.2026 bis 22.07.2026",
+   "meldungen": 450,
+   "faelle": 252
+  }
+ }
 }
