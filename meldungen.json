@@ -1,6 +1,44 @@
 {
- "stand": "2026-12-07T18:26:17.049775+00:00",
+ "stand": "2026-12-07T18:37:22.329287+00:00",
  "meldungen": [
+  {
+   "id": 118886634540363,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324479-munich-re-faehrt-nach-cyberangriff-online-dienste-wieder-hoch-015.htm",
+   "titel": "Munich Re fährt nach Cyberangriff Online-Dienste wieder hoch",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70324479-munich-re-faehrt-nach-cyberangriff-online-dienste-wieder-hoch-015.htm",
+   "zeit": "2026-12-07T18:33:00+00:00",
+   "gesehen": "2026-12-07T18:37:22.329287+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Munich Re"
+   ],
+   "titel_norm": "munich re fährt nach cyberangriff online dienste wieder hoch",
+   "wort_ok": true,
+   "typ": "Störung im Betrieb",
+   "typ_quelle": "ki",
+   "kern": true
+  },
+  {
+   "id": 183544507664226,
+   "guid": "https://www.wallstreet-online.de/rss/21802301",
+   "titel": "Starker Halbleiterwert: Die aussichtsreichste Chip-Aktie für 2027? Nvidia ist es nicht!",
+   "link": "https://www.wallstreet-online.de/nachricht/21802301-starker-halbleiterwert-aussichtsreichste-chip-aktie-2027-nvidia-nicht",
+   "zeit": "2026-12-07T18:30:00+00:00",
+   "gesehen": "2026-12-07T18:37:22.329287+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "starker halbleiterwert die aussichtsreichste chip aktie für 2027 nvidia ist es nicht",
+   "wort_ok": true,
+   "typ": null,
+   "typ_quelle": "ki",
+   "kern": false
+  },
   {
    "id": 28757811399015,
    "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324283-maerkte-usa-technologie-sektor-faellt-weiter-tesla-und-spacex-beenden-fusionsgespraeche-015.htm",
