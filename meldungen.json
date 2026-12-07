@@ -1,6 +1,180 @@
 {
- "stand": "2026-12-07T20:25:25.303055+00:00",
+ "stand": "2026-12-07T21:12:17.345958+00:00",
  "meldungen": [
+  {
+   "id": 251566951486264,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#apple tv continues hot streak with 16 golden globe nominations",
+   "titel": "Apple TV Continues Hot Streak With 16 Golden Globe Nominations",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-07T21:07:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Forbes",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "apple tv continues hot streak with 16 golden globe nominations",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 106848085524191,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#warum der nvidia kurs seit trumps unterstützung für die rückkehr von jensen huang um 21 gesunken ist",
+   "titel": "Warum der Nvidia-Kurs seit Trumps Unterstützung für die Rückkehr von Jensen Huang um 21% gesunken ist",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T20:50:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BeInCrypto",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "warum der nvidia kurs seit trumps unterstützung für die rückkehr von jensen huang um 21 gesunken ist",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 33803245668283,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70325016-vw-startet-us-offensive-neuer-id-buzz-und-id-4-nachfolger-sollen-den-markt-erobern-046.htm",
+   "titel": "VW startet US-Offensive: Neuer ID. Buzz und ID.4-Nachfolger sollen den Markt erobern",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70325016-vw-startet-us-offensive-neuer-id-buzz-und-id-4-nachfolger-sollen-den-markt-erobern-046.htm",
+   "zeit": "2026-12-07T20:45:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "IT-Times",
+   "pflicht": false,
+   "firmen": [
+    "Volkswagen"
+   ],
+   "titel_norm": "vw startet us offensive neuer id buzz und id 4 nachfolger sollen den markt erobern",
+   "wort_ok": true,
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
+  },
+  {
+   "id": 55391309319495,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#ios 27 3 rc ist da apple startet endspurt für das dezember update",
+   "titel": "iOS 27.3 RC ist da: Apple startet Endspurt für das Dezember-Update",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-07T20:29:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "WinFuture.de",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "ios 27 3 rc ist da apple startet endspurt für das dezember update",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 58384309576081,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324920-fusion-zwischen-spacex-und-tesla-vorerst-vom-tisch-und-es-gibt-einen-klaren-gewinner-des-scheiterns-088.htm",
+   "titel": "Fusion zwischen SpaceX und Tesla vorerst vom Tisch: Und es gibt einen klaren Gewinner des Scheiterns!",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70324920-fusion-zwischen-spacex-und-tesla-vorerst-vom-tisch-und-es-gibt-einen-klaren-gewinner-des-scheiterns-088.htm",
+   "zeit": "2026-12-07T20:27:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "börsennews.de",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "fusion zwischen spacex und tesla vorerst vom tisch und es gibt einen klaren gewinner des scheiterns",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
+  },
+  {
+   "id": 36279659853227,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#evening digest tesla spacex merger gets called off nvidia china deal under scrutiny",
+   "titel": "Evening digest: Tesla-SpaceX merger gets called off, Nvidia China deal under scrutiny",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T20:27:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "iNVEZZ.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Tesla"
+   ],
+   "titel_norm": "evening digest tesla spacex merger gets called off nvidia china deal under scrutiny",
+   "wort_ok": true,
+   "kat": null,
+   "typ": null,
+   "familie": null,
+   "typ_quelle": "ki",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 113487365447097,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#spacex und tesla blasen 3 5 billionen fusion ab",
+   "titel": "SpaceX und Tesla blasen 3,5-Billionen-Fusion ab",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T20:26:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "All-AI.de",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "spacex und tesla blasen 3 5 billionen fusion ab",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
   {
    "id": 139003571180629,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla robotaxi more than doubles miami area crosses into miami beach",
@@ -883,7 +1057,7 @@
    "zeit": "2026-12-07T18:30:00+00:00",
    "gesehen": "2026-12-07T18:37:22.329287+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -2999,11 +3173,14 @@
    ],
    "titel_norm": "leg immobilien hängt vonovia und branicks ab wer zinsfantasie und rückstand besser nutzt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 12615999069165,
@@ -3013,20 +3190,21 @@
    "zeit": "2026-12-07T15:29:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
    ],
    "titel_norm": "hat nvidia die panik entfacht bitcoin für michael burry ist die kryptowährung nicht mal 1 000 us dollar wert",
    "wort_ok": true,
-   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "typ": "Firmenspezifische Tonalität",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": null,
+   "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 32331516644188,
@@ -3045,10 +3223,13 @@
    "titel_norm": "apple and sony s latest noise canceling earbuds have never been cheaper",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 96186200123025,
@@ -3070,8 +3251,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 237312802763690,
@@ -3089,12 +3271,13 @@
    "titel_norm": "bmw museum ausstellungserfolg belle macchine verlängert neue sonderausstellungen zu 50 jahren bmw 7er reihe und 100 jahre nürburgring",
    "wort_ok": true,
    "kat": null,
-   "typ": "Operativ, Produkt, Kennzahlen",
-   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "news aktuell"
+   "typ_stand": 4,
+   "urheber": "news aktuell",
+   "richtung": "positiv"
   },
   {
    "id": 132646501863944,
@@ -3113,10 +3296,13 @@
    "titel_norm": "autokrise am standort deutschland mercedes kompromiss faul oder vorbildlich",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 153272418168487,
@@ -3135,10 +3321,13 @@
    "titel_norm": "kosten pro gefahrenem kilometer continental zum flottenbetrieb",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 26784607098215,
@@ -3157,10 +3346,13 @@
    "titel_norm": "vw considers xpeng s e e architecture for golf 9 china developed e motors battery and adas for ev version report says",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 127805764413395,
@@ -3178,12 +3370,13 @@
    "titel_norm": "aufseher von vw tochter audi für werk in usa zukunft für neckarsulm",
    "wort_ok": true,
    "kat": null,
-   "typ": "Auto & Mobilität",
-   "familie": "Auto & Mobilität",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "neutral"
   },
   {
    "id": 280691402678555,
@@ -3205,9 +3398,10 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "onvista",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "negativ"
   },
   {
    "id": 243444926261401,
@@ -3226,10 +3420,13 @@
    "titel_norm": "telekom will zum überall netz werden das ist geplant",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 229439478993848,
@@ -3248,10 +3445,13 @@
    "titel_norm": "2027 economic growth outlook heavily reliant on ai boom munich re",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Makro und externe Schocks",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 61676599178405,
@@ -3273,8 +3473,9 @@
    "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "FinanzNachrichten.de"
+   "typ_stand": 4,
+   "urheber": "FinanzNachrichten.de",
+   "richtung": "negativ"
   },
   {
    "id": 279065821767487,
@@ -3296,8 +3497,9 @@
    "familie": "Governance, Eigentum, Aktivismus",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "neutral"
   },
   {
    "id": 229727588478448,
@@ -3316,10 +3518,13 @@
    "titel_norm": "mercedes shares up on labour deal staff to work more",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 19281259233322,
@@ -3341,9 +3546,10 @@
    "familie": "Kapitalmaßnahmen und M&A",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "Seeking Alpha",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "positiv"
   },
   {
    "id": 55211934086043,
@@ -3364,9 +3570,10 @@
    "typ": "Operativ, Produkt, Kennzahlen",
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
-   "kern": false,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "kern": true,
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "positiv"
   },
   {
    "id": 222630157363265,
@@ -3385,10 +3592,13 @@
    "titel_norm": "telekom vodafone und o2 sollen sich ein handynetz teilen das steckt hinter der idee von 1 1",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 113018900742096,
@@ -3409,8 +3619,11 @@
    "kat": 28,
    "typ": "Großauftrag / Vertragsgewinn",
    "familie": "Produkt und operative Störfälle",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 244803687867633,
@@ -3429,10 +3642,13 @@
    "titel_norm": "ki im netz telekom denkt infrastruktur der zukunft neu",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 54271159723147,
@@ -3451,10 +3667,13 @@
    "titel_norm": "zulassungsstatistik mercedes profitiert stark vom elektroauto boom",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 175674633991418,
@@ -3476,9 +3695,10 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "Windkraft-Journal",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "positiv"
   },
   {
    "id": 210573614177763,
@@ -3496,12 +3716,13 @@
    "titel_norm": "rh and mercedes amg petronas formula one team reimagine race viewing with the unveiling of the abu dhabi club",
    "wort_ok": true,
    "kat": null,
-   "typ": "Operativ, Produkt, Kennzahlen",
-   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
-   "kern": false,
-   "typ_stand": 3,
-   "urheber": "Business Wire"
+   "kern": true,
+   "typ_stand": 4,
+   "urheber": "Business Wire",
+   "richtung": "positiv"
   },
   {
    "id": 230891781961313,
@@ -3520,10 +3741,13 @@
    "titel_norm": "aus für den bmw ix der elektro suv wird wohl eingestellt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 165065561615246,
@@ -3545,8 +3769,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 62225014138365,
@@ -3568,8 +3793,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (EN)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (EN)",
+   "richtung": "neutral"
   },
   {
    "id": 194184334875562,
@@ -3590,8 +3816,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 119082911534898,
@@ -3610,10 +3839,13 @@
    "titel_norm": "telekom glasfaser nur 18 der möglichen anschlüsse aktiv",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 60836796472846,
@@ -3631,11 +3863,14 @@
    ],
    "titel_norm": "mercedes benz aktie sparen allein reicht nicht",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 130922721058960,
@@ -3657,8 +3892,9 @@
    "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "negativ"
   },
   {
    "id": 155935091590355,
@@ -3677,10 +3913,13 @@
    "titel_norm": "teilautomatisiertes fahren bmw autobahnassisten fährt nun in mehr ländern",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 160455467893536,
@@ -3702,8 +3941,9 @@
    "familie": "Kapitalmaßnahmen und M&A",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "tagesschau"
+   "typ_stand": 4,
+   "urheber": "tagesschau",
+   "richtung": "neutral"
   },
   {
    "id": 63812578083421,
@@ -3725,8 +3965,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "negativ"
   },
   {
    "id": 249561430669455,
@@ -3743,13 +3984,14 @@
    ],
    "titel_norm": "mercedes benz aktie trotz sparpaket weitere 11",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "negativ"
   },
   {
    "id": 165614534037009,
@@ -3771,8 +4013,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 96965265678578,
@@ -3791,10 +4034,13 @@
    "titel_norm": "telekom glasfaser rekordausbau aber nur 18 prozent buchen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 125809555735714,
@@ -3816,8 +4062,9 @@
    "typ_quelle": "ki",
    "kat": 6,
    "familie": "Gewinn und Prognose",
-   "typ_stand": 3,
-   "urheber": "dpa-AFX-Analyser"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX-Analyser",
+   "richtung": "neutral"
   },
   {
    "id": 27729584452767,
@@ -3836,10 +4083,13 @@
    "titel_norm": "personalie porsche holt vertriebschef von bmw mini chef jean philippe parain folgt auf becker",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 255192475945519,
@@ -3861,8 +4111,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 43326666021350,
@@ -3881,10 +4132,13 @@
    "titel_norm": "schwäbisch gmünd sternpark übernimmt mercedes niederlassung",
    "wort_ok": true,
    "kat": null,
-   "typ": "Übernahme oder Fusion",
-   "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Kapitalstruktur und Umstrukturierung",
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 17646862745152,
@@ -3903,10 +4157,13 @@
    "titel_norm": "aws re invent boosts deutsche bank s confidence in amazon stock",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 250406022069442,
@@ -3923,13 +4180,14 @@
    ],
    "titel_norm": "deutsche börse news warren buffett ist tot sein anlagestil lebt",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "neutral"
   },
   {
    "id": 233887054924121,
@@ -3948,10 +4206,13 @@
    "titel_norm": "telekom glasfaser liegt an 15 millionen haushalten",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 177824148755972,
@@ -3961,7 +4222,7 @@
    "zeit": "2026-12-07T12:45:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -3973,8 +4234,9 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 125297693053715,
@@ -3991,13 +4253,14 @@
    ],
    "titel_norm": "online anzeigen unter druck jpmorgan bremst optimismus für scout24",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "IT-Times"
+   "typ_stand": 4,
+   "urheber": "IT-Times",
+   "richtung": "negativ"
   },
   {
    "id": 179298245807683,
@@ -4020,9 +4283,10 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "Société Générale",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "neutral"
   },
   {
    "id": 248434177349324,
@@ -4041,10 +4305,13 @@
    "titel_norm": "airbus tochter satair baut neues logistikzentrum in guangzhou",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 65925960446612,
@@ -4063,10 +4330,13 @@
    "titel_norm": "trotz extraschutz beim dhl paket dieser abgabefehler kann teuer werden",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 256365992176144,
@@ -4088,8 +4358,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "XTB"
+   "typ_stand": 4,
+   "urheber": "XTB",
+   "richtung": "positiv"
   },
   {
    "id": 2952996142394,
@@ -4108,10 +4379,13 @@
    "titel_norm": "allianz prüft schadenakte wird butler james zum sanierungsfall",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 102925744148996,
@@ -4133,8 +4407,9 @@
    "familie": "Makro und externe Schocks",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "neutral"
   },
   {
    "id": 145709151798436,
@@ -4153,10 +4428,13 @@
    "titel_norm": "glasfaser ausbau telekom prescht vor doch 82 prozent zögern",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 141502277943611,
@@ -4177,8 +4455,11 @@
    "kat": 6,
    "typ": "Analysten-Upgrade / -Downgrade",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 116994181531900,
@@ -4196,11 +4477,14 @@
    ],
    "titel_norm": "volker raffel ceo of e on romania speech at the valorem study presentation conference",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Personalie",
-   "familie": "Personal und Governance",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 265951068697491,
@@ -4210,7 +4494,7 @@
    "zeit": "2026-12-07T12:15:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Tesla"
@@ -4222,8 +4506,9 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 245424633886424,
@@ -4245,8 +4530,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "IT-Times"
+   "typ_stand": 4,
+   "urheber": "IT-Times",
+   "richtung": "negativ"
   },
   {
    "id": 241895706474248,
@@ -4268,8 +4554,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 199804135751927,
@@ -4287,11 +4574,14 @@
    ],
    "titel_norm": "rheinmetall liefert geschützte hochmobile sanitätseinrichtungen nato role 2b das baainbw hat aus",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 264715679809103,
@@ -4310,10 +4600,13 @@
    "titel_norm": "mercedes c 63 amg elektrisch strom klatsche für den elektrischen m3",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 164396505338715,
@@ -4335,8 +4628,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 206098357452580,
@@ -4355,10 +4649,13 @@
    "titel_norm": "neuer anlauf zur wiederbelebung von pan am mit einem airbus a320 ab miami",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Airline & Logistik",
+   "familie": "Airline & Logistik",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 76458825811130,
@@ -4379,9 +4676,10 @@
    "typ": "Operativ, Produkt, Kennzahlen",
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
-   "kern": false,
-   "typ_stand": 3,
-   "urheber": "AFX News"
+   "kern": true,
+   "typ_stand": 4,
+   "urheber": "AFX News",
+   "richtung": "positiv"
   },
   {
    "id": 205055155966312,
@@ -4400,10 +4698,13 @@
    "titel_norm": "continental wird partner des deutschen skiverbandes",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 109706512414007,
@@ -4421,13 +4722,14 @@
    "titel_norm": "tesla pflichtmeldung an die us börsenaufsicht sonstige ereignisse",
    "wort_ok": true,
    "kat": null,
-   "typ": "Governance, Eigentum, Aktivismus",
-   "familie": "Governance, Eigentum, Aktivismus",
+   "typ": null,
+   "familie": null,
    "typ_quelle": "ki",
    "eigener_titel": true,
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "SEC"
+   "typ_stand": 4,
+   "urheber": "SEC",
+   "richtung": "neutral"
   },
   {
    "id": 159595233173754,
@@ -4449,8 +4751,9 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "4investors"
+   "typ_stand": 4,
+   "urheber": "4investors",
+   "richtung": "positiv"
   },
   {
    "id": 269950768299618,
@@ -4469,10 +4772,13 @@
    "titel_norm": "bmw autobahnassistent ota update erweitert die funktionen und länderunterstützung",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 93578136118394,
@@ -4491,10 +4797,13 @@
    "titel_norm": "die deutsche bank bietet 200 euro bonus zum girokonto",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 28753574324643,
@@ -4511,13 +4820,14 @@
    ],
    "titel_norm": "2 100 in einem jahr deutsche bank traut deutschem spacex lieferanten singulus großes zu",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "ARIVA.de"
+   "typ_stand": 4,
+   "urheber": "ARIVA.de",
+   "richtung": "positiv"
   },
   {
    "id": 189970541481156,
@@ -4527,7 +4837,7 @@
    "zeit": "2026-12-07T11:40:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "SAP"
@@ -4539,8 +4849,9 @@
    "typ_quelle": "ki",
    "kat": 6,
    "familie": "Gewinn und Prognose",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "positiv"
   },
   {
    "id": 271813946011408,
@@ -4562,9 +4873,10 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
+   "typ_stand": 4,
    "urheber": "LOGISTRA",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "richtung": "neutral"
   },
   {
    "id": 118099085222142,
@@ -4582,11 +4894,14 @@
    ],
    "titel_norm": "airbus builds a plan b for the day ai stops being cheap",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 132960406390783,
@@ -4603,13 +4918,14 @@
    ],
    "titel_norm": "renk aktie stürzt ab jetzt wird rheinmetall zum problem",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "börsennews.de"
+   "typ_stand": 4,
+   "urheber": "börsennews.de",
+   "richtung": "negativ"
   },
   {
    "id": 200427893701820,
@@ -4627,11 +4943,14 @@
    ],
    "titel_norm": "rheinmetall boomt doch zwei ki firmen wachsen noch schneller",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 174532783830010,
@@ -4649,11 +4968,14 @@
    ],
    "titel_norm": "leapmotor b03x im praxistest ein id cross aus china der vw wehtun dürfte",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 34953152071066,
@@ -4663,7 +4985,7 @@
    "zeit": "2026-12-07T11:20:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Rheinmetall"
@@ -4675,8 +4997,9 @@
    "typ_quelle": "ki",
    "kat": 28,
    "familie": "Produkt und operative Störfälle",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "positiv"
   },
   {
    "id": 151801771971429,
@@ -4695,10 +5018,13 @@
    "titel_norm": "bmw ix das ende des elektro flaggschiffs",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 175535466334259,
@@ -4720,8 +5046,9 @@
    "familie": "Produkt und operative Störfälle",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "4investors"
+   "typ_stand": 4,
+   "urheber": "4investors",
+   "richtung": "positiv"
   },
   {
    "id": 61452172581014,
@@ -4739,11 +5066,14 @@
    ],
    "titel_norm": "vw bringt erst den id roc dann den id golf und prüft dafür auch technik aus china",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 167873559456030,
@@ -4762,10 +5092,13 @@
    "titel_norm": "exklusiv lehre aus kundenfeedback commerzbank nimmt ava das gesicht",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Attention / Rebranding",
+   "familie": "Attention / Rebranding",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 26601260344636,
@@ -4787,8 +5120,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "neutral"
   },
   {
    "id": 276902499928569,
@@ -4810,8 +5144,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "neutral"
   },
   {
    "id": 224350642121639,
@@ -4833,8 +5168,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "negativ"
   },
   {
    "id": 162693046969285,
@@ -4856,8 +5192,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "neutral"
   },
   {
    "id": 153095788572260,
@@ -4878,9 +5215,10 @@
    "typ": "Medien, Sentiment und Aufmerksamkeit",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
-   "kern": false,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "kern": true,
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "negativ"
   },
   {
    "id": 191855192572520,
@@ -4899,10 +5237,13 @@
    "titel_norm": "vw soll china technik für den golf mk9 erwägen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 121643541885034,
@@ -4920,11 +5261,14 @@
    ],
    "titel_norm": "mercedes benz hamburger tafel bekommt esprinter mit kerstner kühler",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 109,
+   "typ": "Corporate Philanthropy/Katastrophenspende",
+   "familie": "ESG und Soziales",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 93898111579249,
@@ -4944,10 +5288,13 @@
    "titel_norm": "mercedes shares get boost from labour deal seen as blueprint for vw",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 90547815216604,
@@ -4969,8 +5316,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 253494503147027,
@@ -4992,8 +5340,9 @@
    "familie": "Personal und Governance",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "positiv"
   },
   {
    "id": 25139520844172,
@@ -5003,7 +5352,7 @@
    "zeit": "2026-12-07T10:29:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -5015,8 +5364,9 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 277288092144070,
@@ -5035,10 +5385,13 @@
    "titel_norm": "neue strategie der schwierige aufbruch von siemens",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 272089393239524,
@@ -5060,8 +5413,9 @@
    "familie": "Produkt und operative Störfälle",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "positiv"
   },
   {
    "id": 82631271900044,
@@ -5079,11 +5433,14 @@
    ],
    "titel_norm": "volkswagen bestätigt vw id roc für ende des jahrzehnts",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 199188831621439,
@@ -5100,13 +5457,14 @@
    ],
    "titel_norm": "eqs cms beiersdorf aktiengesellschaft bekanntmachung gemäß art 5 abs 1 lit b der verordnung eu nr 596 2014 und art 2 abs 2 und 3 der delegierten verordnung eu nr 2016 1052",
    "wort_ok": true,
-   "kat": 11,
-   "typ": "Aktienrückkauf",
-   "familie": "Kapitalmaßnahmen und M&A",
+   "kat": null,
+   "typ": null,
+   "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (DE)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (DE)",
+   "richtung": "neutral"
   },
   {
    "id": 205251306992317,
@@ -5123,13 +5481,14 @@
    ],
    "titel_norm": "gea analysten sehen weiteres potenzial",
    "wort_ok": true,
-   "kat": 41,
-   "typ": "Firmenspezifische Tonalität",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "4investors"
+   "typ_stand": 4,
+   "urheber": "4investors",
+   "richtung": "positiv"
   },
   {
    "id": 6175714210943,
@@ -5150,8 +5509,11 @@
    "kat": 28,
    "typ": "Großauftrag / Vertragsgewinn",
    "familie": "Produkt und operative Störfälle",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 125355733649799,
@@ -5169,11 +5531,14 @@
    ],
    "titel_norm": "bundeswehr bestellt 16 weitere geschützte sanitätseinrichtungen bei rheinmetall",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 12753429148885,
@@ -5191,11 +5556,14 @@
    ],
    "titel_norm": "continental aktie ubs top pick für 2027 doch die modelle sehen kaum luft",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 163695325919302,
@@ -5213,11 +5581,14 @@
    ],
    "titel_norm": "rheinmetall zeigt erstmals flarakpanzer iris t sls mit neuem turmdesign",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 245771343193931,
@@ -5236,10 +5607,13 @@
    "titel_norm": "rwe completes thor turbine installation",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 140491885824950,
@@ -5259,10 +5633,13 @@
    "titel_norm": "deutsche bank commerzbank unicredit vertrauensfrage an alle 7 vorstände",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 121032448159763,
@@ -5281,10 +5658,13 @@
    "titel_norm": "infineon aixtron süss microtec lieferungen auf dem prüfstand",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 127154956579867,
@@ -5303,10 +5683,13 @@
    "titel_norm": "rheinmetall renk hensoldt millionenauftrag trifft auf abstufung",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Gewinn und Prognose",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 212764547542673,
@@ -5325,10 +5708,13 @@
    "titel_norm": "also öffnet den it channel für siemens",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 24255194948257,
@@ -5347,10 +5733,13 @@
    "titel_norm": "bmw ix ist in deutschland nicht mehr frei konfigurierbar",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 10757159729213,
@@ -5368,11 +5757,14 @@
    ],
    "titel_norm": "adidas zwei banken bleiben positiv was steckt dahinter",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 157006237383842,
@@ -5391,10 +5783,13 @@
    "titel_norm": "airbus a330neo triebwerksproblem worauf es jetzt ankommt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 23498257083871,
@@ -5412,11 +5807,14 @@
    ],
    "titel_norm": "basf gründet indien joint venture was jetzt wichtig wird",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 89181865815659,
@@ -5434,11 +5832,14 @@
    ],
    "titel_norm": "bmw ag umsatz unter druck was anleger jetzt prüfen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 269287659242890,
@@ -5456,11 +5857,14 @@
    ],
    "titel_norm": "heidelberg materials bankenlob was jetzt zählt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 97151159246719,
@@ -5481,8 +5885,11 @@
    "kat": 28,
    "typ": "Großauftrag / Vertragsgewinn",
    "familie": "Produkt und operative Störfälle",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 54825700794372,
@@ -5501,10 +5908,13 @@
    "titel_norm": "rwe ag startet kraftwerksbau was anleger jetzt prüfen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 217064132183233,
@@ -5526,8 +5936,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "Bernecker Börsenbriefe"
+   "typ_stand": 4,
+   "urheber": "Bernecker Börsenbriefe",
+   "richtung": "neutral"
   },
   {
    "id": 224193730134482,
@@ -5582,7 +5993,7 @@
    "zeit": "2026-12-07T08:41:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Tesla"
@@ -6372,7 +6783,7 @@
    "zeit": "2026-12-07T07:05:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -6395,7 +6806,7 @@
    "zeit": "2026-12-07T06:28:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -6779,7 +7190,7 @@
    "zeit": "2026-12-06T16:00:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia",
@@ -6803,7 +7214,7 @@
    "zeit": "2026-12-06T15:59:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -7829,7 +8240,7 @@
    "zeit": "2026-12-05T08:00:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Commerzbank"
@@ -8055,7 +8466,7 @@
    "zeit": "2026-12-04T20:27:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -8570,7 +8981,7 @@
    "zeit": "2026-12-04T14:00:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -8729,7 +9140,7 @@
    "zeit": "2026-12-04T13:00:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Allianz",
@@ -8923,7 +9334,7 @@
    "zeit": "2026-12-04T10:28:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -9184,7 +9595,7 @@
    "zeit": "2026-12-04T06:58:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -9295,7 +9706,7 @@
    "zeit": "2026-12-04T05:15:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Mercedes-Benz"
@@ -9340,7 +9751,7 @@
    "zeit": "2026-12-03T19:49:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Nvidia"
@@ -9450,7 +9861,7 @@
    "zeit": "2026-12-03T16:30:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Allianz",
@@ -9910,7 +10321,7 @@
    "zeit": "2026-12-03T14:00:00+00:00",
    "gesehen": "2026-12-07T16:08:47.165642+00:00",
    "feed": "news_wo",
-   "quelle": "Wirtschaftsnachrichten",
+   "quelle": "wallstreet-online",
    "pflicht": false,
    "firmen": [
     "Mercedes-Benz"
@@ -10594,6 +11005,29 @@
    "familie": null,
    "typ_quelle": "stichwort",
    "urheber": "onemarkets Blog"
+  },
+  {
+   "id": 36789841581712,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/siemens-ag.htm#siemens bwm und sap beteiligen sich an europäischer ki allianz",
+   "titel": "Siemens, BWM und SAP beteiligen sich an europäischer KI-Allianz",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/siemens-ag.htm",
+   "zeit": "2026-12-03T08:51:00+00:00",
+   "gesehen": "2026-12-07T21:12:17.345958+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "manager-magazin.de",
+   "pflicht": false,
+   "firmen": [
+    "SAP",
+    "Siemens"
+   ],
+   "titel_norm": "siemens bwm und sap beteiligen sich an europäischer ki allianz",
+   "wort_ok": true,
+   "kat": null,
+   "typ": null,
+   "familie": null,
+   "typ_quelle": "stichwort",
+   "urheber_gesucht": true
   },
   {
    "id": 53820220844236,
