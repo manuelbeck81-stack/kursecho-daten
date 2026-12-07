@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T18:37:22.329287+00:00",
+ "stand": "2026-12-07T19:07:16.016914+00:00",
  "meldungen": [
   {
    "id": 118886634540363,
@@ -16,9 +16,12 @@
    ],
    "titel_norm": "munich re fährt nach cyberangriff online dienste wieder hoch",
    "wort_ok": true,
-   "typ": "Störung im Betrieb",
+   "typ": "Cyberangriff / Datenleck",
    "typ_quelle": "ki",
-   "kern": true
+   "kern": true,
+   "kat": 30,
+   "familie": "Produkt und operative Störfälle",
+   "typ_stand": 2
   },
   {
    "id": 183544507664226,
@@ -35,9 +38,12 @@
    ],
    "titel_norm": "starker halbleiterwert die aussichtsreichste chip aktie für 2027 nvidia ist es nicht",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "typ_quelle": "ki",
-   "kern": false
+   "kern": true,
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 28757811399015,
@@ -54,9 +60,12 @@
    ],
    "titel_norm": "märkte usa technologie sektor fällt weiter tesla und spacex beenden fusionsgespräche",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion",
+   "typ": "Übernahme — Käufer",
    "typ_quelle": "ki",
-   "kern": true
+   "kern": true,
+   "kat": 10,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 52492727891033,
@@ -73,9 +82,12 @@
    ],
    "titel_norm": "vw verkaufen provokation oder kluger gedanke",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "typ_quelle": "ki",
-   "kern": true
+   "kern": true,
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 97035166585797,
@@ -92,9 +104,12 @@
    ],
    "titel_norm": "eqs adhoc airbus se airbus reports share buyback transactions 30 nov to 4 dec 2026",
    "wort_ok": true,
-   "typ": "Kapitalmaßnahme",
+   "typ": "Aktienrückkauf",
    "typ_quelle": "ki",
-   "kern": true
+   "kern": true,
+   "kat": 11,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 240341509499440,
@@ -111,9 +126,12 @@
    ],
    "titel_norm": "pta cms siemens energy ag bekanntmachung nach art 5 abs 1 lit b abs 3 der verordnung eu nr 596 2014 erwerb eigener aktien 11 zwischenmeldung",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Aktienrückkauf",
    "typ_quelle": "ki",
-   "kern": true
+   "kern": true,
+   "kat": 11,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 45815609457253,
@@ -130,9 +148,12 @@
    ],
    "titel_norm": "apple bekommt die kehrseite des ki booms zu spüren",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 25180640800959,
@@ -149,9 +170,12 @@
    ],
    "titel_norm": "broadcom aktie im abwärtssog der nvidia aktie bringen die quartalszahlen am mittwoch die wende",
    "wort_ok": true,
-   "typ": null,
-   "kern": true,
-   "typ_quelle": "ki"
+   "typ": "News- vs. No-News-Bewegung",
+   "kern": false,
+   "typ_quelle": "ki",
+   "kat": 42,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 270855034087050,
@@ -168,9 +192,12 @@
    ],
    "titel_norm": "fusion von tesla und spacex vorerst gescheitert tesla aktie fällt",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion",
+   "typ": "Übernahme — Käufer",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 10,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 77731465143397,
@@ -187,9 +214,12 @@
    ],
    "titel_norm": "airbus reports share buyback transactions 30 nov to 4 dec 2026",
    "wort_ok": true,
-   "typ": "Kapitalmaßnahme",
+   "typ": "Aktienrückkauf",
    "typ_quelle": "ki",
-   "kern": true
+   "kern": true,
+   "kat": 11,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 280196997397541,
@@ -206,9 +236,12 @@
    ],
    "titel_norm": "unicredit hält knapp 50 prozent an der commerzbank",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion",
+   "typ": "Kontroll-Blockverkauf/-akquisition",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 78,
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_stand": 2
   },
   {
    "id": 119072179957320,
@@ -225,9 +258,12 @@
    ],
    "titel_norm": "tesla aktie stürzt ab mega fusion mit spacex geplatzt was bedeutet das für elon musk",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion",
+   "typ": "Übernahme — Käufer",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 10,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 273998948431157,
@@ -244,9 +280,12 @@
    ],
    "titel_norm": "renk allianz mit patria und diehl für unbemannte militärfahrzeuge",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Joint Venture",
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 93,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_stand": 2
   },
   {
    "id": 12615999069165,
@@ -263,9 +302,12 @@
    ],
    "titel_norm": "hat nvidia die panik entfacht bitcoin für michael burry ist die kryptowährung nicht mal 1 000 us dollar wert",
    "wort_ok": true,
-   "typ": null,
-   "kern": true,
-   "typ_quelle": "ki"
+   "typ": "Firmenspezifische Tonalität",
+   "kern": false,
+   "typ_quelle": "ki",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 125809555735714,
@@ -282,9 +324,12 @@
    ],
    "titel_norm": "jpmorgan stuft tesla auf neutral",
    "wort_ok": true,
-   "typ": "Analystenstimme",
+   "typ": "Analysten-Upgrade / -Downgrade",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 6,
+   "familie": "Gewinn und Prognose",
+   "typ_stand": 2
   },
   {
    "id": 177824148755972,
@@ -301,9 +346,12 @@
    ],
    "titel_norm": "kommentar darum zerstört jensen huang nvidia",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 265951068697491,
@@ -320,9 +368,12 @@
    ],
    "titel_norm": "tesla aktie fällt 12 prozent aus für die elon inc tesla lässt spacex deal platzen",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion",
+   "typ": "Übernahme — Käufer",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 10,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_stand": 2
   },
   {
    "id": 189970541481156,
@@ -339,9 +390,12 @@
    ],
    "titel_norm": "ki made in germany darum kürt die bank of america sap zum top pick für 2027",
    "wort_ok": true,
-   "typ": "Analystenstimme",
+   "typ": "Analysten-Upgrade / -Downgrade",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 6,
+   "familie": "Gewinn und Prognose",
+   "typ_stand": 2
   },
   {
    "id": 34953152071066,
@@ -358,9 +412,12 @@
    ],
    "titel_norm": "großer rüstungsdeal bundeswehr beschert rheinmetall einen rekordauftrag",
    "wort_ok": true,
-   "typ": "Auftrag",
+   "typ": "Großauftrag / Vertragsgewinn",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 28,
+   "familie": "Produkt und operative Störfälle",
+   "typ_stand": 2
   },
   {
    "id": 25139520844172,
@@ -377,9 +434,12 @@
    ],
    "titel_norm": "nervenkrieg für aktionäre nvidia am mittwoch könnte der albtraum eine neue dimension erreichen",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 72877907302999,
@@ -396,9 +456,12 @@
    ],
    "titel_norm": "nach cyberangriff batteriehersteller stellt produktion ein tesla gm betroffen catl profitiert",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Kunden-Lieferanten-Spillover",
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 39,
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_stand": 2
   },
   {
    "id": 14098209502832,
@@ -415,9 +478,12 @@
    ],
    "titel_norm": "euro schwach wie lange nicht nvidia sorgen erreichen den dax",
    "wort_ok": true,
-   "typ": null,
+   "typ": "News- vs. No-News-Bewegung",
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 42,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 98040905379458,
@@ -434,9 +500,12 @@
    ],
    "titel_norm": "wichtige wall street zahlen entthront broadcom jetzt nvidia außerdem burry aktien adobe und lululemon",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 274721811942020,
@@ -456,7 +525,10 @@
    "wort_ok": true,
    "typ": null,
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": null,
+   "familie": null,
+   "typ_stand": 2
   },
   {
    "id": 215320420091766,
@@ -473,9 +545,12 @@
    ],
    "titel_norm": "nvidia vor 65 crash ausgerechnet die beliebtesten aktien könnten etf anleger 2027 ruinieren",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Firmenspezifische Tonalität",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 14896336830972,
@@ -492,9 +567,12 @@
    ],
    "titel_norm": "abschied der mittelstandsbank made in mailand was wird aus der commerzbank",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Divestiture/Sell-off",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 51,
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "typ_stand": 2
   },
   {
    "id": 23293061458257,
@@ -511,9 +589,12 @@
    ],
    "titel_norm": "korrektur nvidia droht der nächste kursrutsch die 100 dollar marke wackelt",
    "wort_ok": true,
-   "typ": null,
+   "typ": "News- vs. No-News-Bewegung",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 42,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 280838329210320,
@@ -532,7 +613,10 @@
    "wort_ok": true,
    "typ": null,
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": null,
+   "familie": null,
+   "typ_stand": 2
   },
   {
    "id": 277396252486477,
@@ -550,9 +634,12 @@
    ],
    "titel_norm": "europas digitale aufrüstung rheinmetall thales und saab europas rüstungselite schmiedet allianz",
    "wort_ok": true,
-   "typ": null,
-   "kern": true,
-   "typ_quelle": "ki"
+   "typ": "Joint Venture",
+   "kern": false,
+   "typ_quelle": "ki",
+   "kat": 93,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_stand": 2
   },
   {
    "id": 118902891121751,
@@ -569,9 +656,12 @@
    ],
    "titel_norm": "huang im kreuzverhör wie nvidia chips einem iran satelliten geholfen haben sollen",
    "wort_ok": true,
-   "typ": "Recht und Regulierung",
+   "typ": "Exportkontrollen (Kunde gelistet)",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 36,
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_stand": 2
   },
   {
    "id": 129624513322466,
@@ -588,9 +678,12 @@
    ],
    "titel_norm": "ki sorgen kehren zurück openai sorgt für schockmoment nvidia nasdaq asien tiefrot aber dax stark",
    "wort_ok": true,
-   "typ": null,
+   "typ": "News- vs. No-News-Bewegung",
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 42,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_stand": 2
   },
   {
    "id": 142971169468195,
@@ -607,9 +700,12 @@
    ],
    "titel_norm": "neues gesetz auf dem weg handelskrieg nimmt wieder fahrt auf gerät mercedes zwischen die fronten",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Zoll-/Handelspolitik-Ankündigung",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 113,
+   "familie": "Makro und externe Schocks",
+   "typ_stand": 2
   },
   {
    "id": 14778978957980,
@@ -626,9 +722,12 @@
    ],
    "titel_norm": "es ist erst der anfang nvidia chef huang im senat affären schmuggel und ein lügenvorwurf",
    "wort_ok": true,
-   "typ": "Recht und Regulierung",
+   "typ": "Exportkontrollen (Kunde gelistet)",
    "kern": true,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 36,
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_stand": 2
   },
   {
    "id": 254826845655200,
@@ -646,9 +745,12 @@
    ],
    "titel_norm": "neue allianz gegen drohnen mit ki gegen drohnen deutsche telekom erschließt neuen wachstumsmarkt",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Joint Venture",
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": 93,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_stand": 2
   },
   {
    "id": 839253857192,
@@ -667,7 +769,10 @@
    "wort_ok": true,
    "typ": null,
    "kern": false,
-   "typ_quelle": "ki"
+   "typ_quelle": "ki",
+   "kat": null,
+   "familie": null,
+   "typ_stand": 2
   }
  ]
 }
