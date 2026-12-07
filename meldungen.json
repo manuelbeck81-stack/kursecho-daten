@@ -1,0 +1,408 @@
+{
+ "stand": "2026-12-07T16:08:47.165642+00:00",
+ "meldungen": [
+  {
+   "id": 280196997397541,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323276-unicredit-haelt-knapp-50-prozent-an-der-commerzbank-015.htm",
+   "titel": "Unicredit hält knapp 50 Prozent an der Commerzbank",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70323276-unicredit-haelt-knapp-50-prozent-an-der-commerzbank-015.htm",
+   "zeit": "2026-12-07T15:51:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Commerzbank"
+   ],
+   "titel_norm": "unicredit hält knapp 50 prozent an der commerzbank",
+   "wort_ok": true
+  },
+  {
+   "id": 119072179957320,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323241-tesla-aktie-stuerzt-ab-mega-fusion-mit-spacex-geplatzt-was-bedeutet-das-fuer-elon-musk-503.htm",
+   "titel": "Tesla-Aktie stürzt ab: Mega-Fusion mit SpaceX geplatzt - was bedeutet das für Elon Musk?",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70323241-tesla-aktie-stuerzt-ab-mega-fusion-mit-spacex-geplatzt-was-bedeutet-das-fuer-elon-musk-503.htm",
+   "zeit": "2026-12-07T15:46:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla aktie stürzt ab mega fusion mit spacex geplatzt was bedeutet das für elon musk",
+   "wort_ok": true
+  },
+  {
+   "id": 273998948431157,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323216-renk-allianz-mit-patria-und-diehl-fuer-unbemannte-militaerfahrzeuge-424.htm",
+   "titel": "RENK: Allianz mit Patria und Diehl für unbemannte Militärfahrzeuge",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70323216-renk-allianz-mit-patria-und-diehl-fuer-unbemannte-militaerfahrzeuge-424.htm",
+   "zeit": "2026-12-07T15:45:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Allianz"
+   ],
+   "titel_norm": "renk allianz mit patria und diehl für unbemannte militärfahrzeuge",
+   "wort_ok": true
+  },
+  {
+   "id": 12615999069165,
+   "guid": "https://www.wallstreet-online.de/rss/21802640",
+   "titel": "Hat Nvidia die Panik entfacht?: Bitcoin: Für Michael Burry ist die Kryptowährung nicht mal 1.000 US-Dollar wert",
+   "link": "https://www.wallstreet-online.de/nachricht/21802640-nvidia-panik-entfacht-bitcoin-michael-burry-kryptowaehrung-1-000-us-dollar-wert",
+   "zeit": "2026-12-07T15:29:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "hat nvidia die panik entfacht bitcoin für michael burry ist die kryptowährung nicht mal 1 000 us dollar wert",
+   "wort_ok": true
+  },
+  {
+   "id": 125809555735714,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70321288-jpmorgan-stuft-tesla-auf-neutral-322.htm",
+   "titel": "JPMORGAN stuft Tesla auf 'Neutral'",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70321288-jpmorgan-stuft-tesla-auf-neutral-322.htm",
+   "zeit": "2026-12-07T13:06:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "analysen",
+   "quelle": "Analysten",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "jpmorgan stuft tesla auf neutral",
+   "wort_ok": true
+  },
+  {
+   "id": 177824148755972,
+   "guid": "https://www.wallstreet-online.de/rss/21803129",
+   "titel": "Kommentar: Darum zerstört Jensen Huang Nvidia",
+   "link": "https://www.wallstreet-online.de/nachricht/21803129-kommentar-zerstoert-jensen-huang-nvidia",
+   "zeit": "2026-12-07T12:45:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "kommentar darum zerstört jensen huang nvidia",
+   "wort_ok": true
+  },
+  {
+   "id": 265951068697491,
+   "guid": "https://www.wallstreet-online.de/rss/21803057",
+   "titel": "Tesla-Aktie fällt 12 Prozent!: Aus für die Elon Inc.: Tesla lässt SpaceX-Deal platzen",
+   "link": "https://www.wallstreet-online.de/nachricht/21803057-tesla-aktie-faellt-12-prozent-elon-inc-tesla-laesst-spacex-deal-platzen",
+   "zeit": "2026-12-07T12:15:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla aktie fällt 12 prozent aus für die elon inc tesla lässt spacex deal platzen",
+   "wort_ok": true
+  },
+  {
+   "id": 189970541481156,
+   "guid": "https://www.wallstreet-online.de/rss/21802868",
+   "titel": "KI made in Germany: Darum kürt die Bank of America SAP zum Top-Pick für 2027",
+   "link": "https://www.wallstreet-online.de/nachricht/21802868-ki-made-germany-kuert-bank-of-america-sap-top-pick-2027",
+   "zeit": "2026-12-07T11:40:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "SAP"
+   ],
+   "titel_norm": "ki made in germany darum kürt die bank of america sap zum top pick für 2027",
+   "wort_ok": true
+  },
+  {
+   "id": 34953152071066,
+   "guid": "https://www.wallstreet-online.de/rss/21802658",
+   "titel": "Großer Rüstungsdeal: Bundeswehr beschert Rheinmetall einen Rekordauftrag",
+   "link": "https://www.wallstreet-online.de/nachricht/21802658-grosser-ruestungsdeal-bundeswehr-beschert-rheinmetall-rekordauftrag",
+   "zeit": "2026-12-07T11:20:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Rheinmetall"
+   ],
+   "titel_norm": "großer rüstungsdeal bundeswehr beschert rheinmetall einen rekordauftrag",
+   "wort_ok": true
+  },
+  {
+   "id": 25139520844172,
+   "guid": "https://www.wallstreet-online.de/rss/21802229",
+   "titel": "Nervenkrieg für Aktionäre: Nvidia: Am Mittwoch könnte der Albtraum eine neue Dimension erreichen!",
+   "link": "https://www.wallstreet-online.de/nachricht/21802229-nervenkrieg-aktionaere-nvidia-mittwoch-albtraum-dimension-erreichen",
+   "zeit": "2026-12-07T10:29:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nervenkrieg für aktionäre nvidia am mittwoch könnte der albtraum eine neue dimension erreichen",
+   "wort_ok": true
+  },
+  {
+   "id": 72877907302999,
+   "guid": "https://www.wallstreet-online.de/rss/21800858",
+   "titel": "Nach Cyberangriff: Batteriehersteller stellt Produktion ein: Tesla & GM betroffen, CATL profitiert!",
+   "link": "https://www.wallstreet-online.de/nachricht/21800858-cyberangriff-batteriehersteller-stellt-produktion-ein-tesla-gm-betroffen-catl-profitiert",
+   "zeit": "2026-12-07T08:41:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "nach cyberangriff batteriehersteller stellt produktion ein tesla gm betroffen catl profitiert",
+   "wort_ok": true
+  },
+  {
+   "id": 14098209502832,
+   "guid": "https://www.wallstreet-online.de/rss/21800756",
+   "titel": "Euro schwach wie lange nicht: Nvidia-Sorgen erreichen den DAX",
+   "link": "https://www.wallstreet-online.de/nachricht/21800756-euro-schwach-lange-nicht-nvidia-sorgen-erreichen-dax",
+   "zeit": "2026-12-07T07:05:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "euro schwach wie lange nicht nvidia sorgen erreichen den dax",
+   "wort_ok": true
+  },
+  {
+   "id": 98040905379458,
+   "guid": "https://www.wallstreet-online.de/rss/21800531",
+   "titel": "Wichtige Wall-Street-Zahlen: Entthront Broadcom jetzt Nvidia? Außerdem: Burry-Aktien Adobe und Lululemon!",
+   "link": "https://www.wallstreet-online.de/nachricht/21800531-wichtige-wall-street-zahlen-entthront-broadcom-nvidia-ausserdem-burry-aktien-adobe-lululemon",
+   "zeit": "2026-12-07T06:28:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "wichtige wall street zahlen entthront broadcom jetzt nvidia außerdem burry aktien adobe und lululemon",
+   "wort_ok": true
+  },
+  {
+   "id": 274721811942020,
+   "guid": "https://www.wallstreet-online.de/rss/21796547",
+   "titel": "Aktien: 50% in wenigen Monaten? Nvidia, Siemens Energym Infosys, GSK",
+   "link": "https://www.wallstreet-online.de/nachricht/21796547-aktien-50-wenigen-monaten-nvidia-siemens-energym-infosys-gsk",
+   "zeit": "2026-12-06T16:00:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Siemens"
+   ],
+   "titel_norm": "aktien 50 in wenigen monaten nvidia siemens energym infosys gsk",
+   "wort_ok": true
+  },
+  {
+   "id": 215320420091766,
+   "guid": "https://www.wallstreet-online.de/rss/21792947",
+   "titel": "Nvidia vor 65%-Crash?: Ausgerechnet die beliebtesten Aktien könnten ETF-Anleger 2027 ruinieren",
+   "link": "https://www.wallstreet-online.de/nachricht/21792947-nvidia-65-crash-ausgerechnet-beliebtesten-aktien-etf-anleger-2027-ruinieren",
+   "zeit": "2026-12-06T15:59:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia vor 65 crash ausgerechnet die beliebtesten aktien könnten etf anleger 2027 ruinieren",
+   "wort_ok": true
+  },
+  {
+   "id": 14896336830972,
+   "guid": "https://www.wallstreet-online.de/rss/21794936",
+   "titel": "Abschied der Mittelstandsbank: Made in Mailand: Was wird aus der Commerzbank?",
+   "link": "https://www.wallstreet-online.de/nachricht/21794936-abschied-mittelstandsbank-made-mailand-commerzbank",
+   "zeit": "2026-12-05T08:00:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Commerzbank"
+   ],
+   "titel_norm": "abschied der mittelstandsbank made in mailand was wird aus der commerzbank",
+   "wort_ok": true
+  },
+  {
+   "id": 23293061458257,
+   "guid": "https://www.wallstreet-online.de/rss/21794552",
+   "titel": "Korrektur: Nvidia droht der nächste Kursrutsch – die 100-Dollar-Marke wackelt",
+   "link": "https://www.wallstreet-online.de/nachricht/21794552-korrektur-nvidia-droht-kursrutsch-100-dollar-marke-wackelt",
+   "zeit": "2026-12-04T20:27:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "korrektur nvidia droht der nächste kursrutsch die 100 dollar marke wackelt",
+   "wort_ok": true
+  },
+  {
+   "id": 280838329210320,
+   "guid": "https://www.wallstreet-online.de/rss/21792920",
+   "titel": "Depot absichern?:  Nvidia: Huang unter Druck | SEALSQ: Neuer Highflyer | Singulus: To the moon",
+   "link": "https://www.wallstreet-online.de/video/21792920-depot-absichern-nvidia-huang-druck-sealsq-highflyer-singulus-to-the-moon",
+   "zeit": "2026-12-04T14:00:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "depot absichern nvidia huang unter druck sealsq neuer highflyer singulus to the moon",
+   "wort_ok": true
+  },
+  {
+   "id": 277396252486477,
+   "guid": "https://www.wallstreet-online.de/rss/21791165",
+   "titel": "Europas digitale Aufrüstung: Rheinmetall, Thales und Saab: Europas Rüstungselite schmiedet Allianz",
+   "link": "https://www.wallstreet-online.de/nachricht/21791165-europas-digitale-aufruestung-rheinmetall-thales-saab-europas-ruestungselite-schmiedet-allianz",
+   "zeit": "2026-12-04T13:00:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Allianz",
+    "Rheinmetall"
+   ],
+   "titel_norm": "europas digitale aufrüstung rheinmetall thales und saab europas rüstungselite schmiedet allianz",
+   "wort_ok": true
+  },
+  {
+   "id": 118902891121751,
+   "guid": "https://www.wallstreet-online.de/rss/21791189",
+   "titel": "Huang im Kreuzverhör: Wie Nvidia-Chips einem Iran-Satelliten geholfen haben sollen",
+   "link": "https://www.wallstreet-online.de/nachricht/21791189-huang-kreuzverhoer-nvidia-chips-iran-satelliten-geholfen",
+   "zeit": "2026-12-04T10:28:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "huang im kreuzverhör wie nvidia chips einem iran satelliten geholfen haben sollen",
+   "wort_ok": true
+  },
+  {
+   "id": 129624513322466,
+   "guid": "https://www.wallstreet-online.de/rss/21790379",
+   "titel": "KI-Sorgen kehren zurück: OpenAI sorgt für Schockmoment – Nvidia, Nasdaq & Asien tiefrot, aber DAX stark!",
+   "link": "https://www.wallstreet-online.de/nachricht/21790379-ki-sorgen-kehren-zurueck-openai-sorgt-schockmoment-nvidia-nasdaq-asien-tiefrot-dax-stark",
+   "zeit": "2026-12-04T06:58:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "ki sorgen kehren zurück openai sorgt für schockmoment nvidia nasdaq asien tiefrot aber dax stark",
+   "wort_ok": true
+  },
+  {
+   "id": 142971169468195,
+   "guid": "https://www.wallstreet-online.de/rss/21787685",
+   "titel": "Neues Gesetz auf dem Weg: Handelskrieg nimmt wieder Fahrt auf – gerät Mercedes zwischen die Fronten?",
+   "link": "https://www.wallstreet-online.de/nachricht/21787685-gesetz-weg-handelskrieg-fahrt-geraet-mercedes-fronten",
+   "zeit": "2026-12-04T05:15:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Mercedes-Benz"
+   ],
+   "titel_norm": "neues gesetz auf dem weg handelskrieg nimmt wieder fahrt auf gerät mercedes zwischen die fronten",
+   "wort_ok": true
+  },
+  {
+   "id": 14778978957980,
+   "guid": "https://www.wallstreet-online.de/rss/21789071",
+   "titel": "\"Es ist erst der Anfang\": Nvidia-Chef Huang im Senat: Affären, Schmuggel und ein Lügenvorwurf",
+   "link": "https://www.wallstreet-online.de/nachricht/21789071-es-anfang-nvidia-chef-huang-senat-affaeren-schmuggel-luegenvorwurf",
+   "zeit": "2026-12-03T19:49:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "es ist erst der anfang nvidia chef huang im senat affären schmuggel und ein lügenvorwurf",
+   "wort_ok": true
+  },
+  {
+   "id": 254826845655200,
+   "guid": "https://www.wallstreet-online.de/rss/21787022",
+   "titel": "Neue Allianz gegen Drohnen: Mit KI gegen Drohnen: Deutsche Telekom erschließt neuen Wachstumsmarkt",
+   "link": "https://www.wallstreet-online.de/nachricht/21787022-allianz-drohnen-ki-drohnen-deutsche-telekom-erschliesst-wachstumsmarkt",
+   "zeit": "2026-12-03T16:30:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Allianz",
+    "Deutsche Telekom"
+   ],
+   "titel_norm": "neue allianz gegen drohnen mit ki gegen drohnen deutsche telekom erschließt neuen wachstumsmarkt",
+   "wort_ok": true
+  },
+  {
+   "id": 839253857192,
+   "guid": "https://www.wallstreet-online.de/rss/21787322",
+   "titel": "Cybersecurity Hui–Bitcoin Pfui: TSMC: Korb für Elon Musk | Safran: Einkaufstour | Mercedes: USA-Schock?",
+   "link": "https://www.wallstreet-online.de/video/21787322-cybersecurity-hui-bitcoin-pfui-tsmc-korb-elon-musk-safran-einkaufstour-mercedes-usa-schock",
+   "zeit": "2026-12-03T14:00:00+00:00",
+   "gesehen": "2026-12-07T16:08:47.165642+00:00",
+   "feed": "news_wo",
+   "quelle": "Wirtschaftsnachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Mercedes-Benz"
+   ],
+   "titel_norm": "cybersecurity hui bitcoin pfui tsmc korb für elon musk safran einkaufstour mercedes usa schock",
+   "wort_ok": true
+  }
+ ]
+}
