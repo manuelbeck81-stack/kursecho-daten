@@ -1,6 +1,57 @@
 {
- "stand": "2026-12-07T16:08:47.165642+00:00",
+ "stand": "2026-12-07T16:58:55.561778+00:00",
  "meldungen": [
+  {
+   "id": 45815609457253,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323790-apple-bekommt-die-kehrseite-des-ki-booms-zu-spueren-665.htm",
+   "titel": "Apple bekommt die Kehrseite des KI-Booms zu spüren",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70323790-apple-bekommt-die-kehrseite-des-ki-booms-zu-spueren-665.htm",
+   "zeit": "2026-12-07T16:50:00+00:00",
+   "gesehen": "2026-12-07T16:58:55.561778+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "apple bekommt die kehrseite des ki booms zu spüren",
+   "wort_ok": true,
+   "typ": null
+  },
+  {
+   "id": 25180640800959,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323757-broadcom-aktie-im-abwaertssog-der-nvidia-aktie-bringen-die-quartalszahlen-am-mittwoch-die-wende-503.htm",
+   "titel": "Broadcom-Aktie im Abwärtssog der Nvidia-Aktie: Bringen die Quartalszahlen am Mittwoch die Wende?",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70323757-broadcom-aktie-im-abwaertssog-der-nvidia-aktie-bringen-die-quartalszahlen-am-mittwoch-die-wende-503.htm",
+   "zeit": "2026-12-07T16:46:00+00:00",
+   "gesehen": "2026-12-07T16:58:55.561778+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "broadcom aktie im abwärtssog der nvidia aktie bringen die quartalszahlen am mittwoch die wende",
+   "wort_ok": true,
+   "typ": null
+  },
+  {
+   "id": 270855034087050,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323806-roundup-3-fusion-von-tesla-und-spacex-vorerst-gescheitert-tesla-aktie-faellt-016.htm",
+   "titel": "ROUNDUP 3: Fusion von Tesla und SpaceX vorerst gescheitert - Tesla-Aktie fällt",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70323806-roundup-3-fusion-von-tesla-und-spacex-vorerst-gescheitert-tesla-aktie-faellt-016.htm",
+   "zeit": "2026-12-07T16:46:00+00:00",
+   "gesehen": "2026-12-07T16:58:55.561778+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "fusion von tesla und spacex vorerst gescheitert tesla aktie fällt",
+   "wort_ok": true,
+   "typ": "Übernahme oder Fusion"
+  },
   {
    "id": 280196997397541,
    "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323276-unicredit-haelt-knapp-50-prozent-an-der-commerzbank-015.htm",
@@ -15,7 +66,8 @@
     "Commerzbank"
    ],
    "titel_norm": "unicredit hält knapp 50 prozent an der commerzbank",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": "Übernahme oder Fusion"
   },
   {
    "id": 119072179957320,
@@ -31,7 +83,8 @@
     "Tesla"
    ],
    "titel_norm": "tesla aktie stürzt ab mega fusion mit spacex geplatzt was bedeutet das für elon musk",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 273998948431157,
@@ -47,7 +100,8 @@
     "Allianz"
    ],
    "titel_norm": "renk allianz mit patria und diehl für unbemannte militärfahrzeuge",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 12615999069165,
@@ -63,7 +117,8 @@
     "Nvidia"
    ],
    "titel_norm": "hat nvidia die panik entfacht bitcoin für michael burry ist die kryptowährung nicht mal 1 000 us dollar wert",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 125809555735714,
@@ -79,7 +134,8 @@
     "Tesla"
    ],
    "titel_norm": "jpmorgan stuft tesla auf neutral",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": "Analystenstimme"
   },
   {
    "id": 177824148755972,
@@ -95,7 +151,8 @@
     "Nvidia"
    ],
    "titel_norm": "kommentar darum zerstört jensen huang nvidia",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 265951068697491,
@@ -111,7 +168,8 @@
     "Tesla"
    ],
    "titel_norm": "tesla aktie fällt 12 prozent aus für die elon inc tesla lässt spacex deal platzen",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 189970541481156,
@@ -127,7 +185,8 @@
     "SAP"
    ],
    "titel_norm": "ki made in germany darum kürt die bank of america sap zum top pick für 2027",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 34953152071066,
@@ -143,7 +202,8 @@
     "Rheinmetall"
    ],
    "titel_norm": "großer rüstungsdeal bundeswehr beschert rheinmetall einen rekordauftrag",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 25139520844172,
@@ -159,7 +219,8 @@
     "Nvidia"
    ],
    "titel_norm": "nervenkrieg für aktionäre nvidia am mittwoch könnte der albtraum eine neue dimension erreichen",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 72877907302999,
@@ -175,7 +236,8 @@
     "Tesla"
    ],
    "titel_norm": "nach cyberangriff batteriehersteller stellt produktion ein tesla gm betroffen catl profitiert",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 14098209502832,
@@ -191,7 +253,8 @@
     "Nvidia"
    ],
    "titel_norm": "euro schwach wie lange nicht nvidia sorgen erreichen den dax",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 98040905379458,
@@ -207,7 +270,8 @@
     "Nvidia"
    ],
    "titel_norm": "wichtige wall street zahlen entthront broadcom jetzt nvidia außerdem burry aktien adobe und lululemon",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 274721811942020,
@@ -224,7 +288,8 @@
     "Siemens"
    ],
    "titel_norm": "aktien 50 in wenigen monaten nvidia siemens energym infosys gsk",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 215320420091766,
@@ -240,7 +305,8 @@
     "Nvidia"
    ],
    "titel_norm": "nvidia vor 65 crash ausgerechnet die beliebtesten aktien könnten etf anleger 2027 ruinieren",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 14896336830972,
@@ -256,7 +322,8 @@
     "Commerzbank"
    ],
    "titel_norm": "abschied der mittelstandsbank made in mailand was wird aus der commerzbank",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 23293061458257,
@@ -272,7 +339,8 @@
     "Nvidia"
    ],
    "titel_norm": "korrektur nvidia droht der nächste kursrutsch die 100 dollar marke wackelt",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 280838329210320,
@@ -288,7 +356,8 @@
     "Nvidia"
    ],
    "titel_norm": "depot absichern nvidia huang unter druck sealsq neuer highflyer singulus to the moon",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 277396252486477,
@@ -305,7 +374,8 @@
     "Rheinmetall"
    ],
    "titel_norm": "europas digitale aufrüstung rheinmetall thales und saab europas rüstungselite schmiedet allianz",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 118902891121751,
@@ -321,7 +391,8 @@
     "Nvidia"
    ],
    "titel_norm": "huang im kreuzverhör wie nvidia chips einem iran satelliten geholfen haben sollen",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 129624513322466,
@@ -337,7 +408,8 @@
     "Nvidia"
    ],
    "titel_norm": "ki sorgen kehren zurück openai sorgt für schockmoment nvidia nasdaq asien tiefrot aber dax stark",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 142971169468195,
@@ -353,7 +425,8 @@
     "Mercedes-Benz"
    ],
    "titel_norm": "neues gesetz auf dem weg handelskrieg nimmt wieder fahrt auf gerät mercedes zwischen die fronten",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 14778978957980,
@@ -369,7 +442,8 @@
     "Nvidia"
    ],
    "titel_norm": "es ist erst der anfang nvidia chef huang im senat affären schmuggel und ein lügenvorwurf",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 254826845655200,
@@ -386,7 +460,8 @@
     "Deutsche Telekom"
    ],
    "titel_norm": "neue allianz gegen drohnen mit ki gegen drohnen deutsche telekom erschließt neuen wachstumsmarkt",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   },
   {
    "id": 839253857192,
@@ -402,7 +477,8 @@
     "Mercedes-Benz"
    ],
    "titel_norm": "cybersecurity hui bitcoin pfui tsmc korb für elon musk safran einkaufstour mercedes usa schock",
-   "wort_ok": true
+   "wort_ok": true,
+   "typ": null
   }
  ]
 }
