@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T19:07:16.016914+00:00",
+ "stand": "2026-12-07T19:09:17.162158+00:00",
  "meldungen": [
   {
    "id": 118886634540363,
@@ -21,7 +21,7 @@
    "kern": true,
    "kat": 30,
    "familie": "Produkt und operative Störfälle",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 183544507664226,
@@ -43,7 +43,7 @@
    "kern": true,
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 28757811399015,
@@ -60,12 +60,12 @@
    ],
    "titel_norm": "märkte usa technologie sektor fällt weiter tesla und spacex beenden fusionsgespräche",
    "wort_ok": true,
-   "typ": "Übernahme — Käufer",
+   "typ": "Kapitalmaßnahmen und M&A",
    "typ_quelle": "ki",
    "kern": true,
-   "kat": 10,
+   "kat": null,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 52492727891033,
@@ -87,7 +87,7 @@
    "kern": true,
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 97035166585797,
@@ -109,7 +109,7 @@
    "kern": true,
    "kat": 11,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 240341509499440,
@@ -131,7 +131,7 @@
    "kern": true,
    "kat": 11,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 45815609457253,
@@ -153,7 +153,7 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 25180640800959,
@@ -170,12 +170,12 @@
    ],
    "titel_norm": "broadcom aktie im abwärtssog der nvidia aktie bringen die quartalszahlen am mittwoch die wende",
    "wort_ok": true,
-   "typ": "News- vs. No-News-Bewegung",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 42,
+   "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 270855034087050,
@@ -192,12 +192,12 @@
    ],
    "titel_norm": "fusion von tesla und spacex vorerst gescheitert tesla aktie fällt",
    "wort_ok": true,
-   "typ": "Übernahme — Käufer",
+   "typ": "Kapitalmaßnahmen und M&A",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 10,
+   "kat": null,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 77731465143397,
@@ -219,7 +219,7 @@
    "kern": true,
    "kat": 11,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 280196997397541,
@@ -241,7 +241,7 @@
    "typ_quelle": "ki",
    "kat": 78,
    "familie": "Governance, Eigentum, Aktivismus",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 119072179957320,
@@ -258,12 +258,12 @@
    ],
    "titel_norm": "tesla aktie stürzt ab mega fusion mit spacex geplatzt was bedeutet das für elon musk",
    "wort_ok": true,
-   "typ": "Übernahme — Käufer",
+   "typ": "Kapitalmaßnahmen und M&A",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 10,
+   "kat": null,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 273998948431157,
@@ -280,12 +280,12 @@
    ],
    "titel_norm": "renk allianz mit patria und diehl für unbemannte militärfahrzeuge",
    "wort_ok": true,
-   "typ": "Joint Venture",
+   "typ": "Operativ, Produkt, Kennzahlen",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 93,
+   "kat": null,
    "familie": "Operativ, Produkt, Kennzahlen",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 12615999069165,
@@ -302,12 +302,12 @@
    ],
    "titel_norm": "hat nvidia die panik entfacht bitcoin für michael burry ist die kryptowährung nicht mal 1 000 us dollar wert",
    "wort_ok": true,
-   "typ": "Firmenspezifische Tonalität",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 41,
+   "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 125809555735714,
@@ -329,7 +329,7 @@
    "typ_quelle": "ki",
    "kat": 6,
    "familie": "Gewinn und Prognose",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 177824148755972,
@@ -351,7 +351,7 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 265951068697491,
@@ -368,12 +368,12 @@
    ],
    "titel_norm": "tesla aktie fällt 12 prozent aus für die elon inc tesla lässt spacex deal platzen",
    "wort_ok": true,
-   "typ": "Übernahme — Käufer",
+   "typ": "Kapitalmaßnahmen und M&A",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 10,
+   "kat": null,
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 189970541481156,
@@ -395,7 +395,7 @@
    "typ_quelle": "ki",
    "kat": 6,
    "familie": "Gewinn und Prognose",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 34953152071066,
@@ -417,7 +417,7 @@
    "typ_quelle": "ki",
    "kat": 28,
    "familie": "Produkt und operative Störfälle",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 25139520844172,
@@ -439,7 +439,7 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 72877907302999,
@@ -461,7 +461,7 @@
    "typ_quelle": "ki",
    "kat": 39,
    "familie": "Externe Schocks und Verflechtungen",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 14098209502832,
@@ -478,12 +478,12 @@
    ],
    "titel_norm": "euro schwach wie lange nicht nvidia sorgen erreichen den dax",
    "wort_ok": true,
-   "typ": "News- vs. No-News-Bewegung",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 42,
+   "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 98040905379458,
@@ -500,12 +500,12 @@
    ],
    "titel_norm": "wichtige wall street zahlen entthront broadcom jetzt nvidia außerdem burry aktien adobe und lululemon",
    "wort_ok": true,
-   "typ": "Firmenspezifische Tonalität",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 41,
+   "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 274721811942020,
@@ -528,7 +528,7 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": null,
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 215320420091766,
@@ -550,7 +550,7 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 14896336830972,
@@ -567,12 +567,12 @@
    ],
    "titel_norm": "abschied der mittelstandsbank made in mailand was wird aus der commerzbank",
    "wort_ok": true,
-   "typ": "Divestiture/Sell-off",
+   "typ": "Kapitalstruktur und Umstrukturierung",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 51,
+   "kat": null,
    "familie": "Kapitalstruktur und Umstrukturierung",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 23293061458257,
@@ -589,12 +589,12 @@
    ],
    "titel_norm": "korrektur nvidia droht der nächste kursrutsch die 100 dollar marke wackelt",
    "wort_ok": true,
-   "typ": "News- vs. No-News-Bewegung",
+   "typ": "Firmenspezifische Tonalität",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 42,
+   "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 280838329210320,
@@ -616,7 +616,7 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": null,
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 277396252486477,
@@ -634,12 +634,12 @@
    ],
    "titel_norm": "europas digitale aufrüstung rheinmetall thales und saab europas rüstungselite schmiedet allianz",
    "wort_ok": true,
-   "typ": "Joint Venture",
-   "kern": false,
+   "typ": "Branchenspezifisch",
+   "kern": true,
    "typ_quelle": "ki",
-   "kat": 93,
-   "familie": "Operativ, Produkt, Kennzahlen",
-   "typ_stand": 2
+   "kat": null,
+   "familie": "Branchenspezifisch",
+   "typ_stand": 3
   },
   {
    "id": 118902891121751,
@@ -661,7 +661,7 @@
    "typ_quelle": "ki",
    "kat": 36,
    "familie": "Externe Schocks und Verflechtungen",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 129624513322466,
@@ -678,12 +678,12 @@
    ],
    "titel_norm": "ki sorgen kehren zurück openai sorgt für schockmoment nvidia nasdaq asien tiefrot aber dax stark",
    "wort_ok": true,
-   "typ": "News- vs. No-News-Bewegung",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
    "kern": false,
    "typ_quelle": "ki",
-   "kat": 42,
+   "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 142971169468195,
@@ -705,7 +705,7 @@
    "typ_quelle": "ki",
    "kat": 113,
    "familie": "Makro und externe Schocks",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 14778978957980,
@@ -722,12 +722,12 @@
    ],
    "titel_norm": "es ist erst der anfang nvidia chef huang im senat affären schmuggel und ein lügenvorwurf",
    "wort_ok": true,
-   "typ": "Exportkontrollen (Kunde gelistet)",
+   "typ": "Recht, Regulierung, Prozesse",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 36,
-   "familie": "Externe Schocks und Verflechtungen",
-   "typ_stand": 2
+   "kat": null,
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_stand": 3
   },
   {
    "id": 254826845655200,
@@ -745,12 +745,12 @@
    ],
    "titel_norm": "neue allianz gegen drohnen mit ki gegen drohnen deutsche telekom erschließt neuen wachstumsmarkt",
    "wort_ok": true,
-   "typ": "Joint Venture",
-   "kern": false,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "kern": true,
    "typ_quelle": "ki",
-   "kat": 93,
+   "kat": null,
    "familie": "Operativ, Produkt, Kennzahlen",
-   "typ_stand": 2
+   "typ_stand": 3
   },
   {
    "id": 839253857192,
@@ -772,7 +772,7 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": null,
-   "typ_stand": 2
+   "typ_stand": 3
   }
  ]
 }
