@@ -1,6 +1,82 @@
 {
- "stand": "2026-12-07T16:58:55.561778+00:00",
+ "stand": "2026-12-07T18:26:17.049775+00:00",
  "meldungen": [
+  {
+   "id": 28757811399015,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324283-maerkte-usa-technologie-sektor-faellt-weiter-tesla-und-spacex-beenden-fusionsgespraeche-015.htm",
+   "titel": "MÄRKTE USA/Technologie-Sektor fällt weiter - Tesla und SpaceX beenden Fusionsgespräche",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70324283-maerkte-usa-technologie-sektor-faellt-weiter-tesla-und-spacex-beenden-fusionsgespraeche-015.htm",
+   "zeit": "2026-12-07T17:57:00+00:00",
+   "gesehen": "2026-12-07T18:26:17.049775+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "märkte usa technologie sektor fällt weiter tesla und spacex beenden fusionsgespräche",
+   "wort_ok": true,
+   "typ": "Übernahme oder Fusion",
+   "typ_quelle": "ki",
+   "kern": true
+  },
+  {
+   "id": 52492727891033,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324274-vw-verkaufen-provokation-oder-kluger-gedanke-039.htm",
+   "titel": "VW verkaufen: Provokation oder kluger Gedanke?",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70324274-vw-verkaufen-provokation-oder-kluger-gedanke-039.htm",
+   "zeit": "2026-12-07T17:54:00+00:00",
+   "gesehen": "2026-12-07T18:26:17.049775+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Volkswagen"
+   ],
+   "titel_norm": "vw verkaufen provokation oder kluger gedanke",
+   "wort_ok": true,
+   "typ": null,
+   "typ_quelle": "ki",
+   "kern": true
+  },
+  {
+   "id": 97035166585797,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324264-eqs-adhoc-airbus-se-airbus-reports-share-buyback-transactions-30-nov-to-4-dec-2026-023.htm",
+   "titel": "EQS-Adhoc: Airbus SE: Airbus reports share buyback transactions 30 Nov. to 4 Dec. 2026",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70324264-eqs-adhoc-airbus-se-airbus-reports-share-buyback-transactions-30-nov-to-4-dec-2026-023.htm",
+   "zeit": "2026-12-07T17:51:00+00:00",
+   "gesehen": "2026-12-07T18:26:17.049775+00:00",
+   "feed": "adhoc_fn",
+   "quelle": "Ad-hoc",
+   "pflicht": true,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "eqs adhoc airbus se airbus reports share buyback transactions 30 nov to 4 dec 2026",
+   "wort_ok": true,
+   "typ": "Kapitalmaßnahme",
+   "typ_quelle": "ki",
+   "kern": true
+  },
+  {
+   "id": 240341509499440,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70324261-pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-erwerb-eigener-aktien-11-zwischenm-015.htm",
+   "titel": "PTA-CMS: Siemens Energy AG: Bekanntmachung nach Art. 5 Abs. 1 lit. b), Abs. 3 der Verordnung (EU) Nr. 596/2014 - Erwerb eigener Aktien - 11. Zwischenmeldung",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70324261-pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-erwerb-eigener-aktien-11-zwischenm-015.htm",
+   "zeit": "2026-12-07T17:51:00+00:00",
+   "gesehen": "2026-12-07T18:26:17.049775+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "pflicht": false,
+   "firmen": [
+    "Siemens Energy"
+   ],
+   "titel_norm": "pta cms siemens energy ag bekanntmachung nach art 5 abs 1 lit b abs 3 der verordnung eu nr 596 2014 erwerb eigener aktien 11 zwischenmeldung",
+   "wort_ok": true,
+   "typ": null,
+   "typ_quelle": "ki",
+   "kern": true
+  },
   {
    "id": 45815609457253,
    "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70323790-apple-bekommt-die-kehrseite-des-ki-booms-zu-spueren-665.htm",
@@ -16,7 +92,9 @@
    ],
    "titel_norm": "apple bekommt die kehrseite des ki booms zu spüren",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 25180640800959,
@@ -33,7 +111,9 @@
    ],
    "titel_norm": "broadcom aktie im abwärtssog der nvidia aktie bringen die quartalszahlen am mittwoch die wende",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 270855034087050,
@@ -50,7 +130,28 @@
    ],
    "titel_norm": "fusion von tesla und spacex vorerst gescheitert tesla aktie fällt",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion"
+   "typ": "Übernahme oder Fusion",
+   "kern": true,
+   "typ_quelle": "ki"
+  },
+  {
+   "id": 77731465143397,
+   "guid": "https://www.ad-hoc-news.de/boerse/news/ad-hoc-mitteilungen/airbus-reports-share-buyback-transactions-30-nov-to-4-dec-2026/70655677",
+   "titel": "Airbus reports share buyback transactions 30 Nov. to 4 Dec. 2026",
+   "link": "https://www.ad-hoc-news.de/boerse/news/ad-hoc-mitteilungen/airbus-reports-share-buyback-transactions-30-nov-to-4-dec-2026/70655677",
+   "zeit": "2026-12-07T16:44:53+00:00",
+   "gesehen": "2026-12-07T18:26:17.049775+00:00",
+   "feed": "adhoc_an",
+   "quelle": "Ad-hoc",
+   "pflicht": true,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "airbus reports share buyback transactions 30 nov to 4 dec 2026",
+   "wort_ok": true,
+   "typ": "Kapitalmaßnahme",
+   "typ_quelle": "ki",
+   "kern": true
   },
   {
    "id": 280196997397541,
@@ -67,7 +168,9 @@
    ],
    "titel_norm": "unicredit hält knapp 50 prozent an der commerzbank",
    "wort_ok": true,
-   "typ": "Übernahme oder Fusion"
+   "typ": "Übernahme oder Fusion",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 119072179957320,
@@ -84,7 +187,9 @@
    ],
    "titel_norm": "tesla aktie stürzt ab mega fusion mit spacex geplatzt was bedeutet das für elon musk",
    "wort_ok": true,
-   "typ": null
+   "typ": "Übernahme oder Fusion",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 273998948431157,
@@ -101,7 +206,9 @@
    ],
    "titel_norm": "renk allianz mit patria und diehl für unbemannte militärfahrzeuge",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 12615999069165,
@@ -118,7 +225,9 @@
    ],
    "titel_norm": "hat nvidia die panik entfacht bitcoin für michael burry ist die kryptowährung nicht mal 1 000 us dollar wert",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 125809555735714,
@@ -135,7 +244,9 @@
    ],
    "titel_norm": "jpmorgan stuft tesla auf neutral",
    "wort_ok": true,
-   "typ": "Analystenstimme"
+   "typ": "Analystenstimme",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 177824148755972,
@@ -152,7 +263,9 @@
    ],
    "titel_norm": "kommentar darum zerstört jensen huang nvidia",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 265951068697491,
@@ -169,7 +282,9 @@
    ],
    "titel_norm": "tesla aktie fällt 12 prozent aus für die elon inc tesla lässt spacex deal platzen",
    "wort_ok": true,
-   "typ": null
+   "typ": "Übernahme oder Fusion",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 189970541481156,
@@ -186,7 +301,9 @@
    ],
    "titel_norm": "ki made in germany darum kürt die bank of america sap zum top pick für 2027",
    "wort_ok": true,
-   "typ": null
+   "typ": "Analystenstimme",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 34953152071066,
@@ -203,7 +320,9 @@
    ],
    "titel_norm": "großer rüstungsdeal bundeswehr beschert rheinmetall einen rekordauftrag",
    "wort_ok": true,
-   "typ": null
+   "typ": "Auftrag",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 25139520844172,
@@ -220,7 +339,9 @@
    ],
    "titel_norm": "nervenkrieg für aktionäre nvidia am mittwoch könnte der albtraum eine neue dimension erreichen",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 72877907302999,
@@ -237,7 +358,9 @@
    ],
    "titel_norm": "nach cyberangriff batteriehersteller stellt produktion ein tesla gm betroffen catl profitiert",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 14098209502832,
@@ -254,7 +377,9 @@
    ],
    "titel_norm": "euro schwach wie lange nicht nvidia sorgen erreichen den dax",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 98040905379458,
@@ -271,7 +396,9 @@
    ],
    "titel_norm": "wichtige wall street zahlen entthront broadcom jetzt nvidia außerdem burry aktien adobe und lululemon",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 274721811942020,
@@ -289,7 +416,9 @@
    ],
    "titel_norm": "aktien 50 in wenigen monaten nvidia siemens energym infosys gsk",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 215320420091766,
@@ -306,7 +435,9 @@
    ],
    "titel_norm": "nvidia vor 65 crash ausgerechnet die beliebtesten aktien könnten etf anleger 2027 ruinieren",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 14896336830972,
@@ -323,7 +454,9 @@
    ],
    "titel_norm": "abschied der mittelstandsbank made in mailand was wird aus der commerzbank",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 23293061458257,
@@ -340,7 +473,9 @@
    ],
    "titel_norm": "korrektur nvidia droht der nächste kursrutsch die 100 dollar marke wackelt",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 280838329210320,
@@ -357,7 +492,9 @@
    ],
    "titel_norm": "depot absichern nvidia huang unter druck sealsq neuer highflyer singulus to the moon",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 277396252486477,
@@ -375,7 +512,9 @@
    ],
    "titel_norm": "europas digitale aufrüstung rheinmetall thales und saab europas rüstungselite schmiedet allianz",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 118902891121751,
@@ -392,7 +531,9 @@
    ],
    "titel_norm": "huang im kreuzverhör wie nvidia chips einem iran satelliten geholfen haben sollen",
    "wort_ok": true,
-   "typ": null
+   "typ": "Recht und Regulierung",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 129624513322466,
@@ -409,7 +550,9 @@
    ],
    "titel_norm": "ki sorgen kehren zurück openai sorgt für schockmoment nvidia nasdaq asien tiefrot aber dax stark",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 142971169468195,
@@ -426,7 +569,9 @@
    ],
    "titel_norm": "neues gesetz auf dem weg handelskrieg nimmt wieder fahrt auf gerät mercedes zwischen die fronten",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 14778978957980,
@@ -443,7 +588,9 @@
    ],
    "titel_norm": "es ist erst der anfang nvidia chef huang im senat affären schmuggel und ein lügenvorwurf",
    "wort_ok": true,
-   "typ": null
+   "typ": "Recht und Regulierung",
+   "kern": true,
+   "typ_quelle": "ki"
   },
   {
    "id": 254826845655200,
@@ -461,7 +608,9 @@
    ],
    "titel_norm": "neue allianz gegen drohnen mit ki gegen drohnen deutsche telekom erschließt neuen wachstumsmarkt",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   },
   {
    "id": 839253857192,
@@ -478,7 +627,9 @@
    ],
    "titel_norm": "cybersecurity hui bitcoin pfui tsmc korb für elon musk safran einkaufstour mercedes usa schock",
    "wort_ok": true,
-   "typ": null
+   "typ": null,
+   "kern": false,
+   "typ_quelle": "ki"
   }
  ]
 }
