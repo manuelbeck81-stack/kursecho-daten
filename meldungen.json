@@ -1,6 +1,228 @@
 {
- "stand": "2026-12-08T13:38:24.076255+00:00",
+ "stand": "2026-12-08T14:14:28.414808+00:00",
  "meldungen": [
+  {
+   "id": 192173078101474,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70333178-rheinmetall-aktie-ruft-jetzt-die-600-euro-marke-486.htm",
+   "titel": "Rheinmetall-Aktie: Ruft jetzt die 600-€-Marke?",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70333178-rheinmetall-aktie-ruft-jetzt-die-600-euro-marke-486.htm",
+   "zeit": "2026-12-08T14:10:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "sharedeals.de",
+   "pflicht": false,
+   "firmen": [
+    "Rheinmetall"
+   ],
+   "titel_norm": "rheinmetall aktie ruft jetzt die 600 marke",
+   "wort_ok": true,
+   "kat": null,
+   "typ": null,
+   "familie": null,
+   "typ_quelle": "stichwort",
+   "richtung": null,
+   "ausgeblendet": true
+  },
+  {
+   "id": 93854599077276,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#apple closes in on qualcomm as smartphone chip market faces brutal downturn",
+   "titel": "Apple Closes In on Qualcomm As Smartphone Chip Market Faces Brutal Downturn",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-08T14:06:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Benzinga.com",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "apple closes in on qualcomm as smartphone chip market faces brutal downturn",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 194817592318355,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia may pass on 2 million china chip orders despite 150 price jump ft",
+   "titel": "Nvidia May Pass On 2 Million China Chip Orders Despite 150% Price Jump: FT",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T14:06:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Benzinga.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia may pass on 2 million china chip orders despite 150 price jump ft",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 62107946534429,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#why tesla ge vernova and nvidia shares dropped",
+   "titel": "Why Tesla, GE Vernova, and Nvidia Shares Dropped",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T13:59:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Baystreet.ca",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Tesla"
+   ],
+   "titel_norm": "why tesla ge vernova and nvidia shares dropped",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 255424726632224,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#unternehmen apple investiert in deutschland",
+   "titel": "Unternehmen: Apple investiert in Deutschland",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-08T13:55:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Süddeutsche Zeitung",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "unternehmen apple investiert in deutschland",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 49332105240862,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/allianz-se.htm#barmeniagothaer holt allianz manager für schadenbereich",
+   "titel": "BarmeniaGothaer holt Allianz-Manager für Schadenbereich",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/allianz-se.htm",
+   "zeit": "2026-12-08T13:54:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Versicherungsbote",
+   "pflicht": false,
+   "firmen": [
+    "Allianz"
+   ],
+   "titel_norm": "barmeniagothaer holt allianz manager für schadenbereich",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
+  },
+  {
+   "id": 116745669422566,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70332875-airbus-und-flydubai-unterzeichnen-bestellung-ueber-150-flugzeuge-015.htm",
+   "titel": "Airbus und Flydubai unterzeichnen Bestellung über 150 Flugzeuge",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70332875-airbus-und-flydubai-unterzeichnen-bestellung-ueber-150-flugzeuge-015.htm",
+   "zeit": "2026-12-08T13:45:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Dow Jones News",
+   "pflicht": false,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "airbus und flydubai unterzeichnen bestellung über 150 flugzeuge",
+   "wort_ok": true,
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 158591592745112,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70332828-volkswagen-fusioniert-finanztochter-mit-vw-bank-015.htm",
+   "titel": "Volkswagen fusioniert Finanztochter mit VW-Bank",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70332828-volkswagen-fusioniert-finanztochter-mit-vw-bank-015.htm",
+   "zeit": "2026-12-08T13:39:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Dow Jones News",
+   "pflicht": false,
+   "firmen": [
+    "Volkswagen"
+   ],
+   "titel_norm": "volkswagen fusioniert finanztochter mit vw bank",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalstruktur und Umstrukturierung",
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 209361162068933,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla spacex mega merger falls through after months of talks what went wrong",
+   "titel": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T13:39:00+00:00",
+   "gesehen": "2026-12-08T14:14:28.414808+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Times of India",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla spacex mega merger falls through after months of talks what went wrong",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
   {
    "id": 160893532896716,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#iphone 20 pro apple soll titanrahmen aus dem 3d drucker planen",
@@ -49,7 +271,8 @@
    "richtung": "neutral",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 62982266135125,
@@ -844,7 +1067,8 @@
    "richtung": "neutral",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 105187444045881,
@@ -919,7 +1143,8 @@
    "richtung": "negativ",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 100492839071114,
@@ -1018,7 +1243,8 @@
    "typ_quelle": "ki",
    "richtung": "negativ",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 71862019351793,
@@ -1290,7 +1516,8 @@
    "typ_quelle": "ki",
    "richtung": "neutral",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 158035820163789,
@@ -1339,7 +1566,8 @@
    "typ_quelle": "ki",
    "richtung": "negativ",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 54473966098797,
@@ -1984,7 +2212,8 @@
    "richtung": "negativ",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 60360049509623,
@@ -2009,7 +2238,8 @@
    "richtung": "negativ",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 192069235268915,
@@ -2034,7 +2264,8 @@
    "richtung": "negativ",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 73168571075822,
@@ -2629,7 +2860,8 @@
    "typ_quelle": "ki",
    "richtung": "negativ",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 57785575984856,
@@ -2853,7 +3085,8 @@
    "richtung": "negativ",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 265315214649776,
@@ -2878,7 +3111,8 @@
    "richtung": "positiv",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 51506967983874,
@@ -2927,7 +3161,8 @@
    "typ_quelle": "ki",
    "richtung": "positiv",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 85918924053709,
@@ -2951,7 +3186,8 @@
    "typ_quelle": "ki",
    "richtung": "negativ",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 67977950072124,
@@ -3227,7 +3463,8 @@
    "richtung": "negativ",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 95783794443044,
@@ -3376,7 +3613,8 @@
    "richtung": "positiv",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 223720030371148,
@@ -3401,7 +3639,8 @@
    "richtung": "positiv",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 223877696333835,
@@ -3426,7 +3665,8 @@
    "richtung": "neutral",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 207398124903886,
@@ -3501,7 +3741,8 @@
    "richtung": "positiv",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 271299509748415,
@@ -3551,7 +3792,8 @@
    "richtung": "negativ",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 9232864301874,
@@ -3576,7 +3818,8 @@
    "richtung": "neutral",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 241646990192196,
@@ -4048,7 +4291,8 @@
    "richtung": "positiv",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 1599614495542,
@@ -4073,7 +4317,8 @@
    "richtung": "positiv",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 80682560716581,
@@ -4322,7 +4567,8 @@
    "richtung": "neutral",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 170233998989783,
@@ -4347,7 +4593,8 @@
    "richtung": "neutral",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 244888591196196,
@@ -4372,7 +4619,8 @@
    "richtung": "positiv",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 73964010324715,
@@ -4397,7 +4645,8 @@
    "richtung": "neutral",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 165022997354936,
@@ -4422,7 +4671,8 @@
    "richtung": "neutral",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 58852254851285,
@@ -4472,7 +4722,8 @@
    "richtung": "neutral",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 190678603091266,
@@ -4497,7 +4748,8 @@
    "richtung": "neutral",
    "urheber_gesucht": true,
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 231343921344861,
@@ -4796,7 +5048,8 @@
    "richtung": "neutral",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 212266529854956,
@@ -4822,7 +5075,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 62785350672317,
@@ -4847,7 +5101,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 21198504869884,
@@ -4872,7 +5127,8 @@
    "richtung": "positiv",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 262190042036461,
@@ -4898,7 +5154,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 56914763207591,
@@ -4923,7 +5180,8 @@
    "richtung": "positiv",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 186923788711557,
@@ -4948,7 +5206,8 @@
    "richtung": "neutral",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 233589275372266,
@@ -4974,7 +5233,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 3822988721528,
@@ -5000,7 +5260,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 52762959399324,
@@ -5025,7 +5286,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 184683513018166,
@@ -5050,7 +5312,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 73615348766676,
@@ -5075,7 +5338,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 33785794518984,
@@ -5100,7 +5364,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 50427843169099,
@@ -5125,7 +5390,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 11614377494602,
@@ -5150,7 +5416,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 78545385877724,
@@ -5175,7 +5442,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 121676219296724,
@@ -5200,7 +5468,8 @@
    "richtung": "positiv",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 239454262337842,
@@ -5225,7 +5494,8 @@
    "richtung": "neutral",
    "kern": false,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 17511909898832,
@@ -5250,7 +5520,8 @@
    "richtung": "negativ",
    "kern": true,
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 22945231581790,
@@ -5548,7 +5819,8 @@
    "typ_quelle": "ki",
    "richtung": "negativ",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 22737106137004,
@@ -6317,7 +6589,8 @@
    "typ_quelle": "ki",
    "richtung": "negativ",
    "kern": true,
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 219920719594989,
@@ -8090,7 +8363,8 @@
    "typ_quelle": "ki",
    "kern": true,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 36279659853227,
@@ -8766,7 +9040,8 @@
    "typ_stand": 4,
    "urheber": "Maximilian Berger",
    "richtung": "negativ",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 213931360747377,
@@ -8791,7 +9066,8 @@
    "typ_stand": 4,
    "urheber": "Maximilian Berger",
    "richtung": "neutral",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 223951748959898,
@@ -8816,7 +9092,8 @@
    "typ_stand": 4,
    "urheber": "Maximilian Berger",
    "richtung": "positiv",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 3180841800747,
@@ -8841,7 +9118,8 @@
    "typ_stand": 4,
    "urheber": "Maximilian Berger",
    "richtung": "positiv",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 76458300838170,
@@ -8866,7 +9144,8 @@
    "kern": true,
    "richtung": "negativ",
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 130652610965703,
@@ -8891,7 +9170,8 @@
    "kern": true,
    "richtung": "negativ",
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 257104486803875,
@@ -8991,7 +9271,8 @@
    "kern": false,
    "richtung": "negativ",
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 118886634540363,
@@ -9735,7 +10016,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "börsennews.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 133162681581882,
@@ -9909,7 +10191,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 172483026210741,
@@ -9933,7 +10216,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 233543662756187,
@@ -9957,7 +10241,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 217921408854274,
@@ -10425,7 +10710,8 @@
    "typ_stand": 4,
    "urheber": "Maximilian Berger",
    "richtung": "neutral",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 78852753897732,
@@ -10672,7 +10958,8 @@
    "typ_stand": 4,
    "urheber": "Maximilian Berger",
    "richtung": "positiv",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 55054012338856,
@@ -10972,7 +11259,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "richtung": "negativ",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 2383188635159,
@@ -10997,7 +11285,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "richtung": "neutral",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 256491549876982,
@@ -11023,7 +11312,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "richtung": "neutral",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 266245791232187,
@@ -11048,7 +11338,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "richtung": "neutral",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 199318410075489,
@@ -11073,7 +11364,8 @@
    "kern": true,
    "richtung": "neutral",
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 94696860469326,
@@ -11098,7 +11390,8 @@
    "kern": true,
    "richtung": "neutral",
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 266467697750079,
@@ -11123,7 +11416,8 @@
    "kern": true,
    "richtung": "neutral",
    "typ_stand": 4,
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "ausgeblendet": true
   },
   {
    "id": 179607794121438,
@@ -11148,7 +11442,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "negativ",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 12615999069165,
@@ -11591,7 +11886,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 244803687867633,
@@ -11935,7 +12231,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 249561430669455,
@@ -11959,7 +12256,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 165614534037009,
@@ -12893,7 +13191,8 @@
    "kern": false,
    "typ_stand": 4,
    "urheber": "börsennews.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 200427893701820,
@@ -13090,7 +13389,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 276902499928569,
@@ -13114,7 +13414,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 224350642121639,
@@ -13138,7 +13439,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 162693046969285,
@@ -13162,7 +13464,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 153095788572260,
@@ -13632,7 +13935,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 121032448159763,
@@ -13757,7 +14061,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 157006237383842,
@@ -13782,7 +14087,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "negativ",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 23498257083871,
@@ -13807,7 +14113,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 89181865815659,
@@ -13857,7 +14164,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 97151159246719,
@@ -13907,7 +14215,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 217064132183233,
@@ -14054,7 +14363,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "urheber_gesucht": true,
-   "richtung": "positiv"
+   "richtung": "positiv",
+   "ausgeblendet": true
   },
   {
    "id": 47318549566630,
@@ -14330,7 +14640,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "urheber_gesucht": true,
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 98407178449688,
@@ -14356,7 +14667,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "urheber_gesucht": true,
-   "richtung": "positiv"
+   "richtung": "positiv",
+   "ausgeblendet": true
   },
   {
    "id": 38983548213536,
@@ -14406,7 +14718,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 22973363900581,
@@ -14431,7 +14744,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 210967503764127,
@@ -14457,7 +14771,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 249897063578071,
@@ -14482,7 +14797,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 211621514152357,
@@ -14533,7 +14849,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 40987424664625,
@@ -14609,7 +14926,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "negativ",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 71864450810114,
@@ -14634,7 +14952,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 274248537306691,
@@ -14659,7 +14978,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 452848647093,
@@ -14684,7 +15004,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 63766566656888,
@@ -14709,7 +15030,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 65482235679125,
@@ -14808,7 +15130,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "positiv"
+   "richtung": "positiv",
+   "ausgeblendet": true
   },
   {
    "id": 92254953569594,
@@ -14832,7 +15155,8 @@
    "kern": false,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 36923482270882,
@@ -15175,7 +15499,8 @@
    "typ_stand": 4,
    "urheber": "Hebelschein-Spekulant",
    "urheber_gesucht": true,
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 4042384305134,
@@ -15225,7 +15550,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 104210606305966,
@@ -15250,7 +15576,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 44071178697305,
@@ -15574,7 +15901,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 10848153474198,
@@ -15648,7 +15976,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "börsennews.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 22164530098855,
@@ -15696,7 +16025,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 272451094507813,
@@ -16393,7 +16723,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "börsennews.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 270600164461753,
@@ -16763,7 +17094,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "positiv"
+   "richtung": "positiv",
+   "ausgeblendet": true
   },
   {
    "id": 253059336961801,
@@ -16787,7 +17119,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 115690405801161,
@@ -17131,7 +17464,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 62940439445383,
@@ -17399,7 +17733,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "börsennews.de",
-   "richtung": "neutral"
+   "richtung": "neutral",
+   "ausgeblendet": true
   },
   {
    "id": 219236462474437,
@@ -17423,7 +17758,8 @@
    "kern": true,
    "typ_stand": 4,
    "urheber": "sharedeals.de",
-   "richtung": "negativ"
+   "richtung": "negativ",
+   "ausgeblendet": true
   },
   {
    "id": 96742757378150,
@@ -17447,7 +17783,8 @@
    "urheber": "sharedeals.de",
    "kern": true,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 277396252486477,
@@ -17593,7 +17930,8 @@
    "urheber": "börsennews.de",
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 37194715400040,
@@ -18232,7 +18570,8 @@
    "urheber": "börsennews.de",
    "kern": true,
    "richtung": "negativ",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 119844914068221,
@@ -18826,7 +19165,8 @@
    "urheber": "börsennews.de",
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 60733191344759,
@@ -19096,7 +19436,8 @@
    "urheber": "sharedeals.de",
    "kern": true,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 127459409249634,
@@ -19269,7 +19610,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 212804496882206,
@@ -19392,7 +19734,8 @@
    "urheber_gesucht": true,
    "kern": true,
    "richtung": "positiv",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 105591218735787,
@@ -19693,7 +20036,8 @@
    "urheber_gesucht": true,
    "kern": false,
    "richtung": "neutral",
-   "typ_stand": 4
+   "typ_stand": 4,
+   "ausgeblendet": true
   },
   {
    "id": 263827605985271,
