@@ -1,6 +1,606 @@
 {
- "stand": "2026-12-08T00:43:57.573118+00:00",
+ "stand": "2026-12-08T05:24:09.941347+00:00",
  "meldungen": [
+  {
+   "id": 200923098973521,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70326848-tesla-aktie-mit-10-einstiegschance-oder-wertfalle-486.htm",
+   "titel": "Tesla-Aktie mit -10% - Einstiegschance oder Wertfalle?",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70326848-tesla-aktie-mit-10-einstiegschance-oder-wertfalle-486.htm",
+   "zeit": "2026-12-08T05:10:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "sharedeals.de",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla aktie mit 10 einstiegschance oder wertfalle",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 219920719594989,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm#chery s four brands combined beat volkswagen in the uk in november 2026",
+   "titel": "Chery's four brands combined beat Volkswagen in the UK in November 2026",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm",
+   "zeit": "2026-12-08T04:58:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "CarNewsChina.com",
+   "pflicht": false,
+   "firmen": [
+    "Volkswagen"
+   ],
+   "titel_norm": "chery s four brands combined beat volkswagen in the uk in november 2026",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": false,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 36065974023301,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#warum die tesla spacex fusion scheiterte das erwartet beide unternehmen jetzt",
+   "titel": "Warum die Tesla-SpaceX-Fusion scheiterte: Das erwartet beide Unternehmen jetzt",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T04:50:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BeInCrypto",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "warum die tesla spacex fusion scheiterte das erwartet beide unternehmen jetzt",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 41420314296871,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#taiwan nvidia smuggling case involved japan route",
+   "titel": "Taiwan Nvidia smuggling case involved Japan route",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T04:46:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Taiwan News",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "taiwan nvidia smuggling case involved japan route",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 274668626034289,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/sap-se.htm#sap teams nutzen ki und fühlen sich kaum vorbereitet",
+   "titel": "SAP-Teams nutzen KI - und fühlen sich kaum vorbereitet",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/sap-se.htm",
+   "zeit": "2026-12-08T04:29:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "COMPUTERWOCHE",
+   "pflicht": false,
+   "firmen": [
+    "SAP"
+   ],
+   "titel_norm": "sap teams nutzen ki und fühlen sich kaum vorbereitet",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 48259790807875,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia lawyer says megaspeed raised no red flags during customer review",
+   "titel": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T04:29:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Channel NewsAsia",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia lawyer says megaspeed raised no red flags during customer review",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 250545502612724,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#clsa spacex tesla may resume merger talks in 2q27",
+   "titel": "CLSA: SpaceX, Tesla May Resume Merger Talks in 2Q27",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T04:17:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AASTOCKS",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "clsa spacex tesla may resume merger talks in 2q27",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 174385137776241,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#amd sees less china ai exposure than nvidia cites pc and gaming sales maintains 80 2027 growth outlook",
+   "titel": "AMD Sees Less China AI Exposure Than NVIDIA, Cites PC and Gaming Sales, Maintains 80%+ 2027 Growth Outlook",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T04:14:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "TrendForce",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "amd sees less china ai exposure than nvidia cites pc and gaming sales maintains 80 2027 growth outlook",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 279033792087307,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#us stock market live updates us stock futures edge lower as wall street extends losing streak tesla and nvidia tumble",
+   "titel": "US Stock Market Live Updates: US stock futures edge lower as Wall Street extends losing streak; Tesla and Nvidia tumble",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T04:09:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Times of India",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Tesla"
+   ],
+   "titel_norm": "us stock market live updates us stock futures edge lower as wall street extends losing streak tesla and nvidia tumble",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 41746310394759,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia board weighs further delay to quarterly filing semafor reports",
+   "titel": "Nvidia board weighs further delay to quarterly filing, Semafor reports",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:54:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Seeking Alpha",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia board weighs further delay to quarterly filing semafor reports",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Gewinn und Prognose",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 31115470960405,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia reportedly strives to release quarterly financial report on schedule while directors consider whether to further delay filing",
+   "titel": "NVIDIA Reportedly Strives to Release Quarterly Financial Report on Schedule, While Directors Consider Whether to Further Delay Filing",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:47:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AASTOCKS",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia reportedly strives to release quarterly financial report on schedule while directors consider whether to further delay filing",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Gewinn und Prognose",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 79739025188992,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia corporation microsoft corporation and openai plan to form alliance to promote data exchange for ai agents",
+   "titel": "NVIDIA Corporation, Microsoft Corporation and OpenAI Plan to Form Alliance to Promote Data Exchange for AI Agents",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:47:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AASTOCKS",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia corporation microsoft corporation and openai plan to form alliance to promote data exchange for ai agents",
+   "wort_ok": true,
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 101939142977914,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia unveils u s ai infrastructure initiatives for power grids robotics healthcare and quantum computing",
+   "titel": "NVIDIA Unveils U.S. AI Infrastructure Initiatives For Power Grids, Robotics, Healthcare And Quantum Computing",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:42:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "pulse2.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia unveils u s ai infrastructure initiatives for power grids robotics healthcare and quantum computing",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 239737545822479,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#jensen huang is back but nvidia s problems are still unresolved",
+   "titel": "Jensen Huang Is Back, but Nvidia's Problems Are Still Unresolved",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:27:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Kaohoon International",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "jensen huang is back but nvidia s problems are still unresolved",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 266319840146386,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia openai and microsoft join forces to make ai agents work together",
+   "titel": "Nvidia, OpenAI And Microsoft Join Forces To Make AI Agents Work Together",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:23:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BusinessToday",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia openai and microsoft join forces to make ai agents work together",
+   "wort_ok": true,
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 53876337938035,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia lawyer says company made undisclosed concession to china for mellanox approval",
+   "titel": "Nvidia Lawyer Says Company Made Undisclosed Concession to China for Mellanox Approval",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T03:22:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Deep Dive",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia lawyer says company made undisclosed concession to china for mellanox approval",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 108356006173189,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia races to meet earnings report deadline as directors mull further delay semafor reports",
+   "titel": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T02:59:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Channel NewsAsia",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia races to meet earnings report deadline as directors mull further delay semafor reports",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Gewinn und Prognose",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 95840908450489,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#jd vance washington informs nvidia jensen huang that he is not under probe",
+   "titel": "JD Vance: Washington Informs NVIDIA Jensen Huang That He Is Not Under Probe",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T02:47:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AASTOCKS",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "jd vance washington informs nvidia jensen huang that he is not under probe",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 77614863254716,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#blue origin introduces external funding for first time raises usd10b nvidia openai among investors",
+   "titel": "Blue Origin Introduces External Funding for First Time, Raises USD10B+; NVIDIA, OpenAI Among Investors",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T02:47:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AASTOCKS",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "blue origin introduces external funding for first time raises usd10b nvidia openai among investors",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 246965762629695,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#could nvidia shares trade below 100 before the end of next week",
+   "titel": "Could Nvidia shares trade below $100 before the end of next week?",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T02:46:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Motley Fool Australia",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "could nvidia shares trade below 100 before the end of next week",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 130255731577991,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia microsoft openai and notion form ai data interoperability consortium",
+   "titel": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T02:38:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "SiliconANGLE",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia microsoft openai and notion form ai data interoperability consortium",
+   "wort_ok": true,
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 102441752439413,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#korea s national ai datacenter cracked through an insecure nvidia driver",
+   "titel": "Korea's national AI datacenter cracked through an insecure Nvidia driver",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T02:27:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Register",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "korea s national ai datacenter cracked through an insecure nvidia driver",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 47161793022925,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia stock has lost about 45 since its october record here s why i m staying on the sidelines",
+   "titel": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T01:27:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": null,
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia stock has lost about 45 since its october record here s why i m staying on the sidelines",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 115005831739462,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla and spacex end merger talks after failing to agree on valuation and other terms",
+   "titel": "Tesla And SpaceX End Merger Talks After Failing To Agree On Valuation And Other Terms",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T00:42:00+00:00",
+   "gesehen": "2026-12-08T05:24:09.941347+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "pulse2.com",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla and spacex end merger talks after failing to agree on valuation and other terms",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
   {
    "id": 248888135191267,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#seoul stocks open sharply lower on lingering ai woes sparked by nvidia",
@@ -11901,13 +12501,14 @@
    ],
    "titel_norm": "cybersecurity hui bitcoin pfui tsmc korb für elon musk safran einkaufstour mercedes usa schock",
    "wort_ok": true,
-   "typ": null,
+   "typ": "Externe Schocks und Verflechtungen",
    "kern": false,
    "typ_quelle": "ki",
    "kat": null,
-   "familie": null,
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 21454433207577,
@@ -11924,11 +12525,14 @@
    ],
    "titel_norm": "vonovia neues mehrmonatshoch setzt der dax titel jetzt zum großen comeback an",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "börsennews.de"
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "börsennews.de",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 60733191344759,
@@ -11945,11 +12549,14 @@
    ],
    "titel_norm": "deutsche börse spendet handelsgebühren vom 4 dezember",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "4investors"
+   "kat": 109,
+   "typ": "Corporate Philanthropy/Katastrophenspende",
+   "familie": "ESG und Soziales",
+   "typ_quelle": "ki",
+   "urheber": "4investors",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 182078663094667,
@@ -11967,10 +12574,13 @@
    "titel_norm": "daimler truck baut servicenetz für e nutzfahrzeuge aus",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "electrive.net"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "electrive.net",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 216601465165042,
@@ -11989,10 +12599,13 @@
    "titel_norm": "beazley gallagher re and munich re update malware model framework with focus on cbi",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 41430988620308,
@@ -12012,8 +12625,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (EN)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (EN)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 85106118157954,
@@ -12031,10 +12647,13 @@
    "titel_norm": "beazley gallagher re und munich re erweitern modell zur bewertung von cyberrisiken",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "Moneycab"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "Moneycab",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 215975246729715,
@@ -12053,10 +12672,13 @@
    "titel_norm": "dhl die ungewöhnlichsten lieferungen 2026 von gorilla bis bierkrug",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 52318895056422,
@@ -12074,11 +12696,14 @@
    ],
    "titel_norm": "daimler truck springt nach citi studie warum das rekordhoch wieder greift",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 250214768431893,
@@ -12096,11 +12721,14 @@
    ],
    "titel_norm": "münchener rück anhebung der prognose treibt aktie in die nähe der rekordhochs",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 5,
+   "typ": "Management-Guidance",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 115339810695443,
@@ -12119,10 +12747,13 @@
    "titel_norm": "beiersdorf beruft neuen deutschlandchef",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 50749525599793,
@@ -12143,8 +12774,11 @@
    "kat": 28,
    "typ": "Großauftrag / Vertragsgewinn",
    "familie": "Produkt und operative Störfälle",
-   "typ_quelle": "stichwort",
-   "urheber": "4investors"
+   "typ_quelle": "ki",
+   "urheber": "4investors",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 213702369522439,
@@ -12161,11 +12795,14 @@
    ],
    "titel_norm": "münchener rück aktie ist die korrektur eine kaufchance",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "sharedeals.de"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "sharedeals.de",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 127459409249634,
@@ -12184,10 +12821,13 @@
    "titel_norm": "paket boom dhl befördert so viele pakete wie noch nie",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 74795359121605,
@@ -12205,10 +12845,13 @@
    "titel_norm": "die ungewöhnlichsten dhl lieferungen 2026 ein besonderer jahresrückblick des weltmarktführers der logistik",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "news aktuell-CH"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "news aktuell-CH",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 268499650175494,
@@ -12227,10 +12870,13 @@
    "titel_norm": "neuer geschäftsführer für beiersdorf deutschland und schweiz florian wolfram übernimmt zum 1 januar",
    "wort_ok": true,
    "kat": null,
-   "typ": "Übernahme oder Fusion",
-   "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 228917706247400,
@@ -12249,10 +12895,13 @@
    "titel_norm": "continental will lücke im sortiment mit hoosier racing tire reifen schließen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 193300910554151,
@@ -12273,8 +12922,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 70304296316435,
@@ -12291,11 +12943,14 @@
    ],
    "titel_norm": "merck kgaa aktie was nach dem patentverlust kommt warren wise podcast",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "4investors"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "4investors",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 216898693445710,
@@ -12313,11 +12968,14 @@
    ],
    "titel_norm": "daimler truck zieht an was jetzt für den rekord zählt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 212804496882206,
@@ -12336,10 +12994,13 @@
    "titel_norm": "kosmetikhersteller beiersdorf mit neuem deutschland chef",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 165148320386712,
@@ -12359,8 +13020,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 175452787505673,
@@ -12378,10 +13042,13 @@
    "titel_norm": "der black friday beschert dhl neue rekorde und bis weihnachten wartet weiterhin viel arbeit auf die zustellerinnen und zusteller",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "NTG24.de"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "NTG24.de",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 7801802113214,
@@ -12399,11 +13066,14 @@
    ],
    "titel_norm": "allianz goldman nennt 503 euro was anleger jetzt prüfen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 123241998709242,
@@ -12421,11 +13091,14 @@
    ],
    "titel_norm": "e on neuer renault ladebonus was anleger jetzt prüfen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 105591218735787,
@@ -12444,10 +13117,13 @@
    "titel_norm": "rwe ag was hinter dem fünf gigawatt schritt steckt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 274212719505611,
@@ -12466,10 +13142,13 @@
    "titel_norm": "siemens 140 000 händler was anleger jetzt wissen sollten",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 154804392453060,
@@ -12488,10 +13167,13 @@
    "titel_norm": "konsumgüterbranche florian wolfram übernimmt beiersdorf geschäft in deutschland",
    "wort_ok": true,
    "kat": null,
-   "typ": "Übernahme oder Fusion",
-   "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 231434297530861,
@@ -12510,10 +13192,13 @@
    "titel_norm": "daimler truck aktie nach studie stark",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 255423305303543,
@@ -12531,11 +13216,14 @@
    ],
    "titel_norm": "merck schließt übernahme von bio techne ab",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Übernahme oder Fusion",
+   "kat": 10,
+   "typ": "Übernahme — Käufer",
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 140569794879583,
@@ -12555,8 +13243,11 @@
    "kat": 6,
    "typ": "Analysten-Upgrade / -Downgrade",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX-Analyser"
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX-Analyser",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 33790884022854,
@@ -12574,10 +13265,13 @@
    "titel_norm": "euro dollar mit jahrestief merck kgaa und sanofi im fokus",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "onemarkets Blog"
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "onemarkets Blog",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 36789841581712,
@@ -12597,10 +13291,13 @@
    "titel_norm": "siemens bwm und sap beteiligen sich an europäischer ki allianz",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 53820220844236,
@@ -12618,11 +13315,14 @@
    ],
    "titel_norm": "basf jpmorgan bleibt skeptisch die aktie kämpft um boden",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 60186550519870,
@@ -12641,10 +13341,13 @@
    "titel_norm": "rwe aktie 5 gigawatt cluster mit totalenergies analysten sehen 70 euro",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 85803544941638,
@@ -12664,10 +13367,13 @@
    "titel_norm": "siemens aktie allianz mit also zugang zu 140 000 händlern",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 214298189614330,
@@ -12686,11 +13392,14 @@
    "titel_norm": "fresenius fresenius medical care gerresheimer welche gesundheits aktie ist jetzt die stärkste",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
    "urheber": "Hebelschein-Spekulant",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 263827605985271,
@@ -12709,11 +13418,14 @@
    ],
    "titel_norm": "adidas hängt zalando und puma ab analystenlob und die stärkste chartbasis",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 93292914074507,
@@ -12732,10 +13444,13 @@
    "titel_norm": "wacker chemie lanxess und brenntag drei chemie aktien drei ganz unterschiedliche signale",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 50274380313950,
@@ -12754,11 +13469,14 @@
    ],
    "titel_norm": "schaeffler continental oder daimler truck wo analysten das meiste potenzial sehen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 152572429640357,
@@ -12776,11 +13494,14 @@
    ],
    "titel_norm": "deutsche post hängt ups und fedex ab frischer rückenwind aus dem research macht den unterschied",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 124015773186448,
@@ -12800,10 +13521,13 @@
    "titel_norm": "rwe e on und uniper gasspeicher offshore und stromnetz im vergleich",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 263417186116996,
@@ -12822,11 +13546,14 @@
    ],
    "titel_norm": "hannover rück talanx münchener rück diese versicherungsaktie hat jetzt die besten karten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 163380356923058,
@@ -12845,11 +13572,14 @@
    ],
    "titel_norm": "kurssprung bei airbus flugtests und neuer helikopter vertrag setzen mtu aero engines und lufthansa unter druck",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 124872457013636,
@@ -12867,11 +13597,14 @@
    ],
    "titel_norm": "deutsche börse podcast mit fondsmanager roger peeters rückkehr in die mitte nebenwerte bieten langfristig mehr rendite",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 263476916773782,
@@ -12889,11 +13622,14 @@
    ],
    "titel_norm": "bonus für smartes laden eon und renault starten gemeinsames ladeangebot",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 31,
+   "typ": "Produktlaunch",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 158008324283123,
@@ -12912,10 +13648,13 @@
    "titel_norm": "siemens mit ki agenten zu autonomen fabriken",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 157188662305293,
@@ -12935,8 +13674,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "Der Finanzinvestor"
+   "typ_quelle": "ki",
+   "urheber": "Der Finanzinvestor",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 228265194112820,
@@ -12953,11 +13695,14 @@
    ],
    "titel_norm": "merck kgaa completes 11 3 bln acquisition of bio techne",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "AFX News"
+   "kat": 10,
+   "typ": "Übernahme — Käufer",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "urheber": "AFX News",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 74481756723121,
@@ -12976,10 +13721,13 @@
    "titel_norm": "adidas opens new concept store in jakarta",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 71125122721198,
@@ -12999,8 +13747,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "wallstreetONLINE"
+   "typ_quelle": "ki",
+   "urheber": "wallstreetONLINE",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 92516403122952,
@@ -13019,10 +13770,13 @@
    "titel_norm": "siemens schließt die auslieferung von 308 desiro ml zügen an die öbb und die raaberbahn ab",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 222707707247960,
@@ -13039,11 +13793,14 @@
    ],
    "titel_norm": "allianz setzt sich selbst unter erfolgsdruck",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "NTG24.de"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "NTG24.de",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 36405340151811,
@@ -13060,11 +13817,14 @@
    ],
    "titel_norm": "merck schließt milliardenübernahme von bio techne ab",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Übernahme oder Fusion",
+   "kat": 10,
+   "typ": "Übernahme — Käufer",
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber": "4investors"
+   "typ_quelle": "ki",
+   "urheber": "4investors",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 20921949247178,
@@ -13081,11 +13841,14 @@
    ],
    "titel_norm": "merck completes us 11 3 billion acquisition of bio techne",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "GlobeNewswire (Europe)"
+   "kat": 10,
+   "typ": "Übernahme — Käufer",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "urheber": "GlobeNewswire (Europe)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 11310928596960,
@@ -13105,8 +13868,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 231086663361073,
@@ -13124,11 +13890,14 @@
    "titel_norm": "henkel plans to expand household chemicals production in uzbekistan",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
    "urheber": "UzDaily",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 124114566320512,
@@ -13146,10 +13915,13 @@
    "titel_norm": "basf aktie sparmaßnahmen mit wirkung analysten aber zurückhaltend",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "4investors"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "4investors",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 194629033310919,
@@ -13167,10 +13939,13 @@
    "titel_norm": "deutsche börse news zweifel an aktien abgehakt etf handel",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 52068688183640,
@@ -13187,11 +13962,14 @@
    ],
    "titel_norm": "deutsche börse news investieren im ruhestand wann ist ein crash dramatisch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 187139972601221,
@@ -13211,8 +13989,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (EN)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (EN)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 130644122715120,
@@ -13229,11 +14010,14 @@
    ],
    "titel_norm": "e on chartformation mit potenzial für eine jahresendrallye",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "LYNX Broker"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "LYNX Broker",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 51865119993669,
@@ -13253,8 +14037,11 @@
    "kat": 6,
    "typ": "Analysten-Upgrade / -Downgrade",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 10945995188995,
@@ -13274,8 +14061,11 @@
    "kat": 6,
    "typ": "Analysten-Upgrade / -Downgrade",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX-Analyser"
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX-Analyser",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 72413667328522,
@@ -13292,11 +14082,14 @@
    ],
    "titel_norm": "eqs dd mtu aero engines ag katja garcia vila kauf",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "kat": 22,
+   "typ": "Insiderkäufe",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 99263388896736,
@@ -13314,10 +14107,13 @@
    "titel_norm": "personalchefin khadija ben hammada verlässt merck kgaa",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "Dow Jones News"
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber": "Dow Jones News",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 47010267781765,
@@ -13334,11 +14130,14 @@
    ],
    "titel_norm": "eqs pvr fresenius medical care ag veröffentlichung über erwerb oder veräußerung eigener aktien nach 40 abs 1 satz 2 wphg",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "kat": 11,
+   "typ": "Aktienrückkauf",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 165659277697289,
@@ -13358,8 +14157,11 @@
    "kat": 6,
    "typ": "Analysten-Upgrade / -Downgrade",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX-Analyser"
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX-Analyser",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 18270156449379,
@@ -13376,11 +14178,14 @@
    ],
    "titel_norm": "eqs dd gea group ag stefan klebert verkauf",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "kat": 23,
+   "typ": "Insiderverkäufe",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 119316638770206,
@@ -13400,8 +14205,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 45826740786506,
@@ -13419,10 +14227,13 @@
    "titel_norm": "eon umfrage zum schnellladenetz e autofahrer innen grundsätzlich zufrieden",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "Solarserver"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "Solarserver",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   }
  ]
 }
