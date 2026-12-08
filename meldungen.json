@@ -1,6 +1,705 @@
 {
- "stand": "2026-12-07T21:50:37.541170+00:00",
+ "stand": "2026-12-08T00:43:57.573118+00:00",
  "meldungen": [
+  {
+   "id": 248888135191267,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#seoul stocks open sharply lower on lingering ai woes sparked by nvidia",
+   "titel": "Seoul stocks open sharply lower on lingering AI woes sparked by Nvidia",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T00:26:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Korea Herald",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "seoul stocks open sharply lower on lingering ai woes sparked by nvidia",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 226522854636963,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tech werte unter druck geplatzte tesla spacex fusion zieht wall street runter",
+   "titel": "Tech-Werte unter Druck: Geplatzte Tesla-SpaceX-Fusion zieht Wall Street runter",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T00:25:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "n-tv.de",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tech werte unter druck geplatzte tesla spacex fusion zieht wall street runter",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalstruktur und Umstrukturierung",
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 183238106638685,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#wall street falls as ai concerns weigh on tech stocks tesla sinks 10 4",
+   "titel": "Wall Street Falls As AI Concerns Weigh On Tech Stocks, Tesla Sinks 10.4%",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T00:23:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BusinessToday",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "wall street falls as ai concerns weigh on tech stocks tesla sinks 10 4",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 220678608673633,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#insights aws nvidia bet on sram based decoding could 2028 ease its cost and capacity bottlenecks",
+   "titel": "[Insights] AWS, NVIDIA Bet on SRAM-Based Decoding: Could 2028 Ease Its Cost and Capacity Bottlenecks?",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-08T00:15:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "TrendForce",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "insights aws nvidia bet on sram based decoding could 2028 ease its cost and capacity bottlenecks",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 78202001833753,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#analysts expect spacex and tesla merger talks to resurface eventually",
+   "titel": "Analysts expect SpaceX and Tesla merger talks to resurface, eventually",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-08T00:10:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "SpaceNews",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "analysts expect spacex and tesla merger talks to resurface eventually",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 83372199570446,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm#queretaro suppliers pivot to tier 1 boeing and airbus composites",
+   "titel": "Queretaro Suppliers Pivot to Tier-1 Boeing and Airbus Composites",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
+   "zeit": "2026-12-08T00:07:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Mexico Business News",
+   "pflicht": false,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "queretaro suppliers pivot to tier 1 boeing and airbus composites",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 268719626886872,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#it s probably not too late trump eyes a stake in nvidia as polymarket puts the odds at 50 what it means for nvda stock",
+   "titel": "'It's Probably Not Too Late': Trump Eyes a Stake in Nvidia as Polymarket Puts the Odds at 50%. What It Means for NVDA Stock.",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T23:35:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Barchart.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "it s probably not too late trump eyes a stake in nvidia as polymarket puts the odds at 50 what it means for nvda stock",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Governance, Eigentum, Aktivismus",
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 47632214487786,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#finding out about huang s affair was not good nvidia s top lawyer says",
+   "titel": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T23:29:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BBC",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "finding out about huang s affair was not good nvidia s top lawyer says",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 224544297677775,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#spacex and tesla back away from 3 trillion merger talks here s what a 10 000 investment across both stocks could be worth by 2030 anyway",
+   "titel": "SpaceX and Tesla Back Away From $3 Trillion Merger Talks. Here's What a $10,000 Investment Across Both Stocks Could Be Worth by 2030 Anyway.",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T23:27:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Motley Fool",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "spacex and tesla back away from 3 trillion merger talks here s what a 10 000 investment across both stocks could be worth by 2030 anyway",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 143876443893587,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm#airbus delivered 88 planes last month needs december delivery record to meet full year target",
+   "titel": "Airbus delivered 88 planes last month, needs December delivery record to meet full-year target",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
+   "zeit": "2026-12-07T23:12:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Seeking Alpha",
+   "pflicht": false,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "airbus delivered 88 planes last month needs december delivery record to meet full year target",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 108798059320516,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia s agreement with a chinese regulator reportedly ran deeper than huang s testimony let on",
+   "titel": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T23:10:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Engadget",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia s agreement with a chinese regulator reportedly ran deeper than huang s testimony let on",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 281334418534762,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70325878-eon-atomchef-kritisiert-endlagersuche-als-skandaloes-003.htm",
+   "titel": "Eon-Atomchef kritisiert Endlagersuche als \"skandalös\"",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70325878-eon-atomchef-kritisiert-endlagersuche-als-skandaloes-003.htm",
+   "zeit": "2026-12-07T23:06:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "dts Nachrichtenagentur",
+   "pflicht": false,
+   "firmen": [
+    "E.ON"
+   ],
+   "titel_norm": "eon atomchef kritisiert endlagersuche als skandalös",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 1594093363347,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70325879-eon-atomchef-kritisiert-habecks-atom-eingestaendnis-003.htm",
+   "titel": "Eon-Atomchef kritisiert Habecks Atom-Eingeständnis",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70325879-eon-atomchef-kritisiert-habecks-atom-eingestaendnis-003.htm",
+   "zeit": "2026-12-07T23:06:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "dts Nachrichtenagentur",
+   "pflicht": false,
+   "firmen": [
+    "E.ON"
+   ],
+   "titel_norm": "eon atomchef kritisiert habecks atom eingeständnis",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 241107211012364,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#wall street drops as ai growth worries mount tesla tumbles",
+   "titel": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T22:59:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Channel NewsAsia",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "wall street drops as ai growth worries mount tesla tumbles",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 231394606470427,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tech werte unter druck geplatze tesla spacex fusion zieht wall street runter",
+   "titel": "Tech-Werte unter Druck: Geplatze Tesla-SpaceX-Fusion zieht Wall Street runter",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T22:55:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "n-tv.de",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tech werte unter druck geplatze tesla spacex fusion zieht wall street runter",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 261764188700948,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#apple is reportedly considering an app store for ai agents",
+   "titel": "Apple Is Reportedly Considering an App Store for AI Agents",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-07T22:46:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "CNET",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "apple is reportedly considering an app store for ai agents",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 73667581783067,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#investor reportedly sues nvidia over jensen huang s reinstatement claiming he lied to the board for a year",
+   "titel": "Investor reportedly sues Nvidia over Jensen Huang's reinstatement, claiming he lied to the board for a year",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T22:38:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Tom's Hardware",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "investor reportedly sues nvidia over jensen huang s reinstatement claiming he lied to the board for a year",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 870784684923,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla battery chief leaves ev maker bloomberg news reports",
+   "titel": "Tesla battery chief leaves EV maker, Bloomberg News reports",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T22:35:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Reuters",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla battery chief leaves ev maker bloomberg news reports",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 110665490659618,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#trading day ai nvidia jitters set gloomy tone",
+   "titel": "Trading Day: AI, Nvidia jitters set gloomy tone",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T22:29:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Channel NewsAsia",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "trading day ai nvidia jitters set gloomy tone",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 100552563679062,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nasdaq closes 1 5 lower as nvidia and tesla lead selloff ahead of fed rate decision",
+   "titel": "Nasdaq closes 1.5% lower as Nvidia and Tesla lead selloff ahead of Fed rate decision",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T22:27:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "iNVEZZ.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Tesla"
+   ],
+   "titel_norm": "nasdaq closes 1 5 lower as nvidia and tesla lead selloff ahead of fed rate decision",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 255825492569488,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/bmw-ag.htm#bmw is ditching the ix for something much better",
+   "titel": "BMW is ditching the iX for something much better",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/bmw-ag.htm",
+   "zeit": "2026-12-07T22:18:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Electrek",
+   "pflicht": false,
+   "firmen": [
+    "BMW"
+   ],
+   "titel_norm": "bmw is ditching the ix for something much better",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Auto & Mobilität",
+   "familie": "Auto & Mobilität",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 68514707616690,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70325628-mercedes-benz-workers-accept-unpaid-overtime-to-protect-plants-020.htm",
+   "titel": "Mercedes-Benz Workers Accept Unpaid Overtime To Protect Plants",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70325628-mercedes-benz-workers-accept-unpaid-overtime-to-protect-plants-020.htm",
+   "zeit": "2026-12-07T22:18:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AFX News",
+   "pflicht": false,
+   "firmen": [
+    "Mercedes-Benz"
+   ],
+   "titel_norm": "mercedes benz workers accept unpaid overtime to protect plants",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Auto & Mobilität",
+   "familie": "Auto & Mobilität",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 225765280162004,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#elon musk s brother cashed out his last 375 000 in apple stock for tesla while the bank threatened to take both houses",
+   "titel": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-07T22:06:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Benzinga.com",
+   "pflicht": false,
+   "firmen": [
+    "Apple",
+    "Tesla"
+   ],
+   "titel_norm": "elon musk s brother cashed out his last 375 000 in apple stock for tesla while the bank threatened to take both houses",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 39432694810210,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#us stocks close lower on tesla spacex fallout nvidia delay nasdaq drops 1 69 and s p 500 falls 1 20",
+   "titel": "US stocks close lower on Tesla-SpaceX fallout, Nvidia delay: Nasdaq drops 1.69% and S&P 500 falls 1.20% ...",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T22:06:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Anadolu Agency",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Tesla"
+   ],
+   "titel_norm": "us stocks close lower on tesla spacex fallout nvidia delay nasdaq drops 1 69 and s p 500 falls 1 20",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 62113992040328,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#why jensen huang is playing dumb and what it could mean for nvidia s stock",
+   "titel": "Why Jensen Huang Is Playing Dumb and What It Could Mean for Nvidia's Stock",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T22:05:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Barchart.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "why jensen huang is playing dumb and what it could mean for nvidia s stock",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 61968095301732,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70325469-wall-street-schluss-ai-ausverkauf-weitet-sich-aus-tesla-bricht-zweistellig-ein-665.htm",
+   "titel": "Wall Street Schluss: AI-Ausverkauf weitet sich aus - Tesla bricht zweistellig ein",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70325469-wall-street-schluss-ai-ausverkauf-weitet-sich-aus-tesla-bricht-zweistellig-ein-665.htm",
+   "zeit": "2026-12-07T21:50:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "news_fn",
+   "quelle": "Finanznachrichten",
+   "urheber": "NTG24.de",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "wall street schluss ai ausverkauf weitet sich aus tesla bricht zweistellig ein",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 103656409045237,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia s mellanox acquisition came with a secret pledge to china involving israeli technology",
+   "titel": "Nvidia's Mellanox acquisition came with a secret pledge to China involving Israeli technology",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:45:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "CTech",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia s mellanox acquisition came with a secret pledge to china involving israeli technology",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 112148223660784,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#spacex tesla end merger talks after price disagreements",
+   "titel": "SpaceX, Tesla end merger talks after price disagreements",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T21:39:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "SiliconANGLE",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "spacex tesla end merger talks after price disagreements",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
   {
    "id": 159269714367825,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm#mercedes patent simuliert flammen am elektroauto",
@@ -22,6 +721,181 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 162412820990161,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#vance jokes about huang s affairs and suggests lawmakers should shift focus from nvidia export controls",
+   "titel": "Vance Jokes About Huang's Affairs And Suggests Lawmakers Should Shift Focus From Nvidia Export Controls",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:37:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Forbes",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "vance jokes about huang s affairs and suggests lawmakers should shift focus from nvidia export controls",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 199537168575412,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla repurposes service centers to expand cybercab operations",
+   "titel": "Tesla Repurposes Service Centers to Expand Cybercab Operations",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-07T21:37:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Mexico Business News",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla repurposes service centers to expand cybercab operations",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 132808509173534,
+   "guid": "https://www.finanznachrichten.de/nachrichten-2026-12/70325311-u-s-stocks-move-sharply-lower-as-tesla-nvidia-plunge-020.htm",
+   "titel": "U.S. Stocks Move Sharply Lower As Tesla, Nvidia Plunge",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70325311-u-s-stocks-move-sharply-lower-as-tesla-nvidia-plunge-020.htm",
+   "zeit": "2026-12-07T21:36:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AFX News",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia",
+    "Tesla"
+   ],
+   "titel_norm": "u s stocks move sharply lower as tesla nvidia plunge",
+   "wort_ok": true,
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 14804086451751,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia microsoft and openai partner to enhance ai agents report",
+   "titel": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:36:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Seeking Alpha",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia microsoft and openai partner to enhance ai agents report",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 123277817020684,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#wedbush remains bullish on nvidia stock as vera rubin heads to orbit with spacex",
+   "titel": "Wedbush Remains Bullish on Nvidia Stock as Vera Rubin Heads to Orbit With SpaceX",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:35:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Barchart.com",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "wedbush remains bullish on nvidia stock as vera rubin heads to orbit with spacex",
+   "wort_ok": true,
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 187928725420565,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia investor sues board for damage caused by rehiring huang",
+   "titel": "Nvidia investor sues board for damage caused by rehiring Huang",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-07T21:35:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Reuters",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia investor sues board for damage caused by rehiring huang",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4,
+   "urheber_gesucht": true
+  },
+  {
+   "id": 23115399447601,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#iphone owners can claim a piece of apple s 250 million siri settlement and the fewer people who file by dec 21 the more everyone gets",
+   "titel": "iPhone owners can claim a piece of Apple's $250 million Siri settlement-and the fewer people who file by Dec. 21, the more everyone gets",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-07T21:33:00+00:00",
+   "gesehen": "2026-12-08T00:43:57.573118+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Fortune",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "iphone owners can claim a piece of apple s 250 million siri settlement and the fewer people who file by dec 21 the more everyone gets",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
    "kern": true,
    "typ_stand": 4,
    "urheber_gesucht": true
@@ -8945,8 +9819,9 @@
    "familie": "Makro und externe Schocks",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX",
+   "richtung": "positiv"
   },
   {
    "id": 23293061458257,
@@ -8968,8 +9843,9 @@
    "typ_quelle": "ki",
    "kat": 41,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 147763653382350,
@@ -8991,8 +9867,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "positiv"
   },
   {
    "id": 253059336961801,
@@ -9014,8 +9891,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "neutral"
   },
   {
    "id": 115690405801161,
@@ -9032,13 +9910,14 @@
    ],
    "titel_norm": "anthropic steigt auf sealsq profitiert von unsicherheit auch cloudflare ist gefragt und siemens energy bleibt auf erholungskurs",
    "wort_ok": true,
-   "kat": 42,
-   "typ": "News- vs. No-News-Bewegung",
-   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "typ": null,
+   "familie": null,
    "typ_quelle": "ki",
    "kern": false,
-   "typ_stand": 3,
-   "urheber": "NTG24.de"
+   "typ_stand": 4,
+   "urheber": "NTG24.de",
+   "richtung": "neutral"
   },
   {
    "id": 192787160283671,
@@ -9056,11 +9935,14 @@
    ],
    "titel_norm": "bayer neues 70 euro ziel was anleger jetzt wissen müssen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 119699934208748,
@@ -9078,11 +9960,14 @@
    ],
    "titel_norm": "infineon rechenzentrums zweifel was jetzt wichtig wird",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 97970225352184,
@@ -9100,11 +9985,14 @@
    ],
    "titel_norm": "sap 10 000 jobs zur disposition was anleger jetzt prüfen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 21,
+   "typ": "Stellenabbau / Layoffs",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 53917860462916,
@@ -9122,11 +10010,14 @@
    ],
    "titel_norm": "siemens energy kaufvotum doch der kurs fällt was nun",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 168685752556705,
@@ -9143,13 +10034,14 @@
    ],
    "titel_norm": "bayer schöpft nach glyphosat erfolg und starken pharmageschäften neue hoffnung",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Recht, Regulierung, Prozesse",
+   "kat": 86,
+   "typ": "Produkthaftungsurteil",
    "familie": "Recht, Regulierung, Prozesse",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "NTG24.de"
+   "typ_stand": 4,
+   "urheber": "NTG24.de",
+   "richtung": "positiv"
   },
   {
    "id": 46769418756121,
@@ -9171,8 +10063,9 @@
    "familie": "Personal und Governance",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Finanzmarktwelt.de"
+   "typ_stand": 4,
+   "urheber": "Finanzmarktwelt.de",
+   "richtung": "negativ"
   },
   {
    "id": 218447249821907,
@@ -9190,11 +10083,14 @@
    ],
    "titel_norm": "bayer evotec biontech 70 euro als ziel doch wie realistisch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 175421410837719,
@@ -9212,11 +10108,14 @@
    ],
    "titel_norm": "vonovia leg immobilien aroundtown analystenlob trifft auf zinsfalle",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 245754138195448,
@@ -9234,11 +10133,14 @@
    ],
    "titel_norm": "bayer jpmorgan nennt 70 euro was anleger wissen sollten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 10748269380424,
@@ -9256,11 +10158,14 @@
    ],
    "titel_norm": "vonovia am mehrmonatshoch was anleger jetzt prüfen sollten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 128,
+   "typ": "52-Wochen-Hoch-Nähe",
+   "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 127219889386351,
@@ -9282,8 +10187,9 @@
    "familie": null,
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "EQS Group (EN)"
+   "typ_stand": 4,
+   "urheber": "EQS Group (EN)",
+   "richtung": "neutral"
   },
   {
    "id": 184653791740259,
@@ -9300,13 +10206,14 @@
    ],
    "titel_norm": "prognose bis 2030 im analystencheck mtu aero engines peilt cashflow wende und höhere ausschüttung an",
    "wort_ok": true,
-   "kat": 5,
-   "typ": "Management-Guidance",
-   "familie": "Gewinn und Prognose",
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "IT-Times"
+   "typ_stand": 4,
+   "urheber": "IT-Times",
+   "richtung": "positiv"
   },
   {
    "id": 247860952933478,
@@ -9328,8 +10235,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "neutral"
   },
   {
    "id": 62940439445383,
@@ -9347,11 +10255,14 @@
    ],
    "titel_norm": "fierce pharma asia ivonescimab s landmark win bayer s 3 3b hansoh adc deal ono s alzheimer s flop",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 94,
+   "typ": "Markenlizenz-/Lizenzdeal",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 271276185034822,
@@ -9369,11 +10280,14 @@
    ],
    "titel_norm": "basf joint venture mit aether soll lichtstabilisatoren in indien produzieren",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 256316865892728,
@@ -9391,11 +10305,14 @@
    ],
    "titel_norm": "basf und aether gründen joint venture zur herstellung von lichtstabilisatoren",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 93,
+   "typ": "Joint Venture",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 8924837921721,
@@ -9413,11 +10330,14 @@
    ],
    "titel_norm": "zalando die aktie bleibt trotz kursverlust attraktiv",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 163493773085001,
@@ -9435,10 +10355,13 @@
    ],
    "titel_norm": "commerzbank chefin lasst euch nicht entmutigen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 219948000062692,
@@ -9460,8 +10383,9 @@
    "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "IT-Times"
+   "typ_stand": 4,
+   "urheber": "IT-Times",
+   "richtung": "positiv"
   },
   {
    "id": 280838329210320,
@@ -9483,8 +10407,9 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": null,
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 226154645220918,
@@ -9506,8 +10431,9 @@
    "familie": "Gewinn und Prognose",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "dpa-AFX-Analyser"
+   "typ_stand": 4,
+   "urheber": "dpa-AFX-Analyser",
+   "richtung": "neutral"
   },
   {
    "id": 168216302347908,
@@ -9529,8 +10455,9 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "Dow Jones News"
+   "typ_stand": 4,
+   "urheber": "Dow Jones News",
+   "richtung": "positiv"
   },
   {
    "id": 52513768443841,
@@ -9552,8 +10479,9 @@
    "familie": "Operativ, Produkt, Kennzahlen",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "AFX News"
+   "typ_stand": 4,
+   "urheber": "AFX News",
+   "richtung": "positiv"
   },
   {
    "id": 110879240339294,
@@ -9575,8 +10503,9 @@
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "börsennews.de"
+   "typ_stand": 4,
+   "urheber": "börsennews.de",
+   "richtung": "neutral"
   },
   {
    "id": 219236462474437,
@@ -9593,13 +10522,14 @@
    ],
    "titel_norm": "deutsche börse aktie trendbruch mit konsequenzen",
    "wort_ok": true,
-   "kat": 42,
-   "typ": "News- vs. No-News-Bewegung",
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
    "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "kern": true,
-   "typ_stand": 3,
-   "urheber": "sharedeals.de"
+   "typ_stand": 4,
+   "urheber": "sharedeals.de",
+   "richtung": "negativ"
   },
   {
    "id": 96742757378150,
@@ -9616,11 +10546,14 @@
    ],
    "titel_norm": "siemens aktie kaufchance nach fehlbruch oder falle vor dem absturz",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "sharedeals.de"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "sharedeals.de",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 277396252486477,
@@ -9639,12 +10572,13 @@
    "titel_norm": "europas digitale aufrüstung rheinmetall thales und saab europas rüstungselite schmiedet allianz",
    "wort_ok": true,
    "typ": "Branchenspezifisch",
-   "kern": true,
+   "kern": false,
    "typ_quelle": "ki",
    "kat": null,
    "familie": "Branchenspezifisch",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "neutral"
   },
   {
    "id": 37589576534320,
@@ -9662,11 +10596,14 @@
    "titel_norm": "deutschland und die schweiz florian wolfram wird neuer geschäftsführer bei beiersdorf",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
    "urheber": "Pharmazeutische Zeitung",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 172963023046185,
@@ -9684,10 +10621,13 @@
    "titel_norm": "rwe wächst in eine neue gewichtsklasse",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "NTG24.de"
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "urheber": "NTG24.de",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 160663484148862,
@@ -9707,8 +10647,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 262782718494647,
@@ -9728,8 +10671,11 @@
    "kat": 6,
    "typ": "Analysten-Upgrade / -Downgrade",
    "familie": "Gewinn und Prognose",
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX-Analyser"
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX-Analyser",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 198948227424565,
@@ -9747,10 +10693,13 @@
    "titel_norm": "swiss re dämpfer münchener rück fängt sich schnell",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "börsennews.de"
+   "typ": "Externe Schocks und Verflechtungen",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "urheber": "börsennews.de",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 37194715400040,
@@ -9769,10 +10718,13 @@
    "titel_norm": "rwe baut hochmodernes 800 megawatt kraftwerk in weisweiler",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 155039736099692,
@@ -9790,10 +10742,13 @@
    "titel_norm": "dhl der tarifpoker wird teuer",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "NTG24.de"
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber": "NTG24.de",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 66380288185283,
@@ -9811,10 +10766,13 @@
    "titel_norm": "vonovia gerät in die zinsfalle",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "NTG24.de"
+   "typ": "Makro und externe Schocks",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber": "NTG24.de",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 118902891121751,
@@ -9831,13 +10789,14 @@
    ],
    "titel_norm": "huang im kreuzverhör wie nvidia chips einem iran satelliten geholfen haben sollen",
    "wort_ok": true,
-   "typ": "Exportkontrollen (Kunde gelistet)",
+   "typ": "Sanktionen / Geo-Exposure",
    "kern": true,
    "typ_quelle": "ki",
-   "kat": 36,
+   "kat": 35,
    "familie": "Externe Schocks und Verflechtungen",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 155519683642664,
@@ -9855,11 +10814,14 @@
    ],
    "titel_norm": "allianz neues 503 euro ziel was anleger jetzt prüfen sollten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 11615294491699,
@@ -9877,11 +10839,14 @@
    ],
    "titel_norm": "heidelberg materials zwei kaufvoten was jetzt zählt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 176358504219180,
@@ -9900,10 +10865,13 @@
    "titel_norm": "rwe baustart gegen dunkelflauten was jetzt zählt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 168809398782394,
@@ -9922,10 +10890,13 @@
    "titel_norm": "siemens was der zugang zu 140 000 händlern jetzt bedeutet",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 99638691325164,
@@ -9943,10 +10914,13 @@
    "titel_norm": "vier wochen nach ausschreibungszuschlag rwe feiert spatenstich für gaskraftwerk weisweiler",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "pv magazine Deutschland"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "pv magazine Deutschland",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 29778352832966,
@@ -9966,8 +10940,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 99327716224811,
@@ -9987,8 +10964,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (DE)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (DE)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 206831140517484,
@@ -10006,11 +10986,14 @@
    ],
    "titel_norm": "vonovia barclays bleibt skeptisch was das hoch verdeckt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 242504651457488,
@@ -10027,11 +11010,14 @@
    ],
    "titel_norm": "facc münchener rück verizon communications wie die dividende den aktienkurs beeinflusst",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "Small- & Micro Cap Investment"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "Small- & Micro Cap Investment",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 35073788817880,
@@ -10050,10 +11036,13 @@
    "titel_norm": "fünf besondere dhl transporte 2026 dhl zeigt fünf außergewöhnliche transporte 2026",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 125015199083950,
@@ -10072,10 +11061,13 @@
    "titel_norm": "daimler truck opens second african assembly site in senegal to serve west african markets",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 129624513322466,
@@ -10097,8 +11089,9 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": "Medien, Sentiment und Aufmerksamkeit",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 21914117755323,
@@ -10117,10 +11110,13 @@
    "titel_norm": "dieses adidas gadget sieht erst nach schmuck aus und entpuppt sich als uhr",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 134255191069472,
@@ -10139,10 +11135,13 @@
    "titel_norm": "sicherer strom neues rwe kraftwerk soll uns vor der dunkelflaute schützen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 204995241793691,
@@ -10159,12 +11158,15 @@
    ],
    "titel_norm": "merck schließt übernahme von bio techne für 11 3 mrd us ab",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Übernahme oder Fusion",
+   "kat": 10,
+   "typ": "Übernahme — Käufer",
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
+   "typ_quelle": "ki",
    "urheber": "Bionity.com",
-   "urheber_gesucht": true
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 47219890103270,
@@ -10182,11 +11184,14 @@
    ],
    "titel_norm": "wie beiersdorf chef warnery die weltmarke nivea crashte",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 142971169468195,
@@ -10208,8 +11213,9 @@
    "typ_quelle": "ki",
    "kat": 113,
    "familie": "Makro und externe Schocks",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 223934107585938,
@@ -10227,11 +11233,14 @@
    "titel_norm": "tesla pflichtmeldung an die us börsenaufsicht ergebnisse einer abstimmung der aktionäre",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
+   "typ": "Governance, Eigentum, Aktivismus",
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_quelle": "ki",
    "eigener_titel": true,
-   "urheber": "SEC"
+   "urheber": "SEC",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 14778978957980,
@@ -10253,8 +11262,9 @@
    "typ_quelle": "ki",
    "kat": null,
    "familie": "Recht, Regulierung, Prozesse",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "negativ"
   },
   {
    "id": 22936977523958,
@@ -10272,11 +11282,14 @@
    ],
    "titel_norm": "vonovia am mehrmonatshoch was anleger jetzt abwägen müssen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 128,
+   "typ": "52-Wochen-Hoch-Nähe",
+   "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 146462034547955,
@@ -10297,8 +11310,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 14132290915605,
@@ -10315,11 +11331,14 @@
    ],
    "titel_norm": "deutsche börse bricht über 4 prozent ein aktie unter druck",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "börsennews.de"
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "börsennews.de",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 119844914068221,
@@ -10338,10 +11357,13 @@
    "titel_norm": "dhl jahresrückblick die fünf verrücktesten lieferungen 2026",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 254826845655200,
@@ -10359,13 +11381,14 @@
    ],
    "titel_norm": "neue allianz gegen drohnen mit ki gegen drohnen deutsche telekom erschließt neuen wachstumsmarkt",
    "wort_ok": true,
-   "typ": "Operativ, Produkt, Kennzahlen",
+   "typ": "Tech & Software",
    "kern": true,
    "typ_quelle": "ki",
    "kat": null,
-   "familie": "Operativ, Produkt, Kennzahlen",
-   "typ_stand": 3,
-   "urheber": "wallstreetONLINE"
+   "familie": "Tech & Software",
+   "typ_stand": 4,
+   "urheber": "wallstreetONLINE",
+   "richtung": "positiv"
   },
   {
    "id": 88804133574778,
@@ -10383,10 +11406,13 @@
    "titel_norm": "rwe beginnt bau von dunkelflauten gaskraftwerk",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 65806533708569,
@@ -10404,11 +11430,14 @@
    ],
    "titel_norm": "vonovia leg immobilien aroundtown mehrmonatshoch trotz analystenstreit",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 128,
+   "typ": "52-Wochen-Hoch-Nähe",
+   "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 110625529082665,
@@ -10426,10 +11455,13 @@
    "titel_norm": "aktien im fokus immobilienwerte stark deutsche bank weniger risiko gefragt",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 35322946528770,
@@ -10447,11 +11479,14 @@
    ],
    "titel_norm": "vonovia auf mehrmonatshoch was anleger jetzt beachten müssen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 128,
+   "typ": "52-Wochen-Hoch-Nähe",
+   "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 69592953867348,
@@ -10470,10 +11505,13 @@
    "titel_norm": "rwe will neues gaskraftwerk rasch fertigstellen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 15135756652550,
@@ -10492,11 +11530,14 @@
    ],
    "titel_norm": "allianz vor münchener rück die eine aktie läuft die andere tritt an der hürde auf der stelle",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 260397692226768,
@@ -10515,11 +11556,14 @@
    ],
    "titel_norm": "rwe oder e on rwe läuft davon e on bleibt der ruhigere favorit",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 280153404559027,
@@ -10538,11 +11582,14 @@
    ],
    "titel_norm": "siemens hängt abb ab ki allianz und analysten geben rückenwind",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 269459858062983,
@@ -10560,11 +11607,14 @@
    ],
    "titel_norm": "symrise gegen fuchs gegen wacker neuson das chemie aktien duell symrise liegt vorn fuchs folgt wacker neuson hängt zurück",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 194274032846862,
@@ -10582,11 +11632,14 @@
    ],
    "titel_norm": "leg immobilien hängt vonovia ab besserer kurslauf weniger jahresverlust",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 243952357539053,
@@ -10606,8 +11659,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "EQS Group (EN)"
+   "typ_quelle": "ki",
+   "urheber": "EQS Group (EN)",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 263406281604873,
@@ -10626,10 +11682,13 @@
    "titel_norm": "rwe startet in weisweiler den bau eines kraftwerks für dunkelflauten",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 229422627890245,
@@ -10647,10 +11706,13 @@
    "titel_norm": "aktien im fokus bitcoin kursrutsch belastet banken deutsche börse am dax ende",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "typ": "Makro und externe Schocks",
+   "familie": "Makro und externe Schocks",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": true,
+   "richtung": "negativ",
+   "typ_stand": 4
   },
   {
    "id": 130143229017232,
@@ -10668,11 +11730,14 @@
    ],
    "titel_norm": "vonovia aktie deutsche bank setzt auf erholung barclays bleibt skeptisch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "4investors"
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "urheber": "4investors",
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 214192142238683,
@@ -10691,10 +11756,13 @@
    "titel_norm": "puma appoints former adidas and burnley fc exec as md for uk ireland and nordics",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 73631501078787,
@@ -10711,11 +11779,14 @@
    ],
    "titel_norm": "deutsche börse news bodenbildung für gold",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 201611573119355,
@@ -10732,11 +11803,14 @@
    ],
    "titel_norm": "deutsche börse news die gewinner abseits der wall street",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": false,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 89766369782278,
@@ -10753,11 +11827,14 @@
    ],
    "titel_norm": "deutsche börse news morgen ist trading charity an der deutschen börse frankfurt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "urheber": "dpa-AFX"
+   "kat": 109,
+   "typ": "Corporate Philanthropy/Katastrophenspende",
+   "familie": "ESG und Soziales",
+   "typ_quelle": "ki",
+   "urheber": "dpa-AFX",
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 635914497808,
@@ -10775,11 +11852,14 @@
    ],
    "titel_norm": "merck übernahme treibt dax titel auf neues jahreshoch",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Übernahme oder Fusion",
+   "kat": 10,
+   "typ": "Übernahme — Käufer",
    "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "positiv",
+   "typ_stand": 4
   },
   {
    "id": 172722948493712,
@@ -10797,11 +11877,14 @@
    ],
    "titel_norm": "cylib übernimmt batterierecycling geschäft von basf",
    "wort_ok": true,
-   "kat": null,
-   "typ": "Übernahme oder Fusion",
-   "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "urheber_gesucht": true
+   "kat": 51,
+   "typ": "Divestiture/Sell-off",
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "typ_quelle": "ki",
+   "urheber_gesucht": true,
+   "kern": true,
+   "richtung": "neutral",
+   "typ_stand": 4
   },
   {
    "id": 839253857192,
