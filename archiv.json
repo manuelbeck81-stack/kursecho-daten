@@ -1,6 +1,506 @@
 {
  "faelle": [
   {
+   "firma": "Daimler Truck",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Übernahme — Käufer",
+   "art_genau": "Übernahme — Käufer",
+   "kat": 10,
+   "familie": "Kapitalmaßnahmen und M&A",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Daimler Truck übernimmt Midlands Truck & Van Limited",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394600-daimler-truck-uebernimmt-midlands-truck-van-limited-015.htm",
+   "gemeldet": "2026-12-15T16:51:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Heidelberg Materials",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "News- vs. No-News-Bewegung",
+   "art_genau": "News- vs. No-News-Bewegung",
+   "kat": 42,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "XETRA-SCHLUSS/DAX gibt nach - Heidelberg Materials klar Schlusslicht",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394827-xetra-schluss-dax-gibt-nach-heidelberg-materials-klar-schlusslicht-015.htm",
+   "gemeldet": "2026-12-15T17:21:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Deutsche Telekom",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Produktlaunch",
+   "art_genau": "Produktlaunch",
+   "kat": 31,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Telekom bietet Live-Übersetzung für Anrufe",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-telekom-ag.htm",
+   "gemeldet": "2026-12-15T17:25:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Mercedes-Benz",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Mercedes-AMG GLC 53: Kraftvoll mit echten und unechten Gängen",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "gemeldet": "2026-12-15T17:37:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "BMW",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "art_genau": "Operativ, Produkt, Kennzahlen",
+   "kat": null,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "BMW i3 Touring taucht vorzeitig im Patent auf",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/bmw-ag.htm",
+   "gemeldet": "2026-12-15T17:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Airbus",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "art_genau": "Operativ, Produkt, Kennzahlen",
+   "kat": null,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Der zweite Airbus A350 F ist in der Luft",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
+   "gemeldet": "2026-12-15T17:39:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Volkswagen",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Personal und Governance",
+   "art_genau": "Personal und Governance",
+   "kat": null,
+   "familie": "Personal und Governance",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "IG Metall: VW will über Weiterbetrieb von Werken verhandeln",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70395146-ig-metall-vw-will-ueber-weiterbetrieb-von-werken-verhandeln-016.htm",
+   "gemeldet": "2026-12-15T17:58:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Deutsche Bank",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Deutsche Bank im Höhenflug, Sparkassen und Genobanken fallen zurück - und jetzt wackeln ihre Einlagen",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
+   "gemeldet": "2026-12-15T18:13:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Deutsche Bank",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Banken & Versicherung",
+   "art_genau": "Banken & Versicherung",
+   "kat": null,
+   "familie": "Banken & Versicherung",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Family Offices Keep Borrowing Capacity In Reserve - Deutsche Bank PB Study",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
+   "gemeldet": "2026-12-15T18:14:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Volkswagen",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Auto & Mobilität",
+   "art_genau": "Auto & Mobilität",
+   "kat": null,
+   "familie": "Auto & Mobilität",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Volkswagen Postpones Vote on Audi Plant in Georgia",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm",
+   "gemeldet": "2026-12-15T18:34:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Mercedes-Benz",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Produktlaunch",
+   "art_genau": "Produktlaunch",
+   "kat": 31,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Mercedes C 200 elektrisch: 532 km ab 55.097 Euro",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "gemeldet": "2026-12-15T19:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Rheinmetall",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Rheinmetall meldet sich zurück",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70395709-rheinmetall-meldet-sich-zurueck-665.htm",
+   "gemeldet": "2026-12-15T19:50:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Mercedes-Benz",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Recht, Regulierung, Prozesse",
+   "art_genau": "Recht, Regulierung, Prozesse",
+   "kat": null,
+   "familie": "Recht, Regulierung, Prozesse",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Autohandel in den USA: Ein letzter Senator kämpft für Mercedes",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "gemeldet": "2026-12-15T20:25:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Volkswagen",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Streik",
+   "art_genau": "Streik",
+   "kat": 34,
+   "familie": "Externe Schocks und Verflechtungen",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "GESAMT-ROUNDUP/VW-Tarifstreit: Werke auf dem Tisch, Warnstreiks in Sicht",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70395994-gesamt-roundup-vw-tarifstreit-werke-auf-dem-tisch-warnstreiks-in-sicht-016.htm",
+   "gemeldet": "2026-12-15T20:58:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "AKTIE IM FOKUS: Huang-Affäre belastet Nvidia weiter - Kurs halbiert seit Oktober",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70396214-aktie-im-fokus-huang-affaere-belastet-nvidia-weiter-kurs-halbiert-seit-oktober-016.htm",
+   "gemeldet": "2026-12-15T21:24:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "art_genau": "Operativ, Produkt, Kennzahlen",
+   "kat": null,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia Stock Faces A New Risk As Customers Take Longer To Pay",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T21:37:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Volkswagen",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Produktrückruf",
+   "art_genau": "Produktrückruf",
+   "kat": 26,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "VW ID. Polo: Acht Autos brauchen einen neuen Akku",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/volkswagen-ag-vz.htm",
+   "gemeldet": "2026-12-15T21:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "BMW",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "art_genau": "Analysten-Upgrade / -Downgrade",
+   "kat": 6,
+   "familie": "Gewinn und Prognose",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Barclays zu BMW: Autobauer hat stärkste Bilanz der Branche",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70396350-barclays-zu-bmw-autobauer-hat-staerkste-bilanz-der-branche-046.htm",
+   "gemeldet": "2026-12-15T21:45:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "News- vs. No-News-Bewegung",
+   "art_genau": "News- vs. No-News-Bewegung",
+   "kat": 42,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia verliert 2,9 Billionen Dollar an Marktwert - Aktie bricht 50 % vom Rekordhoch ein",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T21:46:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Kapitalstruktur und Umstrukturierung",
+   "art_genau": "Kapitalstruktur und Umstrukturierung",
+   "kat": null,
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T21:59:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Produktlaunch",
+   "art_genau": "Produktlaunch",
+   "kat": 31,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T21:59:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Sanktionen / Geo-Exposure",
+   "art_genau": "Sanktionen / Geo-Exposure",
+   "kat": 35,
+   "familie": "Externe Schocks und Verflechtungen",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T22:06:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Apple",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "gemeldet": "2026-12-15T22:35:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Governance, Eigentum, Aktivismus",
+   "art_genau": "Governance, Eigentum, Aktivismus",
+   "kat": null,
+   "familie": "Governance, Eigentum, Aktivismus",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T22:42:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Apple",
+   "wunschtag": "2026-12-16",
+   "datum": "2026-12-16",
+   "typ": "Produkt und operative Störfälle",
+   "art_genau": "Produkt und operative Störfälle",
+   "kat": null,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "gemeldet": "2026-12-15T22:46:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
    "firma": "BMW",
    "wunschtag": "2026-12-15",
    "datum": "2026-12-15",
@@ -375,9 +875,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-14T21:06:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -395,9 +915,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-14T21:06:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -415,9 +955,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
    "gemeldet": "2026-12-14T21:24:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -435,9 +995,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70384526-apple-plans-major-macbook-pro-revamp-with-m7-chips-touchscreen-displays-in-2027-reports-020.htm",
    "gemeldet": "2026-12-14T21:24:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -455,9 +1035,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-14T21:38:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -475,9 +1075,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
    "gemeldet": "2026-12-14T21:38:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -495,9 +1115,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-14T21:58:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -555,9 +1195,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T01:17:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -575,9 +1235,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T01:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -695,9 +1375,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
    "gemeldet": "2026-12-15T08:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -715,9 +1415,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
    "gemeldet": "2026-12-15T08:39:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -995,9 +1715,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
    "gemeldet": "2026-12-15T09:51:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1055,9 +1795,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T10:11:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1095,9 +1855,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T10:23:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1115,9 +1895,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
    "gemeldet": "2026-12-15T10:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1155,9 +1955,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
    "gemeldet": "2026-12-15T10:37:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1295,9 +2115,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T11:09:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1315,9 +2155,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70390331-nvidia-laesst-amazon-und-meta-spaeter-fuer-ki-chips-zahlen-013.htm",
    "gemeldet": "2026-12-15T11:11:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1335,9 +2195,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
    "gemeldet": "2026-12-15T11:15:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1395,9 +2275,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T11:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1475,9 +2375,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
    "gemeldet": "2026-12-15T12:06:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1495,9 +2415,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
    "gemeldet": "2026-12-15T12:21:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1535,9 +2475,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
    "gemeldet": "2026-12-15T12:27:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1595,9 +2555,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
    "gemeldet": "2026-12-15T12:38:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1658,6 +2638,626 @@
    "tage": [],
    "pct": [],
    "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "BASF",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "art_genau": "Operativ, Produkt, Kennzahlen",
+   "kat": null,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "BASF erhält Förderung für Elektroboiler am Standort Ludwigshafen",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/basf-se.htm",
+   "gemeldet": "2026-12-15T08:22:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "RWE",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Großauftrag / Vertragsgewinn",
+   "art_genau": "Großauftrag / Vertragsgewinn",
+   "kat": 28,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Telehouse Europe signs 10-year PPA with RWE for London Docklands data center",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/rwe-ag.htm",
+   "gemeldet": "2026-12-15T12:54:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Deutsche Telekom",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Großauftrag / Vertragsgewinn",
+   "art_genau": "Großauftrag / Vertragsgewinn",
+   "kat": 28,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "MagentaTV: Telekom und Disney+ besiegeln neuen Vertrag",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-telekom-ag.htm",
+   "gemeldet": "2026-12-15T13:21:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Mercedes-Benz",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Produktlaunch",
+   "art_genau": "Produktlaunch",
+   "kat": 31,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Elektrischer Mercedes-AMG GLC 53: 500 kW für 87.000 Euro",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "gemeldet": "2026-12-15T13:54:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Deutsche Börse",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "DEUTSCHE BÖRSE - Aktie nicht zu stoppen, Aufwärtstrend intakt",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-boerse-ag.htm",
+   "gemeldet": "2026-12-15T14:05:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Volkswagen",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Auto & Mobilität",
+   "art_genau": "Auto & Mobilität",
+   "kat": null,
+   "familie": "Auto & Mobilität",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "VW-Werk Zwickau: Minister fordert rasch Klarheit",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70392856-vw-werk-zwickau-minister-fordert-rasch-klarheit-016.htm",
+   "gemeldet": "2026-12-15T14:12:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Mercedes-Benz",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Tech & Software",
+   "art_genau": "Tech & Software",
+   "kat": null,
+   "familie": "Tech & Software",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Touchflächen und Fahrzeugsicherheit: Mercedes-Patent zeigt verborgene Displays mit 3D-Effekt",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "gemeldet": "2026-12-15T14:37:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "DHL Group",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Produkt und operative Störfälle",
+   "art_genau": "Produkt und operative Störfälle",
+   "kat": null,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Deutsche Post veröffentlicht limitierte Briefmarken mit Lucky Luke",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/dhl-ag.htm",
+   "gemeldet": "2026-12-15T14:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Continental",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "52-Wochen-Hoch-Nähe",
+   "art_genau": "52-Wochen-Hoch-Nähe",
+   "kat": 128,
+   "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Continental-Aktie auf 5-Jahres-Hoch: Conti ist Analysten-Favorit für 2027",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393286-continental-aktie-auf-5-jahres-hoch-conti-ist-analysten-favorit-fuer-2027-503.htm",
+   "gemeldet": "2026-12-15T14:46:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Rheinmetall",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "art_genau": "Analysten-Upgrade / -Downgrade",
+   "kat": 6,
+   "familie": "Gewinn und Prognose",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Rheinmetall-Aktie: Morgan Stanley bleibt optimistisch",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393288-rheinmetall-aktie-morgan-stanley-bleibt-optimistisch-503.htm",
+   "gemeldet": "2026-12-15T14:46:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Deutsche Telekom",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Personal und Governance",
+   "art_genau": "Personal und Governance",
+   "kat": null,
+   "familie": "Personal und Governance",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Die Telekom verteilt die Aufgaben im deutschen Vertrieb neu",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-telekom-ag.htm",
+   "gemeldet": "2026-12-15T15:03:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Mercedes-Benz",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "art_genau": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Coca-Cola und Mercedes-Benz starten gemeinsamen Weihnachtsspot",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
+   "gemeldet": "2026-12-15T15:07:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Merck",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Divestiture/Sell-off",
+   "art_genau": "Divestiture/Sell-off",
+   "kat": 51,
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Merck KGaA sharpens life sciences strategy as $11B buyout, CDMO divestment cross paths",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/merck-kgaa.htm",
+   "gemeldet": "2026-12-15T15:10:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "BMW",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Tech & Software",
+   "art_genau": "Tech & Software",
+   "kat": null,
+   "familie": "Tech & Software",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "BMW: Freihändig fahren in 21 Ländern dank HERE-Technologie",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/bmw-ag.htm",
+   "gemeldet": "2026-12-15T15:21:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Heidelberg Materials",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Management-Guidance",
+   "art_genau": "Management-Guidance",
+   "kat": 5,
+   "familie": "Gewinn und Prognose",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "AKTIEN IM FOKUS: Heidelberg Materials schwach - 'Vorsichtiger Pre-Close-Call'",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393840-aktien-im-fokus-heidelberg-materials-schwach-vorsichtiger-pre-close-call-016.htm",
+   "gemeldet": "2026-12-15T15:27:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Bayer",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "art_genau": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Bayer: Rivale scheitert - doch der Kursschub verpufft",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/bayer-ag.htm",
+   "gemeldet": "2026-12-15T15:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Henkel",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Produktlaunch",
+   "art_genau": "Produktlaunch",
+   "kat": 31,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Henkel: All free clear Declares 'Clear' Its 2027 Color of the Year As the Laundry Brand Launches Its Cleanest Formula Ever",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393897-henkel-all-free-clear-declares-clear-its-2027-color-of-the-year-as-the-laundry-brand-launches-its-cleanest-formula-ever-200.htm",
+   "gemeldet": "2026-12-15T15:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Siemens Energy",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "art_genau": "Analysten-Upgrade / -Downgrade",
+   "kat": 6,
+   "familie": "Gewinn und Prognose",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Siemens Energy: Barclays skeptisch - was jetzt wichtig ist",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/siemens-energy-ag.htm",
+   "gemeldet": "2026-12-15T15:38:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Infineon",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Personal und Governance",
+   "art_genau": "Personal und Governance",
+   "kat": null,
+   "familie": "Personal und Governance",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Bei Infineon Österreich geht es nach Jobabbau wieder steil bergauf",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/infineon-technologies-ag.htm",
+   "gemeldet": "2026-12-15T16:09:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
+   "firma": "Apple",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Firmenspezifische Tonalität",
+   "art_genau": "Firmenspezifische Tonalität",
+   "kat": 41,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Apple iPad Mini 8 im Test: Das Kleine kann eine ganze Menge",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "gemeldet": "2026-12-15T16:29:00+00:00",
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
+   "fertig": false
+  },
+  {
+   "firma": "Apple",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Cyberangriff / Datenleck",
+   "art_genau": "Cyberangriff / Datenleck",
+   "kat": 30,
+   "familie": "Produkt und operative Störfälle",
+   "richtung": "negativ",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "hotd0g: Öffentlicher iPhone-Exploit, Apple-Patch fehlt",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "gemeldet": "2026-12-15T17:43:00+00:00",
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
+   "fertig": false
+  },
+  {
+   "firma": "Tesla",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Auto & Mobilität",
+   "art_genau": "Auto & Mobilität",
+   "kat": null,
+   "familie": "Auto & Mobilität",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Tesla Quietly Removes China From FSD Subscription List as Europe Gives Musk A Major Win",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "gemeldet": "2026-12-15T17:54:00+00:00",
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
+   "fertig": false
+  },
+  {
+   "firma": "Tesla",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "art_genau": "Medien, Sentiment und Aufmerksamkeit",
+   "kat": null,
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Tesla Tops Consumer Reports Brand Loyalty Rankings: Musk Says Company 'Makes Great Cars'",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "gemeldet": "2026-12-15T18:18:00+00:00",
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    17.15,
+    13.26,
+    1.53,
+    0.59,
+    -3.74,
+    -4.05,
+    -3.7,
+    0.0,
+    1.0
+   ],
+   "ev": 8,
+   "fertig": false
+  },
+  {
+   "firma": "Apple",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Tech & Software",
+   "art_genau": "Tech & Software",
+   "kat": null,
+   "familie": "Tech & Software",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "gemeldet": "2026-12-15T18:23:00+00:00",
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    4.26,
+    3.97,
+    5.05,
+    6.43,
+    5.89,
+    2.63,
+    1.8,
+    0.0,
+    -1.5
+   ],
+   "ev": 8,
+   "fertig": false
+  },
+  {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-15",
+   "datum": "2026-12-15",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "art_genau": "Operativ, Produkt, Kennzahlen",
+   "kat": null,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "richtung": "neutral",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia Shield TV: Handfestere Hinweise auf ein neues Modell",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-15T20:13:00+00:00",
+   "tage": [
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    21.8,
+    12.29,
+    5.86,
+    5.05,
+    7.44,
+    1.58,
+    3.16,
+    0.0,
+    -3.56
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -1764,7 +3364,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -1775,7 +3376,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -1804,7 +3406,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -1815,7 +3418,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -1844,7 +3448,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -1855,7 +3460,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -1884,7 +3490,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -1895,7 +3502,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -1924,7 +3532,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -1935,7 +3544,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -1964,7 +3574,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -1975,7 +3586,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -2004,7 +3616,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -2015,7 +3628,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -2044,7 +3658,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -2055,7 +3670,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -2164,7 +3780,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -2175,7 +3792,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -2204,7 +3822,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -2215,7 +3834,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -2244,7 +3864,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -2255,7 +3876,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -2364,7 +3986,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -2375,7 +3998,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -2404,7 +4028,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -2415,7 +4040,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -2684,7 +4310,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -2695,7 +4322,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -2724,7 +4352,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -2735,7 +4364,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -2764,7 +4394,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -2775,7 +4406,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -2804,7 +4436,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -2815,7 +4448,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -2924,7 +4558,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -2935,7 +4570,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -2964,7 +4600,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -2975,7 +4612,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -3004,7 +4642,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -3015,7 +4654,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -3084,7 +4724,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -3095,7 +4736,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -3124,7 +4766,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -3135,7 +4778,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -3164,7 +4808,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -3175,7 +4820,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -3564,7 +5210,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -3575,7 +5222,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -3644,7 +5292,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -3655,7 +5304,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -3684,7 +5334,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -3695,7 +5346,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -3764,7 +5416,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -3775,7 +5428,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -3804,7 +5458,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -3815,7 +5470,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -4364,7 +6020,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4375,7 +6032,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4404,7 +6062,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4415,7 +6074,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4444,7 +6104,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -4455,7 +6116,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -4524,7 +6186,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4535,7 +6198,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4604,7 +6268,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -4615,7 +6280,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -4644,7 +6310,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -4655,7 +6322,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -4684,7 +6352,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -4695,7 +6364,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -4724,7 +6394,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4735,7 +6406,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4844,7 +6516,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4855,7 +6528,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4884,7 +6558,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4895,7 +6570,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4924,7 +6600,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4935,7 +6612,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -4964,7 +6642,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -4975,7 +6654,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -6324,7 +8004,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -6335,7 +8016,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -6364,7 +8046,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -6375,7 +8058,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -6404,7 +8088,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -6415,7 +8100,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -6444,7 +8130,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -6455,7 +8142,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -6484,7 +8172,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.97,
@@ -6495,7 +8184,8 @@
     4.15,
     -1.54,
     0.0,
-    -3.07
+    -3.07,
+    -6.52
    ],
    "ev": 8,
    "fertig": false
@@ -6524,7 +8214,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -6535,7 +8226,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -6564,7 +8256,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     21.6,
@@ -6575,7 +8268,8 @@
     -0.04,
     -0.37,
     0.0,
-    3.84
+    3.84,
+    4.87
    ],
    "ev": 8,
    "fertig": false
@@ -6604,7 +8298,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.63,
@@ -6615,7 +8310,8 @@
     4.02,
     0.82,
     0.0,
-    -1.77
+    -1.77,
+    -3.24
    ],
    "ev": 8,
    "fertig": false
@@ -6635,9 +8331,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
    "gemeldet": "2026-12-14T06:50:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.02,
+    1.4,
+    2.07,
+    2.17,
+    0.61,
+    0.25,
+    -1.65,
+    0.0,
+    1.81
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6655,9 +8371,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
    "gemeldet": "2026-12-14T06:54:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.02,
+    1.4,
+    2.07,
+    2.17,
+    0.61,
+    0.25,
+    -1.65,
+    0.0,
+    1.81
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6675,9 +8411,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70376053-beiersdorf-turnaround-an-der-trendlinie-reicht-das-fuer-die-bullen-498.htm",
    "gemeldet": "2026-12-14T07:18:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    2.18,
+    1.95,
+    2.83,
+    3.6,
+    1.83,
+    0.55,
+    -0.93,
+    0.0,
+    1.33
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6695,9 +8451,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70376055-siemens-energy-moeglicher-doppelboden-macht-hoffnung-doch-diese-huerde-muesste-fallen-498.htm",
    "gemeldet": "2026-12-14T07:18:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.55,
+    8.42,
+    5.71,
+    2.91,
+    2.81,
+    4.62,
+    1.89,
+    0.0,
+    1.46
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6715,9 +8491,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/dhl-ag.htm",
    "gemeldet": "2026-12-14T07:19:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    2.69,
+    2.55,
+    3.0,
+    3.62,
+    4.0,
+    4.79,
+    2.72,
+    0.0,
+    -1.62
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6735,9 +8531,31 @@
    "quelle": "Bundeskartellamt",
    "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/AktuelleMeldungen/2026/12_14_2026_Apple_Beschwerdestelle.html",
    "gemeldet": "2026-12-14T07:27:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12.",
+    "15.12."
+   ],
+   "pct": [
+    3.63,
+    2.42,
+    2.13,
+    3.19,
+    4.55,
+    4.02,
+    0.82,
+    0.0,
+    -1.77,
+    -3.24
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6755,9 +8573,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/allianz-se.htm",
    "gemeldet": "2026-12-14T08:02:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.01,
+    2.72,
+    3.45,
+    4.36,
+    4.01,
+    4.49,
+    2.32,
+    0.0,
+    0.31
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6775,9 +8613,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/infineon-technologies-ag.htm",
    "gemeldet": "2026-12-14T08:02:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    0.69,
+    5.38,
+    3.56,
+    -0.04,
+    0.77,
+    1.78,
+    0.4,
+    0.0,
+    -1.14
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6795,9 +8653,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/rheinmetall-ag.htm",
    "gemeldet": "2026-12-14T08:02:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    -5.17,
+    -5.62,
+    -1.33,
+    -4.06,
+    -4.93,
+    -2.64,
+    0.37,
+    0.0,
+    -1.18
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6815,9 +8693,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/sap-se.htm",
    "gemeldet": "2026-12-14T08:02:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    3.25,
+    1.58,
+    4.34,
+    3.33,
+    4.27,
+    5.52,
+    1.9,
+    0.0,
+    0.49
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6835,9 +8733,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70376785-rheinmetall-aktie-steht-endlich-die-erholungsrallye-bevor-424.htm",
    "gemeldet": "2026-12-14T08:15:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    -5.17,
+    -5.62,
+    -1.33,
+    -4.06,
+    -4.93,
+    -2.64,
+    0.37,
+    0.0,
+    -1.18
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6855,9 +8773,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
    "gemeldet": "2026-12-14T08:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    6.38,
+    3.77,
+    1.98,
+    2.61,
+    2.74,
+    4.33,
+    2.52,
+    0.0,
+    -0.1
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6875,9 +8813,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/rheinmetall-ag.htm",
    "gemeldet": "2026-12-14T08:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    -5.17,
+    -5.62,
+    -1.33,
+    -4.06,
+    -4.93,
+    -2.64,
+    0.37,
+    0.0,
+    -1.18
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6895,9 +8853,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/siemens-ag.htm",
    "gemeldet": "2026-12-14T08:30:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    0.33,
+    3.52,
+    2.96,
+    1.9,
+    1.86,
+    2.67,
+    2.19,
+    0.0,
+    -0.06
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6915,9 +8893,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70377269-roundup-fmc-weist-behauptungen-aus-viceroy-bericht-zurueck-aktie-gewinnt-etwas-016.htm",
    "gemeldet": "2026-12-14T08:36:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    -0.32,
+    -0.21,
+    1.93,
+    2.54,
+    1.87,
+    1.02,
+    -0.32,
+    0.0,
+    0.48
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6935,9 +8933,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70377295-aus-siemens-energy-wird-omterra-neuer-name-neue-investmentchance-503.htm",
    "gemeldet": "2026-12-14T08:46:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.55,
+    8.42,
+    5.71,
+    2.91,
+    2.81,
+    4.62,
+    1.89,
+    0.0,
+    1.46
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6955,9 +8973,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
    "gemeldet": "2026-12-14T09:10:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    6.38,
+    3.77,
+    1.98,
+    2.61,
+    2.74,
+    4.33,
+    2.52,
+    0.0,
+    -0.1
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6975,9 +9013,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70377830-aktie-im-fokus-continental-naehern-sich-jahreshoch-jefferies-favorit-fuer-2027-016.htm",
    "gemeldet": "2026-12-14T09:22:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    -4.74,
+    -2.05,
+    -1.78,
+    -1.7,
+    -0.64,
+    1.09,
+    -0.93,
+    0.0,
+    1.33
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -6995,9 +9053,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/commerzbank-ag.htm",
    "gemeldet": "2026-12-14T09:26:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.03,
+    2.46,
+    0.45,
+    -1.12,
+    -1.31,
+    0.29,
+    1.18,
+    0.0,
+    2.52
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7015,9 +9093,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
    "gemeldet": "2026-12-14T09:26:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    6.38,
+    3.77,
+    1.98,
+    2.61,
+    2.74,
+    4.33,
+    2.52,
+    0.0,
+    -0.1
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7035,9 +9133,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
    "gemeldet": "2026-12-14T09:45:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    0.0,
+    0.12,
+    -0.86,
+    -2.04,
+    -2.87,
+    -0.44,
+    -0.72,
+    0.0,
+    -1.04
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7055,9 +9173,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70378216-mercedes-benz-beschliesst-sein-zukunftspaket-bei-dem-auch-die-vorstaende-den-guertel-enger-schnallen-muessen-665.htm",
    "gemeldet": "2026-12-14T09:50:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.02,
+    1.4,
+    2.07,
+    2.17,
+    0.61,
+    0.25,
+    -1.65,
+    0.0,
+    1.81
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7075,9 +9213,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm",
    "gemeldet": "2026-12-14T10:05:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    6.38,
+    3.77,
+    1.98,
+    2.61,
+    2.74,
+    4.33,
+    2.52,
+    0.0,
+    -0.1
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7095,9 +9253,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70378533-deutsche-boerse-news-unruhe-statt-besinnlichkeit-ausblick-016.htm",
    "gemeldet": "2026-12-14T10:18:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.31,
+    0.65,
+    3.21,
+    3.18,
+    3.18,
+    4.47,
+    2.85,
+    0.0,
+    1.04
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7115,9 +9293,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
    "gemeldet": "2026-12-14T10:51:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    0.0,
+    0.12,
+    -0.86,
+    -2.04,
+    -2.87,
+    -0.44,
+    -0.72,
+    0.0,
+    -1.04
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7135,9 +9333,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/allianz-se.htm",
    "gemeldet": "2026-12-14T10:51:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.01,
+    2.72,
+    3.45,
+    4.36,
+    4.01,
+    4.49,
+    2.32,
+    0.0,
+    0.31
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7155,9 +9373,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/henkel-ag-co-kgaa.htm",
    "gemeldet": "2026-12-14T11:22:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    1.98,
+    1.82,
+    1.48,
+    1.18,
+    1.5,
+    1.09,
+    -0.07,
+    0.0,
+    0.09
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7175,9 +9413,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/siemens-ag.htm",
    "gemeldet": "2026-12-14T11:43:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    0.33,
+    3.52,
+    2.96,
+    1.9,
+    1.86,
+    2.67,
+    2.19,
+    0.0,
+    -0.06
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7195,9 +9453,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/sap-se.htm",
    "gemeldet": "2026-12-14T11:55:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    3.25,
+    1.58,
+    4.34,
+    3.33,
+    4.27,
+    5.52,
+    1.9,
+    0.0,
+    0.49
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7215,9 +9493,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70379738-eqs-dd-rwe-ag-ute-gerbaulet-kauf-022.htm",
    "gemeldet": "2026-12-14T12:03:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    3.53,
+    4.32,
+    4.46,
+    3.08,
+    2.81,
+    2.16,
+    2.6,
+    0.0,
+    0.75
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7235,9 +9533,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/mercedes-benz-group-ag.htm",
    "gemeldet": "2026-12-14T12:15:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.02,
+    1.4,
+    2.07,
+    2.17,
+    0.61,
+    0.25,
+    -1.65,
+    0.0,
+    1.81
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7255,9 +9573,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/bmw-ag.htm",
    "gemeldet": "2026-12-14T12:21:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    0.7,
+    -1.53,
+    0.0,
+    0.42,
+    -0.98,
+    -0.84,
+    -2.75,
+    0.0,
+    2.68
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7275,9 +9613,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/sap-se.htm",
    "gemeldet": "2026-12-14T12:43:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    3.25,
+    1.58,
+    4.34,
+    3.33,
+    4.27,
+    5.52,
+    1.9,
+    0.0,
+    0.49
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7295,9 +9653,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/sap-se.htm",
    "gemeldet": "2026-12-14T13:10:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    3.25,
+    1.58,
+    4.34,
+    3.33,
+    4.27,
+    5.52,
+    1.9,
+    0.0,
+    0.49
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7315,9 +9693,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70380783-pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-erwerb-eigener-aktien-12-zwischenm-015.htm",
    "gemeldet": "2026-12-14T13:21:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.55,
+    8.42,
+    5.71,
+    2.91,
+    2.81,
+    4.62,
+    1.89,
+    0.0,
+    1.46
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7335,9 +9733,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/bayer-ag.htm",
    "gemeldet": "2026-12-14T13:25:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    2.29,
+    2.29,
+    3.52,
+    2.74,
+    1.76,
+    2.89,
+    0.94,
+    0.0,
+    4.84
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7355,9 +9773,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/dhl-ag.htm",
    "gemeldet": "2026-12-14T13:34:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    2.69,
+    2.55,
+    3.0,
+    3.62,
+    4.0,
+    4.79,
+    2.72,
+    0.0,
+    -1.62
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7375,9 +9813,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70381258-eqs-dd-zalando-se-dr-astrid-arndt-erwerb-von-3857-aktien-durch-ausuebung-von-virtuellen-performance-shares-aus-dem-zalando-ownership-plan-2021-022.htm",
    "gemeldet": "2026-12-14T14:03:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    2.73,
+    2.13,
+    0.39,
+    1.28,
+    1.56,
+    1.52,
+    -0.32,
+    0.0,
+    -2.23
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7395,9 +9853,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70381260-eqs-dd-zalando-se-dr-astrid-arndt-verkauf-von-2108-aktien-im-rahmen-der-abwicklung-der-ausuebung-von-virtuellen-performance-shares-aus-dem-zalando-022.htm",
    "gemeldet": "2026-12-14T14:03:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    2.73,
+    2.13,
+    0.39,
+    1.28,
+    1.56,
+    1.52,
+    -0.32,
+    0.0,
+    -2.23
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7415,9 +9893,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/allianz-se.htm",
    "gemeldet": "2026-12-14T14:10:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    4.01,
+    2.72,
+    3.45,
+    4.36,
+    4.01,
+    4.49,
+    2.32,
+    0.0,
+    0.31
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -7435,9 +9933,29 @@
    "quelle": "Finanznachrichten",
    "url": "https://www.finanznachrichten.de/nachrichten-aktien/merck-kgaa.htm",
    "gemeldet": "2026-12-14T14:10:00+00:00",
-   "tage": [],
-   "pct": [],
-   "ev": 0,
+   "tage": [
+    "02.12.",
+    "03.12.",
+    "04.12.",
+    "07.12.",
+    "08.12.",
+    "09.12.",
+    "10.12.",
+    "11.12.",
+    "14.12."
+   ],
+   "pct": [
+    1.46,
+    2.44,
+    3.48,
+    3.19,
+    2.99,
+    2.25,
+    0.52,
+    0.0,
+    -1.4
+   ],
+   "ev": 8,
    "fertig": false
   },
   {
@@ -8137,7 +10655,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -8149,7 +10668,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -8263,7 +10783,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -8275,7 +10796,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -8305,7 +10827,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -8317,7 +10840,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -8347,7 +10871,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -8359,7 +10884,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -8431,7 +10957,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -8443,7 +10970,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -8515,7 +11043,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -8527,7 +11056,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -8599,7 +11129,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -8611,7 +11142,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -8641,7 +11173,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -8653,7 +11186,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -8725,7 +11259,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -8737,7 +11272,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -8767,7 +11303,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -8779,7 +11316,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -8851,7 +11389,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -8863,7 +11402,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -9691,7 +12231,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -9703,7 +12244,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -9817,7 +12359,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -9829,7 +12372,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -9859,7 +12403,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -9871,7 +12416,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -10069,7 +12615,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -10081,7 +12628,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -10111,7 +12659,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -10123,7 +12672,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -10573,7 +13123,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -10585,7 +13136,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -10741,7 +13293,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -10753,7 +13306,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -10783,7 +13337,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -10795,7 +13350,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -10825,7 +13381,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -10837,7 +13394,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -10867,7 +13425,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -10879,7 +13438,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -11791,7 +14351,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.86,
@@ -11803,7 +14364,8 @@
     3.17,
     0.0,
     -0.81,
-    -2.57
+    -2.57,
+    -4.03
    ],
    "ev": 8,
    "fertig": false
@@ -11833,7 +14395,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     22.02,
@@ -11845,7 +14408,8 @@
     0.33,
     0.0,
     0.37,
-    4.23
+    4.23,
+    5.26
    ],
    "ev": 8,
    "fertig": false
@@ -11875,7 +14439,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     24.77,
@@ -11887,7 +14452,8 @@
     5.77,
     0.0,
     1.56,
-    -1.55
+    -1.55,
+    -5.06
    ],
    "ev": 8,
    "fertig": false
@@ -12358,7 +14924,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -12371,7 +14938,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -12402,7 +14970,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -12415,7 +14984,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -12490,7 +15060,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -12503,7 +15074,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -12534,7 +15106,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -12547,7 +15120,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -12622,7 +15196,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -12635,7 +15210,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -12666,7 +15242,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -12679,7 +15256,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -12710,7 +15288,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -12723,7 +15302,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -12886,7 +15466,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -12899,7 +15480,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -13062,7 +15644,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -13075,7 +15658,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -13150,7 +15734,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -13163,7 +15748,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -13194,7 +15780,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -13207,7 +15794,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -13370,7 +15958,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -13383,7 +15972,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -14382,7 +16972,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -14395,7 +16986,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -14866,7 +17458,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -14879,7 +17472,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -14910,7 +17504,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -14923,7 +17518,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -14954,7 +17550,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     18.54,
@@ -14967,7 +17564,8 @@
     0.0,
     -0.33,
     0.04,
-    3.88
+    3.88,
+    4.92
    ],
    "ev": 8,
    "fertig": false
@@ -14998,7 +17596,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -15011,7 +17610,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -15042,7 +17642,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -15055,7 +17656,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -15086,7 +17688,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -15099,7 +17702,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -15130,7 +17734,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -15143,7 +17748,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -15174,7 +17780,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.85,
@@ -15187,7 +17794,8 @@
     0.0,
     -5.46,
     -3.98,
-    -6.93
+    -6.93,
+    -10.24
    ],
    "ev": 8,
    "fertig": false
@@ -15614,7 +18222,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     0.49,
@@ -15627,7 +18236,8 @@
     0.0,
     -3.08,
     -3.87,
-    -5.56
+    -5.56,
+    -6.98
    ],
    "ev": 8,
    "fertig": false
@@ -17285,7 +19895,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -17299,7 +19910,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -17331,7 +19943,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -17345,7 +19958,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -17377,7 +19991,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -17391,7 +20006,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -17561,7 +20177,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -17575,7 +20192,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -17791,7 +20409,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -17805,7 +20424,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -17837,7 +20457,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -17851,7 +20472,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -18159,7 +20781,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -18173,7 +20796,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -18251,7 +20875,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -18265,7 +20890,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -18297,7 +20923,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -18311,7 +20938,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -18619,7 +21247,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -18633,7 +21262,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -18665,7 +21295,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -18679,7 +21310,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -18757,7 +21389,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -18771,7 +21404,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -18803,7 +21437,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -18817,7 +21452,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -18849,7 +21485,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -18863,7 +21500,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -19033,7 +21671,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -19047,7 +21686,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -19263,7 +21903,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -19277,7 +21918,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -19355,7 +21997,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -19369,7 +22012,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -19447,7 +22091,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -19461,7 +22106,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -19539,7 +22185,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -19553,7 +22200,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -19769,7 +22417,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -19783,7 +22432,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -19861,7 +22511,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -19875,7 +22526,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -20597,7 +23249,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -20611,7 +23264,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -20965,7 +23619,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -20979,7 +23634,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -21103,7 +23759,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -21117,7 +23774,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -21195,7 +23853,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -21209,7 +23868,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -21241,7 +23901,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     15.89,
@@ -21255,7 +23916,8 @@
     2.28,
     -3.3,
     -1.79,
-    -4.81
+    -4.81,
+    -8.19
    ],
    "ev": 8,
    "fertig": false
@@ -21333,7 +23995,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.68,
@@ -21347,7 +24010,8 @@
     -4.3,
     -4.61,
     -4.26,
-    -0.58
+    -0.58,
+    0.41
    ],
    "ev": 8,
    "fertig": false
@@ -21379,7 +24043,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.27,
@@ -21393,7 +24058,8 @@
     -0.5,
     -3.56,
     -4.35,
-    -6.04
+    -6.04,
+    -7.45
    ],
    "ev": 8,
    "fertig": false
@@ -22426,7 +25092,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -22441,7 +25108,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -22474,7 +25142,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -22489,7 +25158,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -22570,7 +25240,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -22585,7 +25256,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -22618,7 +25290,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -22633,7 +25306,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -22666,7 +25340,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -22681,7 +25356,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -22714,7 +25390,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -22729,7 +25406,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -22762,7 +25440,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -22777,7 +25456,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -22810,7 +25490,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -22825,7 +25506,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -22858,7 +25540,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -22873,7 +25556,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -22906,7 +25590,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -22921,7 +25606,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -23002,7 +25688,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23017,7 +25704,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23050,7 +25738,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -23065,7 +25754,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -23098,7 +25788,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23113,7 +25804,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23146,7 +25838,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23161,7 +25854,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23194,7 +25888,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -23209,7 +25904,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -23242,7 +25938,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -23257,7 +25954,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -23290,7 +25988,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23305,7 +26004,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23338,7 +26038,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23353,7 +26054,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23386,7 +26088,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23401,7 +26104,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23434,7 +26138,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -23449,7 +26154,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -23530,7 +26236,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -23545,7 +26252,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -23674,7 +26382,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -23689,7 +26398,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -23866,7 +26576,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -23881,7 +26592,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -23962,7 +26674,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -23977,7 +26690,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -24346,7 +27060,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -24361,7 +27076,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -24538,7 +27254,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -24553,7 +27270,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -24826,7 +27544,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -24841,7 +27560,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -24970,7 +27690,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -24985,7 +27706,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -25114,7 +27836,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -25129,7 +27852,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -25354,7 +28078,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -25369,7 +28094,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -26170,7 +28896,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -26185,7 +28912,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -26746,7 +29474,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -26761,7 +29490,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -26794,7 +29524,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -26809,7 +29540,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -26842,7 +29574,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -26857,7 +29590,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -26938,7 +29672,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -26953,7 +29688,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -26986,7 +29722,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     1.75,
@@ -27001,7 +29738,8 @@
     0.8,
     -2.3,
     -3.09,
-    -4.8
+    -4.8,
+    -6.23
    ],
    "ev": 8,
    "fertig": false
@@ -27034,7 +29772,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     14.08,
@@ -27049,7 +29788,8 @@
     1.49,
     -4.05,
     -2.55,
-    -5.54
+    -5.54,
+    -8.9
    ],
    "ev": 8,
    "fertig": false
@@ -27082,7 +29822,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -27097,7 +29838,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -27130,7 +29872,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     3.27,
@@ -27145,7 +29888,8 @@
     -5.19,
     -5.5,
     -5.15,
-    -1.51
+    -1.51,
+    -0.53
    ],
    "ev": 8,
    "fertig": false
@@ -27276,7 +30020,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -27292,7 +30037,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false,
@@ -27325,7 +30071,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -27341,7 +30088,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false,
@@ -27426,7 +30174,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -27442,7 +30191,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false,
@@ -27476,7 +30226,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -27492,7 +30243,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false
@@ -27575,7 +30327,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.37,
@@ -27591,7 +30344,8 @@
     1.85,
     -1.28,
     -2.09,
-    -3.82
+    -3.82,
+    -5.26
    ],
    "ev": 8,
    "fertig": false,
@@ -27625,7 +30379,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -27641,7 +30396,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false,
@@ -28024,7 +30780,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -28040,7 +30797,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false
@@ -28974,7 +31732,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.37,
@@ -28990,7 +31749,8 @@
     1.85,
     -1.28,
     -2.09,
-    -3.82
+    -3.82,
+    -5.26
    ],
    "ev": 8,
    "fertig": false
@@ -29374,7 +32134,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.37,
@@ -29390,7 +32151,8 @@
     1.85,
     -1.28,
     -2.09,
-    -3.82
+    -3.82,
+    -5.26
    ],
    "ev": 8,
    "fertig": false
@@ -29524,7 +32286,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.37,
@@ -29540,7 +32303,8 @@
     1.85,
     -1.28,
     -2.09,
-    -3.82
+    -3.82,
+    -5.26
    ],
    "ev": 8,
    "fertig": false
@@ -29574,7 +32338,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -29590,7 +32355,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -29624,7 +32390,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.37,
@@ -29640,7 +32407,8 @@
     1.85,
     -1.28,
     -2.09,
-    -3.82
+    -3.82,
+    -5.26
    ],
    "ev": 8,
    "fertig": false
@@ -29674,7 +32442,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -29690,7 +32459,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -29724,7 +32494,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -29740,7 +32511,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -29774,7 +32546,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -29790,7 +32563,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -29824,7 +32598,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -29840,7 +32615,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -29874,7 +32650,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -29890,7 +32667,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false
@@ -29924,7 +32702,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     2.37,
@@ -29940,7 +32719,8 @@
     1.85,
     -1.28,
     -2.09,
-    -3.82
+    -3.82,
+    -5.26
    ],
    "ev": 8,
    "fertig": false
@@ -29974,7 +32754,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -29990,7 +32771,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -30024,7 +32806,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -30040,7 +32823,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false
@@ -30074,7 +32858,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -6.32,
@@ -30090,7 +32875,8 @@
     -15.01,
     -15.29,
     -14.97,
-    -11.71
+    -11.71,
+    -10.83
    ],
    "ev": 8,
    "fertig": false
@@ -31573,7 +34359,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     11.94,
@@ -31589,7 +34376,8 @@
     -4.32,
     -9.54,
     -8.13,
-    -10.94
+    -10.94,
+    -14.11
    ],
    "ev": 8,
    "fertig": false,
@@ -34021,7 +36809,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.62,
@@ -34038,7 +36827,8 @@
     -11.79,
     -16.6,
     -15.3,
-    -17.9
+    -17.9,
+    -20.82
    ],
    "ev": 8,
    "fertig": false,
@@ -34126,7 +36916,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.62,
@@ -34143,7 +36934,8 @@
     -11.79,
     -16.6,
     -15.3,
-    -17.9
+    -17.9,
+    -20.82
    ],
    "ev": 8,
    "fertig": false,
@@ -34178,7 +36970,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.62,
@@ -34195,7 +36988,8 @@
     -11.79,
     -16.6,
     -15.3,
-    -17.9
+    -17.9,
+    -20.82
    ],
    "ev": 8,
    "fertig": false
@@ -34229,7 +37023,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     9.62,
@@ -34246,7 +37041,8 @@
     -11.79,
     -16.6,
     -15.3,
-    -17.9
+    -17.9,
+    -20.82
    ],
    "ev": 8,
    "fertig": false,
@@ -34698,7 +37494,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -9.25,
@@ -34715,7 +37512,8 @@
     -17.83,
     -18.1,
     -17.8,
-    -14.64
+    -14.64,
+    -13.79
    ],
    "ev": 8,
    "fertig": false
@@ -35528,7 +38326,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -17.26,
@@ -35546,12 +38345,19 @@
     -12.46,
     -17.24,
     -15.94,
-    -18.52
+    -18.52,
+    -21.42
    ],
    "ev": 8,
-   "fertig": false,
+   "fertig": true,
    "kat": null,
-   "familie": "Recht, Regulierung, Prozesse"
+   "familie": "Recht, Regulierung, Prozesse",
+   "car": {
+    "vor": -6.04,
+    "ank": -5.84,
+    "nach": -2.74
+   },
+   "stat": "gezaehlt"
   },
   {
    "firma": "Nvidia",
@@ -35583,7 +38389,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -17.26,
@@ -35601,10 +38408,17 @@
     -12.46,
     -17.24,
     -15.94,
-    -18.52
+    -18.52,
+    -21.42
    ],
    "ev": 8,
-   "fertig": false
+   "fertig": true,
+   "car": {
+    "vor": -6.04,
+    "ank": -5.84,
+    "nach": -2.74
+   },
+   "stat": "gezaehlt"
   },
   {
    "firma": "Nvidia",
@@ -35636,7 +38450,8 @@
     "09.12.",
     "10.12.",
     "11.12.",
-    "14.12."
+    "14.12.",
+    "15.12."
    ],
    "pct": [
     -17.26,
@@ -35654,11 +38469,18 @@
     -12.46,
     -17.24,
     -15.94,
-    -18.52
+    -18.52,
+    -21.42
    ],
    "ev": 8,
-   "fertig": false,
-   "richtung": "negativ"
+   "fertig": true,
+   "richtung": "negativ",
+   "car": {
+    "vor": -6.04,
+    "ank": -5.84,
+    "nach": -2.74
+   },
+   "stat": "gezaehlt"
   },
   {
    "firma": "Merck",
@@ -37701,8 +40523,8 @@
    "stat": "gezaehlt"
   }
  ],
- "kurse_stand": "2026-12-14",
- "stand": "2026-12-15T12:53:35.791795+00:00",
+ "kurse_stand": "2026-12-16",
+ "stand": "2026-12-16T00:35:13.778276+00:00",
  "statistik": {
   "seit": "2026-06-29",
   "fassung": 2,
@@ -38603,6 +41425,22 @@
      "ank": 0.1764,
      "nach": 1.7956
     }
+   },
+   "36": {
+    "name": "Exportkontrollen (Kunde gelistet)",
+    "familie": "Externe Schocks und Verflechtungen",
+    "n": 1,
+    "positiv": 0,
+    "summe": {
+     "vor": -6.04,
+     "ank": -5.84,
+     "nach": -2.74
+    },
+    "qsumme": {
+     "vor": 36.4816,
+     "ank": 34.1056,
+     "nach": 7.5076
+    }
    }
   },
   "familien": {
@@ -38673,33 +41511,33 @@
    "Recht, Regulierung, Prozesse": {
     "name": "Recht, Regulierung, Prozesse",
     "familie": "Recht, Regulierung, Prozesse",
-    "n": 3,
+    "n": 5,
     "positiv": 2,
     "summe": {
-     "vor": -2.48,
-     "ank": 0.95,
-     "nach": 0.18
+     "vor": -14.56,
+     "ank": -10.73,
+     "nach": -5.3
     },
     "qsumme": {
-     "vor": 36.371,
-     "ank": 9.7417,
-     "nach": 5.4182
+     "vor": 109.3342,
+     "ank": 77.9529,
+     "nach": 20.4334
     }
    },
    "Recht, Regulierung, Prozesse|negativ": {
     "name": "Recht, Regulierung, Prozesse",
     "familie": "Recht, Regulierung, Prozesse",
-    "n": 1,
+    "n": 2,
     "positiv": 1,
     "summe": {
-     "vor": 3.23,
-     "ank": 2.24,
-     "nach": 1.83
+     "vor": -2.81,
+     "ank": -3.6,
+     "nach": -0.91
     },
     "qsumme": {
-     "vor": 10.4329,
-     "ank": 5.0176,
-     "nach": 3.3489
+     "vor": 46.9145,
+     "ank": 39.1232,
+     "nach": 10.8565
     }
    },
    "Produkt und operative Störfälle": {
@@ -39153,17 +41991,17 @@
    "Externe Schocks und Verflechtungen": {
     "name": "Externe Schocks und Verflechtungen",
     "familie": "Externe Schocks und Verflechtungen",
-    "n": 1,
+    "n": 2,
     "positiv": 0,
     "summe": {
-     "vor": 1.49,
-     "ank": -1.41,
-     "nach": -3.27
+     "vor": -4.55,
+     "ank": -7.25,
+     "nach": -6.01
     },
     "qsumme": {
-     "vor": 2.2201,
-     "ank": 1.9881,
-     "nach": 10.6929
+     "vor": 38.7017,
+     "ank": 36.0937,
+     "nach": 18.2005
     }
    },
    "Externe Schocks und Verflechtungen|negativ": {
@@ -39318,5 +42156,5 @@
    "faelle": 255
   }
  },
- "kurse_bis": "2026-12-14"
+ "kurse_bis": "2026-12-15"
 }
