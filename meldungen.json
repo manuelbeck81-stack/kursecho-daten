@@ -1,6 +1,156 @@
 {
- "stand": "2026-12-30T20:53:06.123869+00:00",
+ "stand": "2026-12-30T21:59:24.613953+00:00",
  "meldungen": [
+  {
+   "id": 57663108807308,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia stock could pay the price for a 518 billion bet in 2027",
+   "titel": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-30T21:37:00+00:00",
+   "gesehen": "2026-12-30T21:59:24.613953+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Forbes",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia stock could pay the price for a 518 billion bet in 2027",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 239385794244009,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia vs spacex my prediction is that a 10 000 investment in this stock will be worth more by year end 2027",
+   "titel": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-30T21:27:00+00:00",
+   "gesehen": "2026-12-30T21:59:24.613953+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Motley Fool",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia vs spacex my prediction is that a 10 000 investment in this stock will be worth more by year end 2027",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 272273276181327,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#not nvidia not amd this is the ai computing stock i m eyeing in 2027",
+   "titel": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-30T21:27:00+00:00",
+   "gesehen": "2026-12-30T21:59:24.613953+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Motley Fool",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "not nvidia not amd this is the ai computing stock i m eyeing in 2027",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
+  },
+  {
+   "id": 254060291097501,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm#aercap und air europa gründen joint venture zur finanzierung von 17 airbus a350",
+   "titel": "AerCap und Air Europa gründen Joint Venture zur Finanzierung von 17 Airbus A350",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
+   "zeit": "2026-12-30T21:22:00+00:00",
+   "gesehen": "2026-12-30T21:59:24.613953+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Investing.com Deutsch",
+   "pflicht": false,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "aercap und air europa gründen joint venture zur finanzierung von 17 airbus a350",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
+  },
+  {
+   "id": 222687134273181,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm#aercap and air europa form jv to finance 17 airbus a350s",
+   "titel": "AerCap and Air Europa form JV to finance 17 Airbus A350s",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
+   "zeit": "2026-12-30T21:18:00+00:00",
+   "gesehen": "2026-12-30T21:59:24.613953+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "Investing.com",
+   "pflicht": false,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "aercap and air europa form jv to finance 17 airbus a350s",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
+  },
+  {
+   "id": 151525335379202,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm#icelandair bestellt vier weitere airbus a321 xlr",
+   "titel": "Icelandair bestellt vier weitere Airbus A321 XLR",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/airbus-se.htm",
+   "zeit": "2026-12-30T20:39:00+00:00",
+   "gesehen": "2026-12-30T21:59:24.613953+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "aeroTELEGRAPH",
+   "pflicht": false,
+   "firmen": [
+    "Airbus"
+   ],
+   "titel_norm": "icelandair bestellt vier weitere airbus a321 xlr",
+   "wort_ok": true,
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
+  },
   {
    "id": 273532547681614,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/deutsche-bank-ag.htm#gold price will reach 4 500 oz copper will hit 14 500 t as structural demand for bullion and electricity increases in 2027 deutsche bank",
@@ -7449,11 +7599,13 @@
    "titel_norm": "deutsche börse führungskräfte erörtern chain confidence auf link nyc",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 84495491189317,
@@ -7471,11 +7623,13 @@
    ],
    "titel_norm": "airbus concludes first tranche of multi year share buyback programme",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 11,
+   "typ": "Aktienrückkauf",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 138556573087500,
@@ -7494,11 +7648,13 @@
    "titel_norm": "elektro lkw bei dhl stromnetz und ladezeiten bremsen die umstellung",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 118110792718084,
@@ -7517,11 +7673,13 @@
    "titel_norm": "techem setzt auf sap bei ki gestützten energieservices",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 199765868038177,
@@ -7539,11 +7697,13 @@
    ],
    "titel_norm": "rwe re royalties brookfield renewable die heimlichen profiteure der stromwende",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 13604372136612,
@@ -7561,11 +7721,13 @@
    ],
    "titel_norm": "pharma aktien 2027 bayer ist dax sieger eli lilly setzt auf alzheimer",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 274729566000383,
@@ -7583,11 +7745,13 @@
    ],
    "titel_norm": "vonovia chef platzt der kragen first majestic silver mit milliardenübernahme goldbullen geben lahontan gold rückenwind",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 210204361176239,
@@ -7605,11 +7769,13 @@
    ],
    "titel_norm": "deutsche börse greift nach der nächsten größenordnung",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 86049453655812,
@@ -7628,11 +7794,13 @@
    "titel_norm": "dhl forwarder adds dedicated africa europe air freight connection",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Airline & Logistik",
+   "familie": "Airline & Logistik",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 208129844174125,
@@ -7674,11 +7842,13 @@
    "titel_norm": "commerzbank aufsichtsrat geht auf konfrontationskurs zur unicredit",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Governance, Eigentum, Aktivismus",
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 88336445369461,
@@ -7722,8 +7892,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 59287056281742,
@@ -7744,9 +7916,11 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 67309813130217,
@@ -7768,8 +7942,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 253857165685786,
@@ -7790,8 +7966,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 178366329417088,
@@ -7812,8 +7990,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 148587888733938,
@@ -7834,8 +8014,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 6454627435415,
@@ -7854,11 +8036,13 @@
    "titel_norm": "dieses kleine adidas accessoire kann etwas das man ihm kaum ansieht",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 131067844232203,
@@ -7877,11 +8061,13 @@
    "titel_norm": "anruf von 08003301553 ist das wirklich die telekom",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 201526616833029,
@@ -7900,11 +8086,13 @@
    "titel_norm": "allianz gründet syndicate 1891 welche rolle spielt das neue syndikat",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Banken & Versicherung",
+   "familie": "Banken & Versicherung",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 171257035536546,
@@ -7923,11 +8111,13 @@
    "titel_norm": "deutsche telekom rund 900 neue sender doch was bedeutet das für die aktie",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 23998899041436,
@@ -7945,12 +8135,14 @@
    ],
    "titel_norm": "siemens energy jpmorgan setzt auf 250 sind neue höchststände in sicht",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 98931179832848,
@@ -7968,12 +8160,14 @@
    ],
    "titel_norm": "vonovia 7 dividende streit mit der linken wie groß ist das berlin risiko",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 199360238082316,
@@ -7991,12 +8185,14 @@
    ],
    "titel_norm": "allianz gegen münchener rück das versicherer duell allianz liegt bei der kursdynamik vorn",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 62328359042501,
@@ -8014,12 +8210,14 @@
    ],
    "titel_norm": "deutsche post oder ups diese logistik aktie hat jetzt die besseren karten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 148568273695888,
@@ -8037,12 +8235,14 @@
    ],
    "titel_norm": "deutsche telekom aktienrückkauf beendet die rallye läuft bis ans hoch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 11,
+   "typ": "Aktienrückkauf",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 146171890026300,
@@ -8060,12 +8260,14 @@
    ],
    "titel_norm": "deutsche telekom hängt vodafone ab der trend trägt klarer",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 128142751366810,
@@ -8084,12 +8286,14 @@
    ],
    "titel_norm": "rwe oder e on welche versorger aktie ist jetzt die bessere wahl",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 235078763827267,
@@ -8107,12 +8311,14 @@
    ],
    "titel_norm": "hannover rück nach analysten updates diese marke entscheidet jetzt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 6,
+   "typ": "Analysten-Upgrade / -Downgrade",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 159034626944972,
@@ -8131,12 +8337,14 @@
    ],
    "titel_norm": "airbus oder mtu aero engines welche luftfahrt aktie ist jetzt die bessere wahl",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 48126367763647,
@@ -8154,12 +8362,14 @@
    ],
    "titel_norm": "sap hängt salesforce ab der abstand zwischen stabilität und absturz",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 260278625821523,
@@ -8177,12 +8387,14 @@
    ],
    "titel_norm": "siemens oder abb wer im industrie duell jetzt die nase vorn hat",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 63766566656888,
@@ -8200,12 +8412,14 @@
    ],
    "titel_norm": "siemens energy nordex nel diese energie aktie hat jetzt die besten karten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 28357832011310,
@@ -8223,12 +8437,14 @@
    ],
    "titel_norm": "symrise hängt fuchs und wacker neuson ab warum die drei chemie werte auseinanderlaufen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 140656201403393,
@@ -8246,12 +8462,14 @@
    ],
    "titel_norm": "leg immobilien hängt vonovia ab warum der ruhigere kurs zählt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 42,
+   "typ": "News- vs. No-News-Bewegung",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 146138377197089,
@@ -8270,11 +8488,13 @@
    "titel_norm": "bayer to resume scheme giving uk patients early access to cancer drugs",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 54446406845437,
@@ -8293,11 +8513,13 @@
    "titel_norm": "commerzbank aufsichtsrat bleibt auf konfrontationskurs zu unicredit",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Governance, Eigentum, Aktivismus",
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 101876096138900,
@@ -8318,8 +8540,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 181475598836596,
@@ -8338,11 +8562,13 @@
    "titel_norm": "congstar 365 gb für 100 euro im telekom netz",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Produkt und operative Störfälle",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 75767557166781,
@@ -8363,8 +8589,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 43133692661017,
@@ -8385,8 +8613,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 255385955927124,
@@ -8406,11 +8636,13 @@
    "titel_norm": "zehn jahre 100 systeme airbus zieht sap in die cloud",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 123291778786645,
@@ -8454,8 +8686,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 147289839625844,
@@ -8476,8 +8710,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 128488366309031,
@@ -8495,11 +8731,13 @@
    ],
    "titel_norm": "deutsche börse news märkte 2026 treffer nieten und ein krieg den niemand einpreiste",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 204062679690007,
@@ -8518,11 +8756,13 @@
    "titel_norm": "rund 900 neue telekom sender hier hast du jetzt besseren empfang",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 148432265009513,
@@ -8542,11 +8782,13 @@
    "titel_norm": "airbus files 10 year flight plan to herd 100 sap systems into the cloud",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Tech & Software",
+   "familie": "Tech & Software",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 148090003184530,
@@ -8564,12 +8806,14 @@
    ],
    "titel_norm": "deutsche bank 30 73 euro warum die aktie an den linien hängt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 141198509820403,
@@ -8613,8 +8857,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 265092533232543,
@@ -8632,12 +8878,14 @@
    ],
    "titel_norm": "fomc protokoll im fokus deutsche bank erwartet kaum neue impulse in verkürzter handelswoche",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 25212566761498,
@@ -8656,10 +8904,12 @@
    "titel_norm": "chip schmuggel nvidia chips trotz exportverbot megaspeed muss vor gericht",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ": "Recht, Regulierung, Prozesse",
+   "familie": "Recht, Regulierung, Prozesse",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 138535771321871,
@@ -8677,11 +8927,13 @@
    ],
    "titel_norm": "eqs cms beiersdorf aktiengesellschaft bekanntmachung gemäß art 5 abs 1 lit b der verordnung eu nr 596 2014 und art 2 abs 2 und 3 der delegierten verordnung eu nr 2016 1052",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 11,
+   "typ": "Aktienrückkauf",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 199811334748802,
@@ -8700,11 +8952,13 @@
    "titel_norm": "zalando 500 beschäftigte nach erfurt aus vermittelt wie geht es weiter",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 6006560234421,
@@ -8725,8 +8979,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 175397176009257,
@@ -8744,12 +9000,14 @@
    ],
    "titel_norm": "deutsche börse ausbruch aus dem keil",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 80350658727159,
@@ -8769,11 +9027,13 @@
    "titel_norm": "deutsche bank commerzbank unicredit rücktrittsangebot im übernahmekampf",
    "wort_ok": true,
    "kat": null,
-   "typ": "Übernahme oder Fusion",
-   "familie": "Kapitalmaßnahmen und M&A",
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Governance, Eigentum, Aktivismus",
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 118924448056294,
@@ -8791,11 +9051,13 @@
    ],
    "titel_norm": "dhl wächst aus der krisenbewertung heraus",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 89548773254857,
@@ -8814,11 +9076,13 @@
    "titel_norm": "ehemalige tankstelle zum e on schnellladepark",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 152816070364287,
@@ -8837,11 +9101,13 @@
    "titel_norm": "adidas aktie steigt nach nike schwäche doch wie geht es zum jahreswechsel",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 110217642763734,
@@ -8860,11 +9126,13 @@
    "titel_norm": "allianz gründet syndicate 1891 welche rolle spielt der schritt bei lloyd s",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 277154199342405,
@@ -8882,12 +9150,14 @@
    ],
    "titel_norm": "basf 2 000 stellen in berlin sollen weg was bedeutet das rbc votum",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 21,
+   "typ": "Stellenabbau / Layoffs",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 43175021583379,
@@ -8906,11 +9176,13 @@
    "titel_norm": "e on rivale bkw verliert 2026 über 30 wie steht es um das potenzial",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 193364775067399,
@@ -8928,12 +9200,14 @@
    ],
    "titel_norm": "rwe aktie 240 mw bei italiens ausschreibung gesichert wie geht es weiter",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 39052885082662,
@@ -8951,12 +9225,14 @@
    ],
    "titel_norm": "siemens ell rahmenauftrag über 60 loks wie ist die meldung einzuordnen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 266711647867100,
@@ -8975,11 +9251,13 @@
    "titel_norm": "bally s intralot s a purchase of bally s intralot shares by deutsche bank",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Governance, Eigentum, Aktivismus",
+   "familie": "Governance, Eigentum, Aktivismus",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 252443467834332,
@@ -8997,11 +9275,13 @@
    ],
    "titel_norm": "streit mit der linken 7 dividende doch in berlin wächst das risiko für vonovia",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 266835563900715,
@@ -9020,11 +9300,13 @@
    "titel_norm": "adidas nike schwäche stützt die aktie doch wie steht puma im vergleich da",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 9914874318304,
@@ -9043,11 +9325,13 @@
    "titel_norm": "allianz gründet syndicate 1891 welche rolle spielt das lloyd s geschäft",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 62168597374732,
@@ -9066,11 +9350,13 @@
    "titel_norm": "e on bkw verliert 2026 über 30 was erklärt den branchenkontrast",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 200711481254370,
@@ -9088,12 +9374,14 @@
    ],
    "titel_norm": "fresenius jpmorgan nennt 60 40 euro als ziel welche rolle spielt der us markt",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 176924705855085,
@@ -9111,12 +9399,14 @@
    ],
    "titel_norm": "heidelberg materials gilt als top pick für 2027 warum der konzern bremst",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 246315918784201,
@@ -9134,12 +9424,14 @@
    ],
    "titel_norm": "münchener rück dz bank nennt 640 euro fairen wert was bedeutet das",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 7,
+   "typ": "Analysten-Kurszieländerung",
+   "familie": "Gewinn und Prognose",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 253301294277683,
@@ -9157,12 +9449,14 @@
    ],
    "titel_norm": "rwe aktie zuschlag für 240 mw in italien welche rolle spielt der ausbau",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 63996096360803,
@@ -9180,12 +9474,14 @@
    ],
    "titel_norm": "sap aktie 200 euro marke im fokus was bringen die pigment pläne",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 51922015112019,
@@ -9204,11 +9500,13 @@
    "titel_norm": "vonovia chef mucic setzt linken dialog aus welche position vertritt er",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Personal und Governance",
+   "familie": "Personal und Governance",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 69232358116750,
@@ -9229,8 +9527,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 48775271185338,
@@ -9251,8 +9551,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 266389573767879,
@@ -9317,11 +9619,13 @@
    "titel_norm": "vonovia chef mucic will vorerst nicht mehr mit der linken sprechen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 123328555746891,
@@ -9339,12 +9643,14 @@
    ],
    "titel_norm": "allianz ringt mit der 500er marke warum der rekordlauf trotzdem erst interessant wird",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 208486739981742,
@@ -9386,12 +9692,14 @@
    ],
    "titel_norm": "siemens im check lokauftrag und tschechien start aktie bleibt gesucht",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 169424171965849,
@@ -9409,12 +9717,14 @@
    ],
    "titel_norm": "siemens energy analysten bleiben klar positiv wie weit trägt die aktie noch",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 83718113238,
@@ -9432,12 +9742,14 @@
    ],
    "titel_norm": "siemens healthineers reagiert auf abspaltungsvertrag warum der kurs kaum luft hat",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 48,
+   "typ": "Spin-off",
+   "familie": "Kapitalstruktur und Umstrukturierung",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 111772479599926,
@@ -9456,11 +9768,13 @@
    "titel_norm": "allianz gründet syndicate 1891 welche rolle spielt das geschäft bei lloyd s",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 22750257660451,
@@ -9478,12 +9792,14 @@
    ],
    "titel_norm": "siemens energy kurs über 136 euro rücken neue höchststände näher",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 128,
+   "typ": "52-Wochen-Hoch-Nähe",
+   "familie": "Mikrostruktur, Aufmerksamkeit, Verhalten",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 166440367422527,
@@ -9504,8 +9820,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 60867123936473,
@@ -9524,12 +9842,14 @@
    ],
    "titel_norm": "zalando hängt adidas und puma ab analystenvertrauen trifft auf den schwächsten chart",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 252818247610792,
@@ -9572,12 +9892,14 @@
    ],
    "titel_norm": "schaeffler continental daimler truck diese auto aktie hat jetzt die besten karten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 258361406794076,
@@ -9595,12 +9917,14 @@
    ],
    "titel_norm": "deutsche post ups fedex welche logistik aktie ist jetzt die stärkste",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 88061653750743,
@@ -9619,12 +9943,14 @@
    ],
    "titel_norm": "fresenius hängt fresenius medical care und gerresheimer ab warum die drei gesundheitswerte jetzt auseinanderlaufen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 118079019627283,
@@ -9643,12 +9969,14 @@
    ],
    "titel_norm": "talanx gegen hannover rück gegen münchener rück das versicherungsaktie duell talanx liegt vorn münchener rück hängt bei den analysten hinterher",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 152474638251264,
@@ -9666,12 +9994,14 @@
    ],
    "titel_norm": "vestas gegen rsted gegen rwe das windkraft duell rwe liegt im chart vorne vestas bleibt die spannendste aufholstory",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 38910611076083,
@@ -9689,12 +10019,14 @@
    ],
    "titel_norm": "siemens abb oder schneider electric siemens abb oder schneider electric wo analysten das meiste potenzial sehen",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 175462897686630,
@@ -9712,12 +10044,14 @@
    ],
    "titel_norm": "symrise fuchs und wacker neuson welche chemie aktie ist jetzt die stärkste",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 92541864985211,
@@ -9735,12 +10069,14 @@
    ],
    "titel_norm": "vonovia aroundtown tag immobilien diese immobilien aktie hat jetzt die besten karten",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 194362484146853,
@@ -9758,11 +10094,13 @@
    ],
    "titel_norm": "envision energy partners with dhl to strengthen wind o m supply chain capabilities in türkiye",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 28,
+   "typ": "Großauftrag / Vertragsgewinn",
+   "familie": "Produkt und operative Störfälle",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 174443658544458,
@@ -9807,8 +10145,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 272606592373526,
@@ -9829,8 +10169,10 @@
    "kat": null,
    "typ": null,
    "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 123180309601744,
@@ -9849,11 +10191,13 @@
    ],
    "titel_norm": "hpq silicon siemens energy und basf wird 2027 das jahr der großen neubewertung",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 116444395657981,
@@ -9872,11 +10216,13 @@
    "titel_norm": "vonovia setzt auf wärmepumpentechnik aus österreich",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 229133265440580,
@@ -9895,10 +10241,12 @@
    "titel_norm": "vonovia chef will nicht mehr mit der linken sprechen",
    "wort_ok": true,
    "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null
+   "typ": "Medien, Sentiment und Aufmerksamkeit",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "kern": true,
+   "typ_stand": 4
   },
   {
    "id": 122127077448310,
@@ -12422,12 +12770,14 @@
    ],
    "titel_norm": "hannover rück talanx oder münchener rück wo analysten das meiste potenzial sehen bei hannover rück talanx münchener rück",
    "wort_ok": true,
-   "kat": null,
-   "typ": null,
-   "familie": null,
-   "typ_quelle": "stichwort",
-   "richtung": null,
-   "urheber_gesucht": true
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
   },
   {
    "id": 60220660296071,
