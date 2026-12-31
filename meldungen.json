@@ -1,6 +1,31 @@
 {
- "stand": "2026-12-31T00:13:20.623802+00:00",
+ "stand": "2026-12-31T02:25:07.043673+00:00",
  "meldungen": [
+  {
+   "id": 74671986648270,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#ai compute race drives unlikely deals in 2026 from spacex and google to nvidia and cerebras",
+   "titel": "AI Compute Race Drives Unlikely Deals in 2026, From SpaceX and Google to NVIDIA and Cerebras",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-31T01:15:00+00:00",
+   "gesehen": "2026-12-31T02:25:07.043673+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "TrendForce",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "ai compute race drives unlikely deals in 2026 from spacex and google to nvidia and cerebras",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Kapitalmaßnahmen und M&A",
+   "familie": "Kapitalmaßnahmen und M&A",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": false,
+   "typ_stand": 4
+  },
   {
    "id": 16722704049494,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#i m calling it nvidia will be a very different stock after jan 3 2027 for 1 reason",
