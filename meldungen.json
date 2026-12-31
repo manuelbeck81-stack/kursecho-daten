@@ -1,6 +1,31 @@
 {
- "stand": "2026-12-30T23:05:30.523271+00:00",
+ "stand": "2026-12-31T00:13:20.623802+00:00",
  "meldungen": [
+  {
+   "id": 16722704049494,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#i m calling it nvidia will be a very different stock after jan 3 2027 for 1 reason",
+   "titel": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-30T23:27:00+00:00",
+   "gesehen": "2026-12-31T00:13:20.623802+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "The Motley Fool",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "i m calling it nvidia will be a very different stock after jan 3 2027 for 1 reason",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
+   "typ_quelle": "ki",
+   "richtung": "neutral",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
   {
    "id": 112208901995200,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla model 3 performance gets 4 950 track tire and wheel package",
