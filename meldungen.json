@@ -1,6 +1,31 @@
 {
- "stand": "2026-12-31T03:30:56.012747+00:00",
+ "stand": "2026-12-31T04:37:46.296551+00:00",
  "meldungen": [
+  {
+   "id": 198621266883762,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia deepens taiwan commitment with us 45 million office investment",
+   "titel": "Nvidia Deepens Taiwan Commitment With US$45 Million Office Investment",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-31T03:23:00+00:00",
+   "gesehen": "2026-12-31T04:37:46.296551+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BusinessToday",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia deepens taiwan commitment with us 45 million office investment",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
   {
    "id": 191386262808085,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#report apple inc accepts samsung electronics 30 mobile dram price hike next year sk hynix also plans price increase",
@@ -20,6 +45,31 @@
    "kat": 39,
    "typ": "Kunden-Lieferanten-Spillover",
    "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 183550717812502,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#nvidia s dominance in ai market faces growing pressure competition intensifies amid investigations involving",
+   "titel": "Nvidia's dominance in AI market faces growing pressure: Competition intensifies amid investigations involving ...",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "zeit": "2026-12-31T03:06:00+00:00",
+   "gesehen": "2026-12-31T04:37:46.296551+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "IDNFinancials",
+   "pflicht": false,
+   "firmen": [
+    "Nvidia"
+   ],
+   "titel_norm": "nvidia s dominance in ai market faces growing pressure competition intensifies amid investigations involving",
+   "wort_ok": true,
+   "kat": 41,
+   "typ": "Firmenspezifische Tonalität",
+   "familie": "Medien, Sentiment und Aufmerksamkeit",
    "typ_quelle": "ki",
    "richtung": "negativ",
    "urheber_gesucht": true,

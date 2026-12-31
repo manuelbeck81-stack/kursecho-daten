@@ -221,6 +221,26 @@
    "fertig": false
   },
   {
+   "firma": "Nvidia",
+   "wunschtag": "2026-12-31",
+   "datum": "2026-12-31",
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "art_genau": "Operativ, Produkt, Kennzahlen",
+   "kat": null,
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "richtung": "positiv",
+   "herkunft": "sammler",
+   "typ_quelle": "ki",
+   "text": "Nvidia Deepens Taiwan Commitment With US$45 Million Office Investment",
+   "quelle": "Finanznachrichten",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm",
+   "gemeldet": "2026-12-31T03:23:00+00:00",
+   "tage": [],
+   "pct": [],
+   "ev": 0,
+   "fertig": false
+  },
+  {
    "firma": "Airbus",
    "wunschtag": "2026-12-30",
    "datum": "2026-12-30",
@@ -88307,7 +88327,7 @@
   }
  ],
  "kurse_stand": "2026-12-30",
- "stand": "2026-12-31T03:30:56.012747+00:00",
+ "stand": "2026-12-31T04:37:46.296551+00:00",
  "statistik": {
   "seit": "2026-06-29",
   "fassung": 2,
