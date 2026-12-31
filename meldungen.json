@@ -1,6 +1,56 @@
 {
- "stand": "2026-12-31T02:25:07.043673+00:00",
+ "stand": "2026-12-31T03:30:56.012747+00:00",
  "meldungen": [
+  {
+   "id": 191386262808085,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm#report apple inc accepts samsung electronics 30 mobile dram price hike next year sk hynix also plans price increase",
+   "titel": "Report: Apple Inc. Accepts Samsung Electronics' 30% Mobile DRAM Price Hike Next Year; SK Hynix Also Plans Price Increase",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+   "zeit": "2026-12-31T03:17:00+00:00",
+   "gesehen": "2026-12-31T03:30:56.012747+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "AASTOCKS",
+   "pflicht": false,
+   "firmen": [
+    "Apple"
+   ],
+   "titel_norm": "report apple inc accepts samsung electronics 30 mobile dram price hike next year sk hynix also plans price increase",
+   "wort_ok": true,
+   "kat": 39,
+   "typ": "Kunden-Lieferanten-Spillover",
+   "familie": "Externe Schocks und Verflechtungen",
+   "typ_quelle": "ki",
+   "richtung": "negativ",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
+  {
+   "id": 22962724509471,
+   "guid": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm#tesla deliveries set to rise for first time since 2023 on european recovery",
+   "titel": "Tesla Deliveries Set to Rise for First Time Since 2023 on European Recovery",
+   "link": "https://www.finanznachrichten.de/nachrichten-aktien/tesla-inc.htm",
+   "zeit": "2026-12-31T02:22:00+00:00",
+   "gesehen": "2026-12-31T03:30:56.012747+00:00",
+   "feed": "fn_firma",
+   "quelle": "Finanznachrichten",
+   "urheber": "BusinessKorea",
+   "pflicht": false,
+   "firmen": [
+    "Tesla"
+   ],
+   "titel_norm": "tesla deliveries set to rise for first time since 2023 on european recovery",
+   "wort_ok": true,
+   "kat": null,
+   "typ": "Operativ, Produkt, Kennzahlen",
+   "familie": "Operativ, Produkt, Kennzahlen",
+   "typ_quelle": "ki",
+   "richtung": "positiv",
+   "urheber_gesucht": true,
+   "kern": true,
+   "typ_stand": 4
+  },
   {
    "id": 74671986648270,
    "guid": "https://www.finanznachrichten.de/nachrichten-aktien/nvidia-corporation.htm#ai compute race drives unlikely deals in 2026 from spacex and google to nvidia and cerebras",
